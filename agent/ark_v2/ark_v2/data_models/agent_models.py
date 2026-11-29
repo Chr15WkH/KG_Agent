@@ -141,6 +141,10 @@ class AnchorVerified(VerifiedModel):
         description="The anchor that was verified",
         default=None,
     )
+    output_limit_reached: bool = Field(
+        description="True if the last attempt was cut off at the output token limit.",
+        default=False,
+    )
 
 
 # Relation Models

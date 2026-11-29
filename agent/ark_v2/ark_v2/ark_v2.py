@@ -1193,6 +1193,18 @@ class ARK_V2(Agent):
                 for entity in current_anchor.verificationResults.results:
                     if not entity.verified:
                         failed_attempts_prompt += f"Closely related existing entities to candidate {entity.value}: {entity.alternatives}\n"
+            # The previous attempt could not be parsed
+            if current_anchor.attempt >= 1 and current_anchor.anchor is None:
+                if current_anchor.output_limit_reached:
+                    failed_attempts_prompt += (
+                        "Your previous answer reached the output token limit before the JSON was complete. "
+                        "Keep your reasoning short and write the JSON answer.\n"
+                    )
+                else:
+                    failed_attempts_prompt += (
+                        "The previous attempt did not produce a valid structured anchor selection. "
+                        "Return the fields of the schema as top-level fields.\n"
+                    )
 
             prompt = self.get_message_from_prompt_template(
                 "select_anchor",
@@ -1215,10 +1227,31 @@ class ARK_V2(Agent):
             current_anchor: AnchorVerified = current_reasoning_step.anchor
             current_anchor.attempt += 1
 
-            # use llm to generate an anchor candidate
-            current_anchor.anchor = self.llm.with_structured_output(Anchor).invoke(
+            # use llm to generate an anchor candidate; an unparseable answer counts as an invalid attempt
+            response = self.llm.with_structured_output(Anchor, include_raw=True).invoke(
                 state.messages
             )
+            if response["parsing_error"] is not None:
+                current_anchor.anchor = None
+                current_anchor.verificationResults = None
+                current_anchor.valid = False
+                # A cut-off answer needs different feedback than a schema error
+                current_anchor.output_limit_reached = _reached_output_limit(self.llm, response["raw"])
+                self.logger.warning(
+                    "Anchor output parsing failed (attempt %s, output limit reached: %s): %s",
+                    current_anchor.attempt,
+                    current_anchor.output_limit_reached,
+                    type(response["parsing_error"]).__name__,
+                )
+                if current_anchor.attempt >= self.max_attempts:
+                    state.termination_reason = "anchor_attempt_limit"
+                return state
+            if response["parsed"] is None:
+                raise RuntimeError(
+                    "Structured anchor output returned neither a parsed result nor a parsing error."
+                )
+            current_anchor.anchor = response["parsed"]
+            current_anchor.output_limit_reached = False
 
             # verify that anchor candidate exists
             tool_result: QueryResultEntitiesExist = self.get_tool_by_name(
@@ -1766,7 +1799,36 @@ class ARK_V2(Agent):
                 },
             )
             state.extend_messages(prompt)
-            result = self.reasoning_llm.with_structured_output(answer).invoke(state.messages)
+            # Retry an unparseable final answer with feedback; if no attempt succeeds, the run fails as before
+            for attempt in range(1, self.max_attempts + 1):
+                response = self.reasoning_llm.with_structured_output(answer, include_raw=True).invoke(
+                    state.messages
+                )
+                if response["parsing_error"] is None and response["parsed"] is not None:
+                    result = response["parsed"]
+                    break
+                output_limit_reached = _reached_output_limit(self.reasoning_llm, response["raw"])
+                self.logger.warning(
+                    "Final answer parsing failed (attempt %s, output limit reached: %s): %s",
+                    attempt,
+                    output_limit_reached,
+                    type(response["parsing_error"]).__name__,
+                )
+                if attempt >= self.max_attempts:
+                    raise response["parsing_error"] or RuntimeError(
+                        "Structured final answer returned neither a parsed result nor a parsing error."
+                    )
+                if output_limit_reached:
+                    feedback = (
+                        "Your previous answer reached the output token limit before the JSON was complete. "
+                        "Keep your reasoning short and write the JSON answer."
+                    )
+                else:
+                    feedback = (
+                        f"Your previous answer did not match the schema ({type(response['parsing_error']).__name__}). "
+                        "Return the final answer in the structured schema given above."
+                    )
+                state.append_message(HumanMessage(content=feedback))
 
             # Complete missing QIDs from entities used in the reasoning steps when enabled.
             if self.complete_answer_qids and isinstance(result, FinalAnswerEntityList):
