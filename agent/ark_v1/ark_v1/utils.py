@@ -82,7 +82,13 @@ def get_llm(
             model_kwargs={
                 "top_p": top_p,  # Set TopP
                 "seed": seed,  # Set seed
+                # Disable the OpenAI client's internal retries inside litellm (default 2).
+                "max_retries": 0,
             },
+            max_tokens=2000,
+            # Fail a hanging request instead of waiting for the LiteLLM default.
+            request_timeout=90,
+            max_retries=1,
         )
     elif name in OPEN_ROUTER_MODELS:
         if not os.environ.get("OPENROUTER_API_KEY"):
@@ -178,5 +184,6 @@ def generate_4_digit_hash(input_string: str) -> str:
     full_hash = hash_object.hexdigest()
 
     # Convert the hash to an integer and map it to the custom character set
-    random.seed(int(full_hash, 16))  # Seed the random generator with the hash
-    return "".join(random.choices(custom_charset, k=4))  # Generate a 4-character hash
+    # Use an isolated generator without changing global random state.
+    local_rng = random.Random(int(full_hash, 16)) # Seed the random generator with the hash
+    return "".join(local_rng.choices(custom_charset, k=4)) # Generate a 4-character hash

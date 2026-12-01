@@ -34,6 +34,8 @@ env/
 
 # Logs and temporary files
 *.log
+# Keep the terminal logs of experiment runs next to their run records
+!results/experiments/**/*.log
 *.tmp
 *.temp
 .cache/

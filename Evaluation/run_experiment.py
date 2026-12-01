@@ -35,10 +35,10 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 # ======================================================================
 
 # Choose the Agent
-AGENT_VERSION = "ark_v2" # "ark_v1" (CRLT only), "ark_v1_1", "ark_v2"
+AGENT_VERSION = "ark_v1" # "ark_v1" (CRLT only), "ark_v1_1", "ark_v2"
 
 # Choose the dataset
-DATASET_TYPE = "gtsqa" # "gtsqa", "gtsqa_ua" or "crlt"
+DATASET_TYPE = "crlt" # "gtsqa", "gtsqa_ua" or "crlt"
 
 # Choose the split. Sample IDs and the Langfuse dataset name come from
 # Dataset/splits/<dataset>_splits.json, so development and test never mix.
@@ -56,8 +56,9 @@ SYNC_MISSING_ITEMS = True
 # Update existing items when local content changes.
 UPDATE_EXISTING_ITEMS = False
 ENV_FILE = PROJECT_ROOT / ".env"
-# Terminal output (.log) and a compact record of each run (.json) are saved here.
-RESULTS_DIR = PROJECT_ROOT / "results" / "experiments"
+# Terminal output (.log) and a compact record of each run (.json) are saved here,
+# in one folder per split, so development and test runs stay apart.
+RESULTS_DIR = PROJECT_ROOT / "results" / "experiments" / SPLIT
 
 # Print detailed Agent messages when debugging.
 AGENT_VERBOSE = False
@@ -194,7 +195,7 @@ def main() -> None:
         )
     experiment_name = f"{AGENT_VERSION}{config_label}-{AGENT_CONFIG['llm']['model']}-{DATASET_TYPE}-{split_label}-{evaluator_label}-{len(sample_ids)}items"
 
-    # From here on, everything printed in the terminal also goes to results/experiments/<start time>_<name>.log.
+    # From here on, everything printed in the terminal also goes to results/experiments/<split>/<start time>_<name>.log.
     # The log is line buffered, so it is complete up to the last line even if the run stops early;
     # the streams are not restored because the process ends with main().
     started_at = datetime.now()
