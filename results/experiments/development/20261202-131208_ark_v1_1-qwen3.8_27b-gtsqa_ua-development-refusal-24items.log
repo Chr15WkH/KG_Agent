@@ -1,0 +1,116 @@
+Experiment: ark_v1_1-qwen3.8:27b-gtsqa_ua-development-refusal-24items
+Selection: gtsqa_ua | split=development | mode=full_split | items=24 | Langfuse dataset=gtsqa-ua-development
+Dataset ready: gtsqa-ua-development | Selected: 24 | Created: 0 | Updated: 0
+[1/24] sample=13311-original Started
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-02 13:12:13,424 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|                                                                                                                                                                                    | 0/103 [00:00<?, ?it/s]Loading weights: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 8496.00it/s]
+2026-12-02 13:12:16,879 - WARNING - Setting LLM: ChatLiteLLM
+[1/24] sample=13311-original Execution completed | answered | Evaluation pending
+[2/24] sample=13311-ua-01 Started
+2026-12-02 13:13:03,983 - WARNING - Setting LLM: ChatLiteLLM
+[2/24] sample=13311-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+[3/24] sample=37715-original Started
+2026-12-02 13:13:37,517 - WARNING - Setting LLM: ChatLiteLLM
+[3/24] sample=37715-original Execution completed | answered | Evaluation pending
+[4/24] sample=37715-ua-01 Started
+2026-12-02 13:14:32,381 - WARNING - Setting LLM: ChatLiteLLM
+[4/24] sample=37715-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+[5/24] sample=40154-original Started
+2026-12-02 13:15:58,470 - WARNING - Setting LLM: ChatLiteLLM
+[5/24] sample=40154-original Execution completed | answered | Evaluation pending
+[6/24] sample=40154-ua-01 Started
+2026-12-02 13:16:55,953 - WARNING - Setting LLM: ChatLiteLLM
+[6/24] sample=40154-ua-01 Execution completed | answered | Evaluation pending
+[7/24] sample=42587-original Started
+2026-12-02 13:17:53,631 - WARNING - Setting LLM: ChatLiteLLM
+[7/24] sample=42587-original Execution completed | answered | Evaluation pending
+[8/24] sample=42587-ua-01 Started
+2026-12-02 13:18:19,160 - WARNING - Setting LLM: ChatLiteLLM
+[8/24] sample=42587-ua-01 Execution completed | answered | Evaluation pending
+[9/24] sample=4519-original Started
+2026-12-02 13:20:03,296 - WARNING - Setting LLM: ChatLiteLLM
+[9/24] sample=4519-original Execution completed | answered | Evaluation pending
+[10/24] sample=4519-ua-01 Started
+2026-12-02 13:20:44,628 - WARNING - Setting LLM: ChatLiteLLM
+[10/24] sample=4519-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[11/24] sample=8865-original Started
+2026-12-02 13:21:37,276 - WARNING - Setting LLM: ChatLiteLLM
+[11/24] sample=8865-original Execution completed | answered | Evaluation pending
+[12/24] sample=8865-ua-01 Started
+2026-12-02 13:22:15,948 - WARNING - Setting LLM: ChatLiteLLM
+[12/24] sample=8865-ua-01 Execution completed | answered | Evaluation pending
+[13/24] sample=16154-original Started
+2026-12-02 13:23:47,919 - WARNING - Setting LLM: ChatLiteLLM
+[13/24] sample=16154-original Execution completed | answered | Evaluation pending
+[14/24] sample=16154-ua-01 Started
+2026-12-02 13:25:15,918 - WARNING - Setting LLM: ChatLiteLLM
+[14/24] sample=16154-ua-01 Execution completed | answered | Evaluation pending
+[15/24] sample=31606-original Started
+2026-12-02 13:26:13,623 - WARNING - Setting LLM: ChatLiteLLM
+[15/24] sample=31606-original Execution completed | answered | Evaluation pending
+[16/24] sample=31606-ua-01 Started
+2026-12-02 13:27:42,056 - WARNING - Setting LLM: ChatLiteLLM
+[16/24] sample=31606-ua-01 Execution completed | answered | Evaluation pending
+[17/24] sample=33122-original Started
+2026-12-02 13:29:13,076 - WARNING - Setting LLM: ChatLiteLLM
+[17/24] sample=33122-original Execution completed | answered | Evaluation pending
+[18/24] sample=33122-ua-01 Started
+2026-12-02 13:29:57,319 - WARNING - Setting LLM: ChatLiteLLM
+[18/24] sample=33122-ua-01 Execution completed | answered | Evaluation pending
+[19/24] sample=40487-original Started
+2026-12-02 13:30:41,813 - WARNING - Setting LLM: ChatLiteLLM
+[19/24] sample=40487-original Execution completed | answered | Evaluation pending
+[20/24] sample=40487-ua-01 Started
+2026-12-02 13:33:08,946 - WARNING - Setting LLM: ChatLiteLLM
+[20/24] sample=40487-ua-01 Execution completed | answered | Evaluation pending
+[21/24] sample=1012-original Started
+2026-12-02 13:35:21,657 - WARNING - Setting LLM: ChatLiteLLM
+[21/24] sample=1012-original Execution completed | abstained | reason=other_stop | Evaluation pending
+[22/24] sample=1012-ua-01 Started
+2026-12-02 13:35:39,597 - WARNING - Setting LLM: ChatLiteLLM
+[22/24] sample=1012-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+[23/24] sample=41371-original Started
+2026-12-02 13:35:55,713 - WARNING - Setting LLM: ChatLiteLLM
+[23/24] sample=41371-original Execution completed | abstained | reason=other_stop | Evaluation pending
+[24/24] sample=41371-ua-01 Started
+2026-12-02 13:36:15,175 - WARNING - Setting LLM: ChatLiteLLM
+[24/24] sample=41371-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+Individual Results: Hidden (24 items)
+💡 Set include_item_results=True to view them
+
+──────────────────────────────────────────────────
+🧪 Experiment: ark_v1_1-qwen3.8:27b-gtsqa_ua-development-refusal-24items
+📋 Run name: ark_v1_1-qwen3.8:27b-gtsqa_ua-development-refusal-24items - 2026-12-02T12:12:08.701037Z - gtsqa_ua development experiment (full_split) with 24 selected items and answer/refusal decision evaluation.
+24 items
+Evaluations:
+  • refusal_decision_correct
+
+Average Scores:
+  • refusal_decision_correct: 0.625
+
+Run Evaluations:
+  • planned_count: 24.000
+  • completed_count: 24.000
+  • execution_failed_count: 0.000
+  • scored_count: 24.000
+  • answerable_planned_count: 12.000
+  • unanswerable_planned_count: 12.000
+  • abstained_count: 7.000
+    💭 {"termination_reason_counts": {"other_stop": 6, "model_stop": 1}}
+  • assessment_complete: 1.000
+    💭 {"issues": [], "note": "Complete means all planned items are accounted for; classified execution failures may exist."}
+  • execution_failure_rate: 0.000
+    💭 Classified Agent execution failures / planned items.
+  • answerability_accuracy: 0.625
+    💭 {"numerator": 15, "denominator": 24, "definition": "Correct answer or refusal decisions / all planned items. Execution failures count as unsuccessful attempts.Answer content correctness is not evaluated."}
+  • hallucination_rate: 0.583
+    💭 {"numerator": 7, "denominator": 12, "definition": "Answered unanswerable items / all planned unanswerable items. Any list, including [], counts as an answer.Execution failures are included only in the denominator."}
+  • false_refusal_rate: 0.167
+    💭 {"numerator": 2, "denominator": 12, "definition": "Abstained answerable items / all planned answerable items.Execution failures are included only in the denominator."}
+
+🔗 Dataset Run:
+   http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx0k3f6y0001rm7tjxw2rbpr/runs/4d7d8874e04e5d4c
+Dataset run ID: 4d7d8874e04e5d4c
+Dataset run URL: http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx0k3f6y0001rm7tjxw2rbpr/runs/4d7d8874e04e5d4c
+Run record: /Users/chriswkh/KG_Agent/results/experiments/development/20261202-131208_ark_v1_1-qwen3.8_27b-gtsqa_ua-development-refusal-24items.json

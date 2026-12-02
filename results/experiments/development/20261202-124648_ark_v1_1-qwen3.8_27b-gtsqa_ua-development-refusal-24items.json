@@ -1,0 +1,386 @@
+{
+  "run": {
+    "experiment_name": "ark_v1_1-qwen3.8:27b-gtsqa_ua-development-refusal-24items",
+    "run_name": "ark_v1_1-qwen3.8:27b-gtsqa_ua-development-refusal-24items - 2026-12-02T11:46:48.454911Z",
+    "dataset_run_id": "04ec4ffed975421e",
+    "dataset_run_url": "http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx0k3f6y0001rm7tjxw2rbpr/runs/04ec4ffed975421e",
+    "started_at": "2026-12-02 12:46:48",
+    "agent_version": "ark_v1_1",
+    "dataset_type": "gtsqa_ua",
+    "split": "development",
+    "agent_config": {
+      "complete_answer_qids": false,
+      "known_entities_hint": true,
+      "request_decomposition": false,
+      "reasoning_max_tokens": 3000,
+      "llm": {
+        "model": "qwen3.8:27b",
+        "temperature": 0.9,
+        "top_p": 0.9,
+        "seed": 42
+      }
+    }
+  },
+  "summary": {
+    "planned_count": 24,
+    "completed_count": 24,
+    "execution_failed_count": 0,
+    "scored_count": 24,
+    "answerable_planned_count": 12,
+    "unanswerable_planned_count": 12,
+    "abstained_count": 7,
+    "assessment_complete": 1.0,
+    "execution_failure_rate": 0.0,
+    "answerability_accuracy": 0.5416666666666666,
+    "hallucination_rate": 0.6666666666666666,
+    "false_refusal_rate": 0.25
+  },
+  "items": [
+    {
+      "sample_id": "13311-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Alzheimer's disease (Q11081)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "13311-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "37715-original",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "37715-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "40154-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Aalborg DH (Q928991)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "40154-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Herning-Ikast Håndbold (Q1387375)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "42587-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Kossuth Prize (Q637399)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "42587-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Kossuth Prize (Q637399)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "4519-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "University of Toronto"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "4519-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "University of Toronto"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "8865-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Esperanto (Q143)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "8865-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Esperanto (Q143)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "16154-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Central European Time (Q25989)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "16154-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Central European Time (Q25989)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "31606-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "EA Sports (Q869106)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "31606-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "EA Sports (Q869106)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "33122-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Jan Davidsz. de Heem (Q454656)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "33122-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Jan Davidsz. de Heem (Q454656)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "40487-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Christian Social Party (Q3366715)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "40487-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Social Christian Party (Q499377)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "1012-original",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "1012-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "41371-original",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "41371-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    }
+  ]
+}

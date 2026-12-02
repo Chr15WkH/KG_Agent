@@ -1,0 +1,685 @@
+{
+  "run": {
+    "experiment_name": "ark_v1-qwen3.8:27b-crlt-development-bool_em-50items",
+    "run_name": "ark_v1-qwen3.8:27b-crlt-development-bool_em-50items - 2026-12-01T14:56:01.350150Z",
+    "dataset_run_id": "ff5f4f1cebf0fc7e",
+    "dataset_run_url": "http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmwdabkr6007krm7tdcd7ih5u/runs/ff5f4f1cebf0fc7e",
+    "started_at": "2026-12-01 15:56:01",
+    "agent_version": "ark_v1",
+    "dataset_type": "crlt",
+    "split": "development",
+    "agent_config": {
+      "complete_answer_qids": false,
+      "known_entities_hint": true,
+      "request_decomposition": false,
+      "reasoning_max_tokens": 3000,
+      "llm": {
+        "model": "qwen3.8:27b",
+        "temperature": 0.9,
+        "top_p": 0.9,
+        "seed": 42
+      }
+    }
+  },
+  "summary": {
+    "EM_planned_count": 50,
+    "EM_completed_count": 49,
+    "EM_execution_failed_count": 1,
+    "EM_scored_count": 49,
+    "EM_correct_count": 38,
+    "EM_abstained_count": 5,
+    "EM_assessment_complete": 1.0,
+    "end_to_end_accuracy": 0.76,
+    "EM_execution_failure_rate": 0.02
+  },
+  "items": [
+    {
+      "sample_id": "S2",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S3",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 0.0
+      }
+    },
+    {
+      "sample_id": "S101",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S104",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S107",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 0.0
+      }
+    },
+    {
+      "sample_id": "S115",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S123",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 0.0
+      }
+    },
+    {
+      "sample_id": "S176",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S183",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S185",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S188",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S192",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S195",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S198",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S200",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 0.0
+      }
+    },
+    {
+      "sample_id": "S9",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S19",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 0.0
+      }
+    },
+    {
+      "sample_id": "S34",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S36",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S41",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 0.0
+      }
+    },
+    {
+      "sample_id": "S42",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S50",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S52",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S57",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S59",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 0.0
+      }
+    },
+    {
+      "sample_id": "S63",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 0.0
+      }
+    },
+    {
+      "sample_id": "S64",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S72",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S77",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S97",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S100",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S106",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 0.0
+      }
+    },
+    {
+      "sample_id": "S113",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 0.0
+      }
+    },
+    {
+      "sample_id": "S117",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S119",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S124",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S131",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S135",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S137",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S141",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S146",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S149",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S152",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S158",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S165",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S173",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S175",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S187",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S193",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S197",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": null,
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 0.0
+      }
+    }
+  ]
+}

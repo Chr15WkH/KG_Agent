@@ -6,8 +6,17 @@ from Evaluation.dataset_loader import load_gtsqa_sample, load_gtsqa_gold, load_g
 from Evaluation.evaluators import normalize_entity_answers, normalize_triples
 
 
-def prepare_local_items(*, dataset_name, sample_ids, dataset_type="gtsqa",):
-    """Prepare dataset payloads locally without contacting Langfuse."""
+def prepare_local_items(
+    *,
+    dataset_name,
+    sample_ids,
+    dataset_type="gtsqa",
+    split="development",
+):
+    """Prepare dataset payloads locally without contacting Langfuse.
+
+    For GTSQA and GTSQA_UA, the split selects the local files.
+    """
 
     if not isinstance(dataset_name, str) or not dataset_name.strip():
         raise ValueError("Dataset name must be a non-empty string.")
@@ -41,7 +50,7 @@ def prepare_local_items(*, dataset_name, sample_ids, dataset_type="gtsqa",):
     # Load each sample and verify that its question is valid and matches the Gold data.
     for sample_id in sample_ids:
         if dataset_type == "gtsqa_ua":
-            gold = load_gtsqa_ua_gold(sample_id)
+            gold = load_gtsqa_ua_gold(sample_id, split=split)
 
             prepared_items.append(
                 {
@@ -62,8 +71,8 @@ def prepare_local_items(*, dataset_name, sample_ids, dataset_type="gtsqa",):
             continue
 
         # Preserve the existing GTSQA preparation and validation.
-        sample = load_gtsqa_sample(sample_id)
-        gold = load_gtsqa_gold(sample_id)
+        sample = load_gtsqa_sample(sample_id, split=split)
+        gold = load_gtsqa_gold(sample_id, split=split)
 
         question = sample.get("question")
 
@@ -178,6 +187,7 @@ def prepare_dataset(
     dataset_name,
     sample_ids,
     dataset_type="gtsqa",
+    split="development",
     sync_missing_items=False,
     update_existing_items=False,
 ):
@@ -185,6 +195,9 @@ def prepare_dataset(
     Load selected items from Langfuse and check their data.
     GTSQA datasets may be created or updated from local data.
     CRLT items are read directly from Langfuse.
+    The split labels newly created Langfuse datasets and selects the
+    local GTSQA files; sample selection is resolved beforehand by
+    Evaluation.splits.
     """
 
     # Read and validate existing CRLT items without changing them.
@@ -257,6 +270,7 @@ def prepare_dataset(
         dataset_name=dataset_name,
         sample_ids=sample_ids,
         dataset_type=dataset_type,
+        split=split,
     )
 
     source_dataset = (
@@ -266,6 +280,11 @@ def prepare_dataset(
         "Refusal evaluation using answerability labels."
         if dataset_type == "gtsqa_ua"
         else "Entity exact-match and graph evidence coverage evaluation."
+    )
+    split_note = (
+        "Not a held-out test set."
+        if split == "development"
+        else "Held-out test set."
     )
 
     try:
@@ -280,13 +299,13 @@ def prepare_dataset(
         client.create_dataset(
             name=dataset_name,
             description=(
-                f"{source_dataset} development experiments. "
+                f"{source_dataset} {split} experiments. "
                 f"{evaluation_description} "
-                "Full graphs remain local. Not a held-out test set."
+                f"Full graphs remain local. {split_note}"
             ),
             metadata={
                 "source_dataset": source_dataset,
-                "subset": "development",
+                "subset": split,
             },
         )
         dataset = client.get_dataset(dataset_name)

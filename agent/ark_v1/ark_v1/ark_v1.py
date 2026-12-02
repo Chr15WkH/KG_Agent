@@ -78,6 +78,12 @@ class ARK_V1(Agent):
         self.max_reasoning_steps = config.get("max_reasoning_steps", 8)
         self.max_attempts = config.get("max_attempts", 5)
         self.recursion_limit = config.get("recursion_limit", 200)
+        # Copy of the LLM for the reasoning and answer generation nodes: the same model and settings,
+        # but its own output token limit, since both think longer than other nodes
+        self.reasoning_max_tokens = config.get("reasoning_max_tokens", 3000)
+        self.reasoning_llm = None
+        if self.llm is not None:
+            self.reasoning_llm = self.llm.model_copy(update={"max_tokens": self.reasoning_max_tokens})
 
     def load_configuration_from_file(self, file_path: str) -> None:
         """Load the configuration from a JSON file"""
@@ -430,7 +436,7 @@ class ARK_V1(Agent):
             state.extend_messages(prompt)
 
             try:
-                verified_result.result = self.llm.with_structured_output(
+                verified_result.result = self.reasoning_llm.with_structured_output(
                     ReasoningStepResult
                 ).invoke(state.messages)
             except Exception as e:
@@ -559,7 +565,7 @@ class ARK_V1(Agent):
                 },
             )
             state.extend_messages(prompt)
-            result = self.llm.with_structured_output(answer).invoke(state.messages)
+            result = self.reasoning_llm.with_structured_output(answer).invoke(state.messages)
             state.append_message(AIMessage(content=result.model_dump_json()))
             state.finalAnswer = result
             return state

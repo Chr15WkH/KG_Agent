@@ -1,0 +1,187 @@
+Experiment: ark_v1_1-qwen3.8:27b-crlt-development-bool_em-50items
+Selection: crlt | split=development | mode=full_split | items=50 | Langfuse dataset=CR-LT-KGQA
+[1/50] sample=S2 Started
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-02 10:01:04,455 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|                                                                                                                    | 0/103 [00:00<?, ?it/s]Loading weights: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 8573.22it/s]
+2026-12-02 10:01:07,790 - WARNING - Setting LLM: ChatLiteLLM
+[1/50] sample=S2 Execution completed | answered | Evaluation pending
+[2/50] sample=S3 Started
+2026-12-02 10:01:26,352 - WARNING - Setting LLM: ChatLiteLLM
+[2/50] sample=S3 Execution completed | answered | Evaluation pending
+[3/50] sample=S101 Started
+2026-12-02 10:01:44,508 - WARNING - Setting LLM: ChatLiteLLM
+[3/50] sample=S101 Execution completed | answered | Evaluation pending
+[4/50] sample=S104 Started
+2026-12-02 10:01:58,659 - WARNING - Setting LLM: ChatLiteLLM
+[4/50] sample=S104 Execution completed | answered | Evaluation pending
+[5/50] sample=S107 Started
+2026-12-02 10:02:12,225 - WARNING - Setting LLM: ChatLiteLLM
+[5/50] sample=S107 Execution completed | answered | Evaluation pending
+[6/50] sample=S115 Started
+2026-12-02 10:02:50,274 - WARNING - Setting LLM: ChatLiteLLM
+[6/50] sample=S115 Execution completed | answered | Evaluation pending
+[7/50] sample=S123 Started
+2026-12-02 10:03:01,540 - WARNING - Setting LLM: ChatLiteLLM
+[7/50] sample=S123 Execution completed | answered | Evaluation pending
+[8/50] sample=S176 Started
+2026-12-02 10:03:19,638 - WARNING - Setting LLM: ChatLiteLLM
+[8/50] sample=S176 Execution completed | answered | Evaluation pending
+[9/50] sample=S183 Started
+2026-12-02 10:03:39,480 - WARNING - Setting LLM: ChatLiteLLM
+[9/50] sample=S183 Execution completed | answered | Evaluation pending
+[10/50] sample=S185 Started
+2026-12-02 10:03:58,556 - WARNING - Setting LLM: ChatLiteLLM
+[10/50] sample=S185 Execution completed | answered | Evaluation pending
+[11/50] sample=S188 Started
+2026-12-02 10:04:09,094 - WARNING - Setting LLM: ChatLiteLLM
+[11/50] sample=S188 Execution completed | answered | Evaluation pending
+[12/50] sample=S192 Started
+2026-12-02 10:04:20,403 - WARNING - Setting LLM: ChatLiteLLM
+[12/50] sample=S192 Execution completed | answered | Evaluation pending
+[13/50] sample=S195 Started
+2026-12-02 10:04:33,703 - WARNING - Setting LLM: ChatLiteLLM
+[13/50] sample=S195 Execution completed | answered | Evaluation pending
+[14/50] sample=S198 Started
+2026-12-02 10:04:44,032 - WARNING - Setting LLM: ChatLiteLLM
+[14/50] sample=S198 Execution completed | answered | Evaluation pending
+[15/50] sample=S200 Started
+2026-12-02 10:04:54,993 - WARNING - Setting LLM: ChatLiteLLM
+[15/50] sample=S200 Execution completed | answered | Evaluation pending
+[16/50] sample=S9 Started
+2026-12-02 10:05:08,542 - WARNING - Setting LLM: ChatLiteLLM
+[16/50] sample=S9 Execution completed | answered | Evaluation pending
+[17/50] sample=S19 Started
+2026-12-02 10:05:31,972 - WARNING - Setting LLM: ChatLiteLLM
+[17/50] sample=S19 Execution completed | answered | Evaluation pending
+[18/50] sample=S34 Started
+2026-12-02 10:05:49,337 - WARNING - Setting LLM: ChatLiteLLM
+[18/50] sample=S34 Execution completed | answered | Evaluation pending
+[19/50] sample=S36 Started
+2026-12-02 10:06:14,664 - WARNING - Setting LLM: ChatLiteLLM
+[19/50] sample=S36 Execution completed | answered | Evaluation pending
+[20/50] sample=S41 Started
+2026-12-02 10:06:50,237 - WARNING - Setting LLM: ChatLiteLLM
+[20/50] sample=S41 Execution completed | answered | Evaluation pending
+[21/50] sample=S42 Started
+2026-12-02 10:07:13,631 - WARNING - Setting LLM: ChatLiteLLM
+[21/50] sample=S42 Execution completed | answered | Evaluation pending
+[22/50] sample=S50 Started
+2026-12-02 10:07:36,142 - WARNING - Setting LLM: ChatLiteLLM
+[22/50] sample=S50 Execution completed | answered | Evaluation pending
+[23/50] sample=S52 Started
+2026-12-02 10:08:01,035 - WARNING - Setting LLM: ChatLiteLLM
+[23/50] sample=S52 Execution completed | answered | Evaluation pending
+[24/50] sample=S57 Started
+2026-12-02 10:08:20,294 - WARNING - Setting LLM: ChatLiteLLM
+[24/50] sample=S57 Execution completed | answered | Evaluation pending
+[25/50] sample=S59 Started
+2026-12-02 10:08:31,347 - WARNING - Setting LLM: ChatLiteLLM
+[25/50] sample=S59 Execution completed | abstained | reason=other_stop | Evaluation pending
+[26/50] sample=S63 Started
+2026-12-02 10:08:45,465 - WARNING - Setting LLM: ChatLiteLLM
+[26/50] sample=S63 Execution completed | answered | Evaluation pending
+[27/50] sample=S64 Started
+2026-12-02 10:09:09,135 - WARNING - Setting LLM: ChatLiteLLM
+[27/50] sample=S64 Execution completed | answered | Evaluation pending
+[28/50] sample=S72 Started
+2026-12-02 10:09:27,804 - WARNING - Setting LLM: ChatLiteLLM
+[28/50] sample=S72 Execution completed | answered | Evaluation pending
+[29/50] sample=S77 Started
+2026-12-02 10:09:38,800 - WARNING - Setting LLM: ChatLiteLLM
+[29/50] sample=S77 Execution completed | abstained | reason=model_stop | Evaluation pending
+[30/50] sample=S97 Started
+2026-12-02 10:09:54,182 - WARNING - Setting LLM: ChatLiteLLM
+[30/50] sample=S97 Execution completed | answered | Evaluation pending
+[31/50] sample=S100 Started
+2026-12-02 10:10:12,625 - WARNING - Setting LLM: ChatLiteLLM
+[31/50] sample=S100 Execution completed | answered | Evaluation pending
+[32/50] sample=S106 Started
+2026-12-02 10:10:25,723 - WARNING - Setting LLM: ChatLiteLLM
+[32/50] sample=S106 Execution completed | answered | Evaluation pending
+[33/50] sample=S113 Started
+2026-12-02 10:10:48,954 - WARNING - Setting LLM: ChatLiteLLM
+[33/50] sample=S113 Execution completed | abstained | reason=model_stop | Evaluation pending
+[34/50] sample=S117 Started
+2026-12-02 10:11:13,877 - WARNING - Setting LLM: ChatLiteLLM
+[34/50] sample=S117 Execution completed | answered | Evaluation pending
+[35/50] sample=S119 Started
+2026-12-02 10:11:25,016 - WARNING - Setting LLM: ChatLiteLLM
+[35/50] sample=S119 Execution completed | answered | Evaluation pending
+[36/50] sample=S124 Started
+2026-12-02 10:11:39,555 - WARNING - Setting LLM: ChatLiteLLM
+[36/50] sample=S124 Execution completed | answered | Evaluation pending
+[37/50] sample=S131 Started
+2026-12-02 10:11:56,758 - WARNING - Setting LLM: ChatLiteLLM
+[37/50] sample=S131 Execution completed | answered | Evaluation pending
+[38/50] sample=S135 Started
+2026-12-02 10:12:08,123 - WARNING - Setting LLM: ChatLiteLLM
+[38/50] sample=S135 Execution completed | answered | Evaluation pending
+[39/50] sample=S137 Started
+2026-12-02 10:12:34,770 - WARNING - Setting LLM: ChatLiteLLM
+[39/50] sample=S137 Execution completed | answered | Evaluation pending
+[40/50] sample=S141 Started
+2026-12-02 10:12:48,192 - WARNING - Setting LLM: ChatLiteLLM
+[40/50] sample=S141 Execution completed | answered | Evaluation pending
+[41/50] sample=S146 Started
+2026-12-02 10:12:58,691 - WARNING - Setting LLM: ChatLiteLLM
+[41/50] sample=S146 Execution completed | answered | Evaluation pending
+[42/50] sample=S149 Started
+2026-12-02 10:13:19,807 - WARNING - Setting LLM: ChatLiteLLM
+[42/50] sample=S149 Execution completed | answered | Evaluation pending
+[43/50] sample=S152 Started
+2026-12-02 10:13:29,793 - WARNING - Setting LLM: ChatLiteLLM
+[43/50] sample=S152 Execution completed | answered | Evaluation pending
+[44/50] sample=S158 Started
+2026-12-02 10:13:41,894 - WARNING - Setting LLM: ChatLiteLLM
+[44/50] sample=S158 Execution completed | answered | Evaluation pending
+[45/50] sample=S165 Started
+2026-12-02 10:13:59,233 - WARNING - Setting LLM: ChatLiteLLM
+[45/50] sample=S165 Execution completed | answered | Evaluation pending
+[46/50] sample=S173 Started
+2026-12-02 10:14:12,557 - WARNING - Setting LLM: ChatLiteLLM
+[46/50] sample=S173 Execution completed | answered | Evaluation pending
+[47/50] sample=S175 Started
+2026-12-02 10:14:30,667 - WARNING - Setting LLM: ChatLiteLLM
+[47/50] sample=S175 Execution completed | answered | Evaluation pending
+[48/50] sample=S187 Started
+2026-12-02 10:14:41,118 - WARNING - Setting LLM: ChatLiteLLM
+[48/50] sample=S187 Execution completed | answered | Evaluation pending
+[49/50] sample=S193 Started
+2026-12-02 10:14:51,010 - WARNING - Setting LLM: ChatLiteLLM
+[49/50] sample=S193 Execution completed | answered | Evaluation pending
+[50/50] sample=S197 Started
+2026-12-02 10:15:01,133 - WARNING - Setting LLM: ChatLiteLLM
+[50/50] sample=S197 Execution completed | answered | Evaluation pending
+Individual Results: Hidden (50 items)
+💡 Set include_item_results=True to view them
+
+──────────────────────────────────────────────────
+🧪 Experiment: ark_v1_1-qwen3.8:27b-crlt-development-bool_em-50items
+📋 Run name: ark_v1_1-qwen3.8:27b-crlt-development-bool_em-50items - 2026-12-02T09:00:59.214479Z - crlt development experiment (full_split) with 50 selected items and Boolean exact-match and end-to-end accuracy evaluation.
+50 items
+Evaluations:
+  • boolean_exact_match
+
+Average Scores:
+  • boolean_exact_match: 0.860
+
+Run Evaluations:
+  • EM_planned_count: 50.000
+  • EM_completed_count: 50.000
+  • EM_execution_failed_count: 0.000
+  • EM_scored_count: 50.000
+  • EM_correct_count: 43.000
+  • EM_abstained_count: 3.000
+    💭 {"termination_reason_counts": {"other_stop": 1, "model_stop": 2}}
+  • EM_assessment_complete: 1.000
+    💭 {"issues": []}
+  • end_to_end_accuracy: 0.860
+    💭 Correct answers / all planned items. Classified execution failures count as unsuccessful attempts. 
+  • EM_execution_failure_rate: 0.000
+
+🔗 Dataset Run:
+   http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmwdabkr6007krm7tdcd7ih5u/runs/30f6fdc051048772
+Dataset run ID: 30f6fdc051048772
+Dataset run URL: http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmwdabkr6007krm7tdcd7ih5u/runs/30f6fdc051048772
+Run record: /Users/chriswkh/KG_Agent/results/experiments/development/20261202-100058_ark_v1_1-qwen3.8_27b-crlt-development-bool_em-50items.json

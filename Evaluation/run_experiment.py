@@ -2,6 +2,9 @@
 
 import os
 import logging
+import sys
+import json
+from datetime import datetime
 from pathlib import Path
 from functools import partial
 from dotenv import load_dotenv
@@ -15,8 +18,9 @@ from Evaluation.evaluators import (
     graph_grounding_summary_evaluator,
     boolean_exact_match_evaluator,
 )
-from Evaluation.dataset_loader import load_gtsqa_sample
+from Evaluation.dataset_loader import gtsqa_ua_paths, load_gtsqa_sample
 from Evaluation.prepare_dataset import prepare_dataset
+from Evaluation.splits import resolve_selection
 from Evaluation.langfuse_support import (
     initialize_langfuse,
     create_langfuse_callback,
@@ -25,86 +29,52 @@ from Evaluation.langfuse_support import (
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
+
+# ======================================================================
 # Experiment configuration
-AGENT_VERSION = "ark_v1" # 'ark_v1', 'ark_v1_1'
+# ======================================================================
+
+# Choose the Agent
+AGENT_VERSION = "ark_v1" # "ark_v1" (CRLT only), "ark_v1_1", "ark_v2"
+
 # Choose the dataset
-DATASET_TYPE = "crlt" # “gtsqa”, "gtsqa_ua" or "crlt"
-DATASET_NAME = "CR-LT-KGQA" #"gtsqa-development", "gtsqa-ua-development" or "CR-LT-KGQA"
-# Select exactly which samples to run, in this order.
-# Sample IDs for GTSQA:
-# SAMPLE_IDS = (
-#     13311,
-#     37715,
-#     40154,
-#     42587,
-#     4519,
-#     8865,
-#     16154,
-#     31606,
-#     33122,
-#     40487,
-#     1012,
-#     41371,
-# )
-# Sample IDs for GTSQA_UA:
-# SAMPLE_IDS = (
-#     "13311-original",
-#     "13311-ua-01",
-#     "37715-original",
-#     "37715-ua-01",
-#     "40154-original",
-#     "40154-ua-01",
-#     "42587-original",
-#     "42587-ua-01",
-#     "4519-original",
-#     "4519-ua-01",
-#     "8865-original",
-#     "8865-ua-01",
-#     "16154-original",
-#     "16154-ua-01",
-#     "31606-original",
-#     "31606-ua-01",
-#     "33122-original",
-#     "33122-ua-01",
-#     "40487-original",
-#     "40487-ua-01",
-#     "1012-original",
-#     "1012-ua-01",
-#     "41371-original",
-    # "41371-ua-01",
-# )
-# Sample IDs for CR-LT-KGQA:
-SAMPLE_IDS = (
-    "S2",
-    "S3",
-    "S101",
-    "S104",
-    "S107",
-    "S115",
-    "S123",
-    "S176",
-    "S183",
-    "S185",
-    "S188",
-    "S192",
-    "S195",
-    "S198",
-    "S200",
-)
+DATASET_TYPE = "crlt" # "gtsqa", "gtsqa_ua" or "crlt"
+
+# Choose the split. Sample IDs and the Langfuse dataset name come from
+# Dataset/splits/<dataset>_splits.json, so development and test never mix.
+SPLIT = "development" # "development" or "test"
+
+# None runs the whole split in manifest order.
+# A tuple runs only these samples, in this order; every ID must belong to SPLIT.
+# GTSQA IDs are integers (e.g. 13311), GTSQA_UA IDs are strings
+# (e.g. "13311-original", "13311-ua-01"), CRLT IDs are strings (e.g. "S2").
+SAMPLE_IDS = None
+
 # Allow creation of missing datasets and items.
-SYNC_MISSING_ITEMS = False
+SYNC_MISSING_ITEMS = True
+
 # Update existing items when local content changes.
 UPDATE_EXISTING_ITEMS = False
 ENV_FILE = PROJECT_ROOT / ".env"
+# Terminal output (.log) and a compact record of each run (.json) are saved here,
+# in one folder per split, so development and test runs stay apart.
+RESULTS_DIR = PROJECT_ROOT / "results" / "experiments" / SPLIT
 
 # Print detailed Agent messages when debugging.
 AGENT_VERBOSE = False
 
 AGENT_CONFIG = {
     "complete_answer_qids": DATASET_TYPE == "gtsqa",
+    # ARK v2 only: show known entities and their common neighbours in Step 2.1.
+    # Written explicitly so the setting is recorded in the experiment metadata.
+    "known_entities_hint": True,
+    # ARK v2 only: split the request into constraints and show them with their status in the summary.
+    "request_decomposition": False,
+    # ARK v2 only: output token limit of the reasoning and answer generation nodes (other nodes keep the LLM default).
+    "reasoning_max_tokens": 3000,
     "llm": {
         # "model": "deepseek/deepseek-chat", # "deepseek/deepseek-chat" for openrouter, "qwen3.5:9b" and "qwen3.8:2.7b" for litellm
-        "model": "qwen3.8:27b", # "deepseek/deepseek-chat" for openrouter, "qwen3.5:9b" and "qwen3.8:2.7b" for litellm
+        "model": "qwen3.8:27b", # "deepseek/deepseek-chat" and "qwen/qwen3.8-27b" for openrouter, "qwen3.5:9b" and "qwen3.8:27b" for litellm
         "temperature": 0.9,
         "top_p": 0.9,
         "seed": 42,
@@ -112,7 +82,82 @@ AGENT_CONFIG = {
 }
 
 
+class _Tee:
+    """Send everything written to a terminal stream also to a log file."""
+
+    def __init__(self, stream, log_file):
+        self.stream = stream
+        self.log_file = log_file
+
+    def write(self, text):
+        self.stream.write(text)
+        self.log_file.write(text)
+        return len(text)
+
+    def flush(self):
+        self.stream.flush()
+        self.log_file.flush()
+
+    def __getattr__(self, name):
+        # isatty, fileno, encoding, ... come from the terminal stream
+        return getattr(self.stream, name)
+
+
+def _write_run_record(path, *, result, execution_records, experiment_name, started_at):
+    """
+    Save a compact record of one run: run identifiers, agent configuration, run-level scores,
+    and one entry per planned item. Failed items are not in result.item_results,
+    so they appear with their execution record only (no answer, no scores).
+    """
+    item_results = {
+        getattr(item_result.item, "id", None): item_result
+        for item_result in result.item_results
+    }
+
+    items = []
+    for item_id, record in execution_records.items():
+        item_result = item_results.get(item_id)
+        output = item_result.output if item_result and isinstance(item_result.output, dict) else {}
+        # Only ARK v2 returns an exploration trace with steps
+        steps = (output.get("exploration") or {}).get("steps")
+        items.append(
+            {
+                **record,
+                "answer": output.get("answer_payload"),
+                "steps": len(steps) if steps is not None else None,
+                "scores": (
+                    {evaluation.name: evaluation.value for evaluation in item_result.evaluations}
+                    if item_result
+                    else {}
+                ),
+            }
+        )
+
+    data = {
+        "run": {
+            "experiment_name": experiment_name,
+            "run_name": result.run_name,
+            "dataset_run_id": result.dataset_run_id,
+            "dataset_run_url": result.dataset_run_url,
+            "started_at": f"{started_at:%Y-%m-%d %H:%M:%S}",
+            "agent_version": AGENT_VERSION,
+            "dataset_type": DATASET_TYPE,
+            "split": SPLIT,
+            "agent_config": AGENT_CONFIG,
+        },
+        "summary": {evaluation.name: evaluation.value for evaluation in result.run_evaluations},
+        "items": items,
+    }
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
+
+
 def main() -> None:
+    # Resolve the sample selection first, before any remote call.
+    selection = resolve_selection(DATASET_TYPE, SPLIT, SAMPLE_IDS)
+    dataset_name = selection["dataset_name"]
+    sample_ids = selection["sample_ids"]
+    selection_mode = selection["selection_mode"]
+
     # Select item and run evaluators for the dataset.
     if DATASET_TYPE == "gtsqa":
         item_evaluators = [entity_exact_match_evaluator, graph_grounding_evaluator,]
@@ -139,8 +184,33 @@ def main() -> None:
 
     else:
         raise ValueError(f"Unsupported dataset type: {DATASET_TYPE}")
-    # Define the Experiment name: agent-model-dataset-evaluator-item count.
-    experiment_name = f"{AGENT_VERSION}-{AGENT_CONFIG['llm']['model']}-{DATASET_TYPE}-{evaluator_label}-{len(SAMPLE_IDS)}items"
+    # Define the Experiment name: agent-model-dataset-split[-manual]-evaluator-item count.
+    split_label = SPLIT if selection_mode == "full_split" else f"{SPLIT}-manual"
+    # ARK v2 runs carry the switch settings, e.g. h1d0 = known entities hint on, request decomposition off.
+    config_label = ""
+    if AGENT_VERSION == "ark_v2":
+        config_label = (
+            f"-h{int(AGENT_CONFIG.get('known_entities_hint', False))}"
+            f"d{int(AGENT_CONFIG.get('request_decomposition', False))}"
+        )
+    experiment_name = f"{AGENT_VERSION}{config_label}-{AGENT_CONFIG['llm']['model']}-{DATASET_TYPE}-{split_label}-{evaluator_label}-{len(sample_ids)}items"
+
+    # From here on, everything printed in the terminal also goes to results/experiments/<split>/<start time>_<name>.log.
+    # The log is line buffered, so it is complete up to the last line even if the run stops early;
+    # the streams are not restored because the process ends with main().
+    started_at = datetime.now()
+    file_stem = f"{started_at:%Y%m%d-%H%M%S}_{experiment_name.replace(':', '_')}"
+    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+    log_file = open(RESULTS_DIR / f"{file_stem}.log", "w", encoding="utf-8", buffering=1)
+    sys.stdout = _Tee(sys.stdout, log_file)
+    sys.stderr = _Tee(sys.stderr, log_file)
+
+    print(f"Experiment: {experiment_name}", flush=True)
+    print(
+        f"Selection: {DATASET_TYPE} | split={SPLIT} | mode={selection_mode} | "
+        f"items={len(sample_ids)} | Langfuse dataset={dataset_name}",
+        flush=True,
+    )
 
     if not ENV_FILE.is_file():
         raise FileNotFoundError(
@@ -165,6 +235,12 @@ def main() -> None:
 
     # Load only the selected Agent adapter.
     if AGENT_VERSION == "ark_v1":
+        # ARK v1 is only evaluated on CRLT; stop before a Langfuse run is created.
+        if DATASET_TYPE != "crlt":
+            raise ValueError(
+                f"ARK v1 supports only the CRLT dataset, got: {DATASET_TYPE}"
+            )
+
         from Evaluation.adapters.ark_v1 import run_ark_v1, AgentExecutionError
 
         run_agent = run_ark_v1
@@ -174,6 +250,11 @@ def main() -> None:
 
         run_agent = run_ark_v1_1
 
+    elif AGENT_VERSION == "ark_v2":
+        from Evaluation.adapters.ark_v2 import run_ark_v2, AgentExecutionError
+
+        run_agent = run_ark_v2
+
     else:
         raise ValueError(f"Unsupported Agent: {AGENT_VERSION}")
 
@@ -182,9 +263,10 @@ def main() -> None:
     try:
         selected_items = prepare_dataset(
             client=client,
-            dataset_name=DATASET_NAME,
-            sample_ids=SAMPLE_IDS,
+            dataset_name=dataset_name,
+            sample_ids=sample_ids,
             dataset_type=DATASET_TYPE,
+            split=SPLIT,
             sync_missing_items=SYNC_MISSING_ITEMS,
             update_existing_items=UPDATE_EXISTING_ITEMS,
         )
@@ -265,14 +347,20 @@ def main() -> None:
                     }
                 elif DATASET_TYPE == "gtsqa":
                     sample_id = int(item.metadata["sample_id"])
-                    sample = load_gtsqa_sample(sample_id)
+                    sample = load_gtsqa_sample(sample_id, split=SPLIT)
                 else:
+                    # ARK v1.1 and ARK v2 share this GTSQA_UA loader, so both Agents receive the same samples.
                     from ark_v1_1.adapters.gtsqa_ua import (
                         load_gtsqa_ua_sample,
                     )
 
                     sample_id = str(item.metadata["sample_id"])
-                    sample = load_gtsqa_ua_sample(sample_id)
+                    ua_gold_path, ua_input_path = gtsqa_ua_paths(SPLIT)
+                    sample = load_gtsqa_ua_sample(
+                        sample_id,
+                        gold_path=ua_gold_path,
+                        input_path=ua_input_path,
+                    )
 
                 if sample["question"] != item.input:
                     raise ValueError(
@@ -354,7 +442,7 @@ def main() -> None:
         result = client.run_experiment(
             name=experiment_name,
             description=(
-                f"{DATASET_TYPE} development experiment with "
+                f"{DATASET_TYPE} {SPLIT} experiment ({selection_mode}) with "
                 f"{len(selected_items)} selected items "
                 f"and {evaluation_description}."
             ),
@@ -367,7 +455,9 @@ def main() -> None:
                 "agent_version": AGENT_VERSION,
                 "agent_config": AGENT_CONFIG,
                 "dataset_type": DATASET_TYPE,
-                "dataset": DATASET_NAME,
+                "dataset": dataset_name,
+                "split": SPLIT,
+                "selection_mode": selection_mode,
                 "sample_count": len(selected_items),
             },
         )
@@ -375,6 +465,16 @@ def main() -> None:
         print(result.format())
         print("Dataset run ID:", result.dataset_run_id)
         print("Dataset run URL:", result.dataset_run_url)
+
+        record_path = RESULTS_DIR / f"{file_stem}.json"
+        _write_run_record(
+            record_path,
+            result=result,
+            execution_records=execution_records,
+            experiment_name=experiment_name,
+            started_at=started_at,
+        )
+        print("Run record:", record_path)
 
     finally:
         client.shutdown()
