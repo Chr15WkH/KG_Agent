@@ -1,0 +1,164 @@
+Experiment: ark_v2-h0d0-qwen3.8:27b-gtsqa-development-entity_em+grounding-38items
+Selection: gtsqa | split=development | mode=full_split | items=38 | Langfuse dataset=gtsqa-development
+Dataset ready: gtsqa-development | Selected: 38 | Created: 0 | Updated: 0
+[1/38] sample=13311 Started
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-30 10:13:37,476 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|                                                                                                                  | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 8044.94it/s]
+2026-11-30 10:13:40,493 - WARNING - Setting LLM: ChatLiteLLM
+[1/38] sample=13311 Execution completed | answered | Evaluation pending
+[2/38] sample=37715 Started
+2026-11-30 10:14:23,706 - WARNING - Setting LLM: ChatLiteLLM
+[2/38] sample=37715 Execution completed | answered | Evaluation pending
+[3/38] sample=40154 Started
+2026-11-30 10:15:20,303 - WARNING - Setting LLM: ChatLiteLLM
+[3/38] sample=40154 Execution completed | answered | Evaluation pending
+[4/38] sample=42587 Started
+2026-11-30 10:16:49,991 - WARNING - Setting LLM: ChatLiteLLM
+[4/38] sample=42587 Execution completed | answered | Evaluation pending
+[5/38] sample=4519 Started
+2026-11-30 10:17:30,518 - WARNING - Setting LLM: ChatLiteLLM
+[5/38] sample=4519 Execution completed | answered | Evaluation pending
+[6/38] sample=8865 Started
+2026-11-30 10:18:17,764 - WARNING - Setting LLM: ChatLiteLLM
+[6/38] sample=8865 Execution completed | answered | Evaluation pending
+[7/38] sample=16154 Started
+2026-11-30 10:19:20,308 - WARNING - Setting LLM: ChatLiteLLM
+[7/38] sample=16154 Execution completed | answered | Evaluation pending
+[8/38] sample=31606 Started
+2026-11-30 10:20:54,592 - WARNING - Setting LLM: ChatLiteLLM
+[8/38] sample=31606 Execution completed | answered | Evaluation pending
+[9/38] sample=33122 Started
+2026-11-30 10:22:09,311 - WARNING - Setting LLM: ChatLiteLLM
+[9/38] sample=33122 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[10/38] sample=40487 Started
+2026-11-30 10:25:30,200 - WARNING - Setting LLM: ChatLiteLLM
+[10/38] sample=40487 Execution completed | answered | Evaluation pending
+[11/38] sample=1012 Started
+2026-11-30 10:26:33,847 - WARNING - Setting LLM: ChatLiteLLM
+[11/38] sample=1012 Execution completed | answered | Evaluation pending
+[12/38] sample=41371 Started
+2026-11-30 10:27:37,034 - WARNING - Setting LLM: ChatLiteLLM
+[12/38] sample=41371 Execution completed | answered | Evaluation pending
+[13/38] sample=29248 Started
+2026-11-30 10:28:34,711 - WARNING - Setting LLM: ChatLiteLLM
+[13/38] sample=29248 Execution completed | answered | Evaluation pending
+[14/38] sample=35550 Started
+2026-11-30 10:29:30,101 - WARNING - Setting LLM: ChatLiteLLM
+[14/38] sample=35550 Execution completed | answered | Evaluation pending
+[15/38] sample=37564 Started
+2026-11-30 10:32:08,562 - WARNING - Setting LLM: ChatLiteLLM
+[15/38] sample=37564 Execution completed | answered | Evaluation pending
+[16/38] sample=1734 Started
+2026-11-30 10:33:36,864 - WARNING - Setting LLM: ChatLiteLLM
+[16/38] sample=1734 Execution completed | answered | Evaluation pending
+[17/38] sample=34508 Started
+2026-11-30 10:34:56,795 - WARNING - Setting LLM: ChatLiteLLM
+[17/38] sample=34508 Execution completed | answered | Evaluation pending
+[18/38] sample=37366 Started
+2026-11-30 10:36:15,993 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+[18/38] sample=37366 Execution completed | answered | Evaluation pending
+[19/38] sample=5902 Started
+2026-11-30 10:40:43,071 - WARNING - Setting LLM: ChatLiteLLM
+[19/38] sample=5902 Execution completed | answered | Evaluation pending
+[20/38] sample=10699 Started
+2026-11-30 10:41:33,160 - WARNING - Setting LLM: ChatLiteLLM
+[20/38] sample=10699 Execution completed | answered | Evaluation pending
+[21/38] sample=26818 Started
+2026-11-30 10:43:55,134 - WARNING - Setting LLM: ChatLiteLLM
+[21/38] sample=26818 Execution completed | answered | Evaluation pending
+[22/38] sample=32536 Started
+2026-11-30 10:44:47,705 - WARNING - Setting LLM: ChatLiteLLM
+[22/38] sample=32536 Execution completed | answered | Evaluation pending
+[23/38] sample=38861 Started
+2026-11-30 10:45:50,667 - WARNING - Setting LLM: ChatLiteLLM
+[23/38] sample=38861 Execution completed | answered | Evaluation pending
+[24/38] sample=42600 Started
+2026-11-30 10:46:49,661 - WARNING - Setting LLM: ChatLiteLLM
+[24/38] sample=42600 Execution completed | answered | Evaluation pending
+[25/38] sample=11794 Started
+2026-11-30 10:47:30,026 - WARNING - Setting LLM: ChatLiteLLM
+[25/38] sample=11794 Execution completed | answered | Evaluation pending
+[26/38] sample=40448 Started
+2026-11-30 10:48:44,221 - WARNING - Setting LLM: ChatLiteLLM
+[26/38] sample=40448 Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[27/38] sample=40560 Started
+2026-11-30 10:50:48,181 - WARNING - Setting LLM: ChatLiteLLM
+[27/38] sample=40560 Execution completed | answered | Evaluation pending
+[28/38] sample=16747 Started
+2026-11-30 10:51:50,525 - WARNING - Setting LLM: ChatLiteLLM
+[28/38] sample=16747 Execution completed | answered | Evaluation pending
+[29/38] sample=24883 Started
+2026-11-30 10:52:44,366 - WARNING - Setting LLM: ChatLiteLLM
+[29/38] sample=24883 Execution completed | answered | Evaluation pending
+[30/38] sample=39707 Started
+2026-11-30 10:53:32,972 - WARNING - Setting LLM: ChatLiteLLM
+[30/38] sample=39707 Execution completed | answered | Evaluation pending
+[31/38] sample=14105 Started
+2026-11-30 10:55:22,003 - WARNING - Setting LLM: ChatLiteLLM
+[31/38] sample=14105 Execution completed | answered | Evaluation pending
+[32/38] sample=27579 Started
+2026-11-30 10:55:39,127 - WARNING - Setting LLM: ChatLiteLLM
+[32/38] sample=27579 Execution completed | answered | Evaluation pending
+[33/38] sample=24958 Started
+2026-11-30 10:55:53,580 - WARNING - Setting LLM: ChatLiteLLM
+[33/38] sample=24958 Execution completed | answered | Evaluation pending
+[34/38] sample=31330 Started
+2026-11-30 10:56:18,823 - WARNING - Setting LLM: ChatLiteLLM
+[34/38] sample=31330 Execution completed | answered | Evaluation pending
+[35/38] sample=9858 Started
+2026-11-30 10:56:42,406 - WARNING - Setting LLM: ChatLiteLLM
+[35/38] sample=9858 Execution completed | answered | Evaluation pending
+[36/38] sample=24117 Started
+2026-11-30 10:57:02,258 - WARNING - Setting LLM: ChatLiteLLM
+[36/38] sample=24117 Execution completed | answered | Evaluation pending
+[37/38] sample=13321 Started
+2026-11-30 10:57:20,811 - WARNING - Setting LLM: ChatLiteLLM
+[37/38] sample=13321 Execution completed | answered | Evaluation pending
+[38/38] sample=38738 Started
+2026-11-30 10:57:58,853 - WARNING - Setting LLM: ChatLiteLLM
+[38/38] sample=38738 Execution completed | answered | Evaluation pending
+Individual Results: Hidden (38 items)
+💡 Set include_item_results=True to view them
+
+──────────────────────────────────────────────────
+🧪 Experiment: ark_v2-h0d0-qwen3.8:27b-gtsqa-development-entity_em+grounding-38items
+📋 Run name: ark_v2-h0d0-qwen3.8:27b-gtsqa-development-entity_em+grounding-38items - 2026-11-30T09:13:32.836291Z - gtsqa development experiment (full_split) with 38 selected items and entity exact-match and graph evidence coverage evaluation.
+38 items
+Evaluations:
+  • entity_exact_match
+  • graph_evidence_coverage
+
+Average Scores:
+  • entity_exact_match: 0.789
+  • graph_evidence_coverage: 0.671
+
+Run Evaluations:
+  • EM_planned_count: 38.000
+  • EM_completed_count: 38.000
+  • EM_execution_failed_count: 0.000
+  • EM_scored_count: 38.000
+  • EM_correct_count: 30.000
+  • EM_abstained_count: 2.000
+    💭 {"termination_reason_counts": {"exploration_limit": 1, "anchor_attempt_limit": 1}}
+  • EM_assessment_complete: 1.000
+    💭 {"issues": []}
+  • end_to_end_accuracy: 0.789
+    💭 Correct answers / all planned items. Classified execution failures count as unsuccessful attempts. 
+  • EM_execution_failure_rate: 0.000
+  • GG_planned_count: 38.000
+  • GG_completed_count: 38.000
+  • GG_execution_failed_count: 0.000
+  • GG_scored_count: 38.000
+  • GG_assessment_complete: 1.000
+    💭 {"issues": []}
+  • mean_graph_evidence_coverage: 0.671
+    💭 {"coverage_sum": 25.5, "planned_count": 38, "definition": "Sum of completed-item evidence coverage / all planned items. Classified execution failures contribute zero."}
+  • GG_execution_failure_rate: 0.000
+
+🔗 Dataset Run:
+   http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmwc8e25u007erm7t163zkbhh/runs/3707be420b9a82cd
+Dataset run ID: 3707be420b9a82cd
+Dataset run URL: http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmwc8e25u007erm7t163zkbhh/runs/3707be420b9a82cd
+Run record: /Users/chriswkh/KG_Agent/results/experiments/20261130-101327_ark_v2-h0d0-qwen3.8_27b-gtsqa-development-entity_em+grounding-38items.json
