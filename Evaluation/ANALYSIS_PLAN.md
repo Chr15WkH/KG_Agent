@@ -126,9 +126,16 @@ Following the rules of Chapter 3 (Evaluation Pipeline):
 - After each run, the `error_message` of every failed item is checked; the number of reruns and their
   causes are reported for each version.
 
-Items known to require a rerun (seed 42):
-- ARK-V1.1, CR-LT-KGQA (20261203-211651): 1 item, connection error
-- ARK-V2 h1d0, GTSQA (20261203-144950): 1 item, connection error
+Items requiring a rerun, identified from `error_message`
+(`InternalServerError ... OpenAIException - Connection error`):
+- ARK-V1.1, CR-LT-KGQA, seed 42 (20261203-211651): S65
+- ARK-V2 h1d0, GTSQA, seed 42 (20261203-144950): 9029
+- ARK-V1.1, GTSQA, seed 43 (20261205-215912): 38126, 7488
+
+Each rerun sets `SAMPLE_IDS` in `run_experiment.py` to the affected items, uses the configuration of the
+original run and is stored as a separate run record; the analysis replaces the affected items by sample ID.
+All other failures in the test runs are OutputParserException errors, i.e. execution failures caused by
+the agent, and are not rerun. No timeout occurred in these runs.
 
 ## 4. Metrics
 
@@ -151,6 +158,11 @@ Items known to require a rerun (seed 42):
 - All metrics are reported for each run separately.
 - For P1–P3, the mean of the seed 42 and seed 43 results is reported in addition. ARK-V2 and ARK-V1.1
   are averaged in the same way.
+- For configurations run with both seeds (ARK-V1.1 and ARK-V2 h1d0), the run metrics and the
+  exploratory breakdowns are also reported as the mean of the two runs.
+- Tables and figures that compare only these configurations use the mean of the two runs.
+  Tables and figures that include a configuration run only once (e.g. ARK-V2 h0d0 or other models)
+  use the seed 42 results for all configurations, so that all columns rest on the same conditions.
 
 ### 5.2 Comparing Two Systems
 
@@ -204,19 +216,23 @@ All tests compare two systems A and B run with the same seed on the same set of 
 
 ## 6. Cost
 
-- Quantities per item: number of LLM calls, input tokens, output tokens (including reasoning tokens),
-  run time.
+- Quantities: number of LLM calls, input tokens and output tokens (including reasoning tokens) per item,
+  and the mean run time per item.
 - Sources:
   - the number of calls and the tokens are taken from the Langfuse traces (each item's trace is located
     through the experiment items);
-  - the run time is taken from the per-item timestamps in the local log and does not depend on Langfuse.
+  - the mean run time per item is the mean latency of the traces of a run, read from Langfuse through
+    the API rather than copied from the web interface. It is computed over all planned items, including
+    items with an incomplete trace: on the seed-42 GTSQA-UA runs, it agreed within a few seconds with
+    the total wall-clock time of the run divided by the number of items, also for the run with the most
+    export failures. For items that were rerun, the trace of the rerun replaces the interrupted trace.
 - Trace completeness: "Failed to export span batch" causes parts of a trace to be lost, so that calls and
   tokens are undercounted. The items running at the time of each export failure are identified from its
   timestamp and marked as incomplete; for ARK-V2, the number of calls in the trace is additionally
   checked against the number of steps in the local record. Incomplete items and execution failures are
   excluded from the statistics of calls and tokens.
-- Reported: the coverage of each run (items with a complete trace / planned items), and the mean and
-  median of each quantity.
+- Reported: the coverage of each run (items with a complete trace / planned items), the mean and median
+  of the number of calls and of the tokens, and the mean run time per item.
 - Cost is only described, not tested. Run time depends on server load, and the configurations were run at
   different times, so it serves only as a reference.
 
