@@ -1,0 +1,24 @@
+comparison,category,model,dataset,metric,test,system_a,system_b,run,status,n,mean_a,mean_b,diff,b,c,p_value,p_below_alpha,decision
+P1,primary,qwen3.8:27b,GTSQA,entity_em,McNemar,v2-h1d0,v1.1,rep1,ok,38,0.8684,0.5263,0.3421,13,0,0.000244141,True,
+P1,primary,qwen3.8:27b,GTSQA,entity_em,McNemar,v2-h1d0,v1.1,rep2,ok,38,0.8684,0.6316,0.2368,11,2,0.0225,True,
+P1,primary,qwen3.8:27b,GTSQA,entity_em,McNemar,v2-h1d0,v1.1,both runs,ok,38,0.8684,0.5789,0.2895,,,,,significant: A better (both runs)
+P2,primary,qwen3.8:27b,GTSQA,gec,sign test,v2-h1d0,v1.1,rep1,ok,38,0.7171,0.4408,0.2763,18,1,7.62939e-05,True,
+P2,primary,qwen3.8:27b,GTSQA,gec,sign test,v2-h1d0,v1.1,rep2,ok,38,0.7171,0.5329,0.1842,15,4,0.0192,True,
+P2,primary,qwen3.8:27b,GTSQA,gec,sign test,v2-h1d0,v1.1,both runs,ok,38,0.7171,0.4868,0.2303,,,,,significant: A better (both runs)
+P3,primary,qwen3.8:27b,GTSQA-UA,decision_accuracy,McNemar,v2-h1d0,v1.1,rep1,ok,24,0.8333,0.5417,0.2917,7,0,0.0156,True,
+P3,primary,qwen3.8:27b,GTSQA-UA,decision_accuracy,McNemar,v2-h1d0,v1.1,rep2,ok,24,0.8333,0.6250,0.2083,5,0,0.0625,False,
+P3,primary,qwen3.8:27b,GTSQA-UA,decision_accuracy,McNemar,v2-h1d0,v1.1,both runs,ok,24,0.8333,0.5833,0.2500,,,,,not significant: not significant in both runs
+S1,secondary,qwen3.8:27b,GTSQA,entity_em,McNemar,v2-h1d0,v2-h0d0,rep1,ok,38,0.8684,0.7895,0.0789,4,1,0.3750,False,not significant (single run)
+S1,secondary,qwen3.8:27b,GTSQA,gec,sign test,v2-h1d0,v2-h0d0,rep1,ok,38,0.7171,0.6711,0.0461,9,5,0.4240,False,not significant (single run)
+S1,secondary,qwen3.8:27b,GTSQA-UA,decision_accuracy,McNemar,v2-h1d0,v2-h0d0,rep1,ok,24,0.8333,0.7917,0.0417,3,2,1.0000,False,not significant (single run)
+S1,secondary,qwen3.8:27b,CR-LT-KGQA,boolean_em,McNemar,v2-h1d0,v2-h0d0,rep1,ok,50,0.9000,0.9000,0.0000,1,1,1.0000,False,not significant (single run)
+S2,secondary,qwen3.8:27b,CR-LT-KGQA,boolean_em,McNemar,v2-h1d0,v1.1,rep1,ok,50,0.9000,0.8400,0.0600,4,1,0.3750,False,not significant (single run)
+S3,secondary,qwen3.5:9b,GTSQA,entity_em,McNemar,v2-h1d0,v1.1,rep1,"pending: no run registered for v2-h1d0 rep1, v1.1 rep1",,,,,,,,,
+S3,secondary,qwen3.5:9b,GTSQA,gec,sign test,v2-h1d0,v1.1,rep1,"pending: no run registered for v2-h1d0 rep1, v1.1 rep1",,,,,,,,,
+S3,secondary,qwen3.5:9b,GTSQA-UA,decision_accuracy,McNemar,v2-h1d0,v1.1,rep1,"pending: no run registered for v2-h1d0 rep1, v1.1 rep1",,,,,,,,,
+S3,secondary,qwen3.5:9b,CR-LT-KGQA,boolean_em,McNemar,v2-h1d0,v1.1,rep1,"pending: no run registered for v2-h1d0 rep1, v1.1 rep1",,,,,,,,,
+S3,secondary,cloud model (to be selected),GTSQA,entity_em,McNemar,v2-h1d0,v1.1,rep1,"pending: no run registered for v2-h1d0 rep1, v1.1 rep1",,,,,,,,,
+S3,secondary,cloud model (to be selected),GTSQA,gec,sign test,v2-h1d0,v1.1,rep1,"pending: no run registered for v2-h1d0 rep1, v1.1 rep1",,,,,,,,,
+S3,secondary,cloud model (to be selected),GTSQA-UA,decision_accuracy,McNemar,v2-h1d0,v1.1,rep1,"pending: no run registered for v2-h1d0 rep1, v1.1 rep1",,,,,,,,,
+S3,secondary,cloud model (to be selected),CR-LT-KGQA,boolean_em,McNemar,v2-h1d0,v1.1,rep1,"pending: no run registered for v2-h1d0 rep1, v1.1 rep1",,,,,,,,,
+C1,consistency,qwen3.8:27b,CR-LT-KGQA,boolean_em,McNemar,v1.1,v1,rep1,ok,50,0.8400,0.7600,0.0800,8,4,0.3877,False,criterion met
