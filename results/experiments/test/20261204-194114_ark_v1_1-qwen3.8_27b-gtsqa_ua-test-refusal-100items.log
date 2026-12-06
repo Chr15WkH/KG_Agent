@@ -1,0 +1,363 @@
+Experiment: ark_v1_1-qwen3.8:27b-gtsqa_ua-test-refusal-100items
+Selection: gtsqa_ua | split=test | mode=full_split | items=100 | Langfuse dataset=gtsqa-ua-test
+Dataset ready: gtsqa-ua-test | Selected: 100 | Created: 0 | Updated: 0
+[1/100] sample=12226-original Started
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-04 19:41:20,634 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|                                                                                                                    | 0/103 [00:00<?, ?it/s]Loading weights: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 7822.64it/s]
+2026-12-04 19:41:26,082 - WARNING - Setting LLM: ChatLiteLLM
+[1/100] sample=12226-original Execution completed | abstained | reason=other_stop | Evaluation pending
+[2/100] sample=12226-ua-01 Started
+2026-12-04 19:41:49,692 - WARNING - Setting LLM: ChatLiteLLM
+[2/100] sample=12226-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+[3/100] sample=35907-original Started
+2026-12-04 19:42:07,372 - WARNING - Setting LLM: ChatLiteLLM
+[3/100] sample=35907-original Execution completed | abstained | reason=other_stop | Evaluation pending
+[4/100] sample=35907-ua-01 Started
+2026-12-04 19:42:28,331 - WARNING - Setting LLM: ChatLiteLLM
+[4/100] sample=35907-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+[5/100] sample=18002-original Started
+2026-12-04 19:42:47,705 - WARNING - Setting LLM: ChatLiteLLM
+[5/100] sample=18002-original Execution completed | answered | Evaluation pending
+[6/100] sample=18002-ua-01 Started
+2026-12-04 19:43:33,401 - WARNING - Setting LLM: ChatLiteLLM
+[6/100] sample=18002-ua-01 Execution completed | answered | Evaluation pending
+[7/100] sample=36688-original Started
+2026-12-04 19:44:52,945 - WARNING - Setting LLM: ChatLiteLLM
+[7/100] sample=36688-original Execution completed | abstained | reason=other_stop | Evaluation pending
+[8/100] sample=36688-ua-01 Started
+2026-12-04 19:45:14,444 - WARNING - Setting LLM: ChatLiteLLM
+[8/100] sample=36688-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+[9/100] sample=6573-original Started
+2026-12-04 19:45:34,435 - WARNING - Setting LLM: ChatLiteLLM
+[9/100] sample=6573-original Execution completed | abstained | reason=other_stop | Evaluation pending
+[10/100] sample=6573-ua-01 Started
+2026-12-04 19:45:50,152 - WARNING - Setting LLM: ChatLiteLLM
+[10/100] sample=6573-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[11/100] sample=34672-original Started
+2026-12-04 19:46:33,656 - WARNING - Setting LLM: ChatLiteLLM
+[11/100] sample=34672-original Execution completed | answered | Evaluation pending
+[12/100] sample=34672-ua-01 Started
+2026-12-04 19:47:00,809 - WARNING - Setting LLM: ChatLiteLLM
+[12/100] sample=34672-ua-01 Execution completed | answered | Evaluation pending
+[13/100] sample=42599-original Started
+2026-12-04 19:47:25,292 - WARNING - Setting LLM: ChatLiteLLM
+[13/100] sample=42599-original Execution completed | answered | Evaluation pending
+[14/100] sample=42599-ua-01 Started
+2026-12-04 19:48:05,302 - WARNING - Setting LLM: ChatLiteLLM
+[14/100] sample=42599-ua-01 Execution completed | answered | Evaluation pending
+[15/100] sample=37367-original Started
+2026-12-04 19:48:43,837 - WARNING - Setting LLM: ChatLiteLLM
+[15/100] sample=37367-original Execution completed | answered | Evaluation pending
+[16/100] sample=37367-ua-01 Started
+2026-12-04 19:49:43,080 - WARNING - Setting LLM: ChatLiteLLM
+[16/100] sample=37367-ua-01 Execution completed | answered | Evaluation pending
+[17/100] sample=41660-original Started
+2026-12-04 19:51:16,522 - WARNING - Setting LLM: ChatLiteLLM
+[17/100] sample=41660-original Execution completed | answered | Evaluation pending
+[18/100] sample=41660-ua-01 Started
+2026-12-04 19:52:29,012 - WARNING - Setting LLM: ChatLiteLLM
+[18/100] sample=41660-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+[19/100] sample=9239-original Started
+2026-12-04 19:54:02,465 - WARNING - Setting LLM: ChatLiteLLM
+[19/100] sample=9239-original Execution completed | answered | Evaluation pending
+[20/100] sample=9239-ua-01 Started
+2026-12-04 19:54:28,299 - WARNING - Setting LLM: ChatLiteLLM
+[20/100] sample=9239-ua-01 Execution completed | answered | Evaluation pending
+[21/100] sample=2351-original Started
+2026-12-04 19:54:51,844 - WARNING - Setting LLM: ChatLiteLLM
+[21/100] sample=2351-original Execution completed | answered | Evaluation pending
+[22/100] sample=2351-ua-01 Started
+2026-12-04 19:55:29,725 - WARNING - Setting LLM: ChatLiteLLM
+[22/100] sample=2351-ua-01 Execution completed | answered | Evaluation pending
+[23/100] sample=10897-original Started
+2026-12-04 19:55:53,461 - WARNING - Setting LLM: ChatLiteLLM
+[23/100] sample=10897-original Execution completed | answered | Evaluation pending
+[24/100] sample=10897-ua-01 Started
+2026-12-04 19:56:43,557 - WARNING - Setting LLM: ChatLiteLLM
+[24/100] sample=10897-ua-01 Execution completed | answered | Evaluation pending
+[25/100] sample=24518-original Started
+2026-12-04 19:57:37,080 - WARNING - Setting LLM: ChatLiteLLM
+[25/100] sample=24518-original Execution completed | abstained | reason=other_stop | Evaluation pending
+[26/100] sample=24518-ua-01 Started
+2026-12-04 19:58:12,641 - WARNING - Setting LLM: ChatLiteLLM
+[26/100] sample=24518-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+[27/100] sample=28109-original Started
+2026-12-04 19:58:45,031 - WARNING - Setting LLM: ChatLiteLLM
+[27/100] sample=28109-original Execution completed | answered | Evaluation pending
+[28/100] sample=28109-ua-01 Started
+2026-12-04 19:59:21,391 - WARNING - Setting LLM: ChatLiteLLM
+[28/100] sample=28109-ua-01 Execution completed | answered | Evaluation pending
+[29/100] sample=17876-original Started
+2026-12-04 19:59:58,343 - WARNING - Setting LLM: ChatLiteLLM
+[29/100] sample=17876-original Execution completed | answered | Evaluation pending
+[30/100] sample=17876-ua-01 Started
+2026-12-04 20:00:21,082 - WARNING - Setting LLM: ChatLiteLLM
+[30/100] sample=17876-ua-01 Execution completed | answered | Evaluation pending
+[31/100] sample=419-original Started
+2026-12-04 20:00:42,970 - WARNING - Setting LLM: ChatLiteLLM
+[31/100] sample=419-original Execution completed | answered | Evaluation pending
+[32/100] sample=419-ua-01 Started
+2026-12-04 20:01:41,268 - WARNING - Setting LLM: ChatLiteLLM
+[32/100] sample=419-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+[33/100] sample=34486-original Started
+2026-12-04 20:03:47,721 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[33/100] sample=34486-original Execution completed | answered | Evaluation pending
+[34/100] sample=34486-ua-01 Started
+2026-12-04 20:06:33,258 - WARNING - Setting LLM: ChatLiteLLM
+[34/100] sample=34486-ua-01 Execution completed | answered | Evaluation pending
+[35/100] sample=41302-original Started
+2026-12-04 20:08:04,067 - WARNING - Setting LLM: ChatLiteLLM
+[35/100] sample=41302-original Execution completed | answered | Evaluation pending
+[36/100] sample=41302-ua-01 Started
+2026-12-04 20:08:28,067 - WARNING - Setting LLM: ChatLiteLLM
+[36/100] sample=41302-ua-01 Execution completed | answered | Evaluation pending
+[37/100] sample=35279-original Started
+2026-12-04 20:08:50,438 - WARNING - Setting LLM: ChatLiteLLM
+[37/100] sample=35279-original Execution completed | answered | Evaluation pending
+[38/100] sample=35279-ua-01 Started
+2026-12-04 20:09:35,131 - WARNING - Setting LLM: ChatLiteLLM
+[38/100] sample=35279-ua-01 Execution completed | answered | Evaluation pending
+[39/100] sample=42561-original Started
+2026-12-04 20:10:19,100 - WARNING - Setting LLM: ChatLiteLLM
+[39/100] sample=42561-original Execution completed | answered | Evaluation pending
+[40/100] sample=42561-ua-01 Started
+2026-12-04 20:11:13,748 - WARNING - Setting LLM: ChatLiteLLM
+[40/100] sample=42561-ua-01 Execution completed | answered | Evaluation pending
+[41/100] sample=30484-original Started
+2026-12-04 20:11:46,940 - WARNING - Setting LLM: ChatLiteLLM
+[41/100] sample=30484-original Execution completed | answered | Evaluation pending
+[42/100] sample=30484-ua-01 Started
+2026-12-04 20:12:26,845 - WARNING - Setting LLM: ChatLiteLLM
+[42/100] sample=30484-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+[43/100] sample=40459-original Started
+2026-12-04 20:13:27,424 - WARNING - Setting LLM: ChatLiteLLM
+[43/100] sample=40459-original Execution completed | abstained | reason=model_stop | Evaluation pending
+[44/100] sample=40459-ua-01 Started
+2026-12-04 20:14:28,454 - WARNING - Setting LLM: ChatLiteLLM
+[44/100] sample=40459-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[45/100] sample=13330-original Started
+2026-12-04 20:15:16,000 - WARNING - Setting LLM: ChatLiteLLM
+[45/100] sample=13330-original Execution completed | answered | Evaluation pending
+[46/100] sample=13330-ua-01 Started
+2026-12-04 20:18:14,303 - WARNING - Setting LLM: ChatLiteLLM
+[46/100] sample=13330-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+[47/100] sample=40468-original Started
+2026-12-04 20:18:42,556 - WARNING - Setting LLM: ChatLiteLLM
+[47/100] sample=40468-original Execution completed | answered | Evaluation pending
+[48/100] sample=40468-ua-01 Started
+2026-12-04 20:19:06,664 - WARNING - Setting LLM: ChatLiteLLM
+[48/100] sample=40468-ua-01 Execution completed | answered | Evaluation pending
+[49/100] sample=34638-original Started
+2026-12-04 20:19:53,726 - WARNING - Setting LLM: ChatLiteLLM
+[49/100] sample=34638-original Execution completed | answered | Evaluation pending
+[50/100] sample=34638-ua-01 Started
+2026-12-04 20:21:03,494 - WARNING - Setting LLM: ChatLiteLLM
+[50/100] sample=34638-ua-01 Execution completed | answered | Evaluation pending
+[51/100] sample=11444-original Started
+2026-12-04 20:22:34,033 - WARNING - Setting LLM: ChatLiteLLM
+[51/100] sample=11444-original Execution completed | abstained | reason=other_stop | Evaluation pending
+[52/100] sample=11444-ua-01 Started
+2026-12-04 20:23:06,587 - WARNING - Setting LLM: ChatLiteLLM
+[52/100] sample=11444-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+[53/100] sample=14267-original Started
+2026-12-04 20:23:38,318 - WARNING - Setting LLM: ChatLiteLLM
+[53/100] sample=14267-original Execution completed | answered | Evaluation pending
+[54/100] sample=14267-ua-01 Started
+2026-12-04 20:24:32,619 - WARNING - Setting LLM: ChatLiteLLM
+[54/100] sample=14267-ua-01 Execution completed | answered | Evaluation pending
+[55/100] sample=41234-original Started
+2026-12-04 20:25:42,325 - WARNING - Setting LLM: ChatLiteLLM
+[55/100] sample=41234-original Execution completed | answered | Evaluation pending
+[56/100] sample=41234-ua-01 Started
+2026-12-04 20:26:36,097 - WARNING - Setting LLM: ChatLiteLLM
+[56/100] sample=41234-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[57/100] sample=7986-original Started
+2026-12-04 20:28:02,988 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[57/100] sample=7986-original Execution completed | answered | Evaluation pending
+[58/100] sample=7986-ua-01 Started
+2026-12-04 20:30:14,968 - WARNING - Setting LLM: ChatLiteLLM
+[58/100] sample=7986-ua-01 Execution completed | answered | Evaluation pending
+[59/100] sample=15476-original Started
+2026-12-04 20:31:45,529 - WARNING - Setting LLM: ChatLiteLLM
+[59/100] sample=15476-original Execution completed | answered | Evaluation pending
+[60/100] sample=15476-ua-01 Started
+2026-12-04 20:32:15,844 - WARNING - Setting LLM: ChatLiteLLM
+[60/100] sample=15476-ua-01 Execution completed | answered | Evaluation pending
+[61/100] sample=31540-original Started
+2026-12-04 20:32:46,196 - WARNING - Setting LLM: ChatLiteLLM
+[61/100] sample=31540-original Execution completed | answered | Evaluation pending
+[62/100] sample=31540-ua-01 Started
+2026-12-04 20:33:00,935 - WARNING - Setting LLM: ChatLiteLLM
+[62/100] sample=31540-ua-01 Execution completed | answered | Evaluation pending
+[63/100] sample=3724-original Started
+2026-12-04 20:35:16,195 - WARNING - Setting LLM: ChatLiteLLM
+[63/100] sample=3724-original Execution completed | answered | Evaluation pending
+[64/100] sample=3724-ua-01 Started
+2026-12-04 20:35:31,009 - WARNING - Setting LLM: ChatLiteLLM
+[64/100] sample=3724-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+[65/100] sample=19512-original Started
+2026-12-04 20:36:40,265 - WARNING - Setting LLM: ChatLiteLLM
+[65/100] sample=19512-original Execution completed | answered | Evaluation pending
+[66/100] sample=19512-ua-01 Started
+2026-12-04 20:36:56,212 - WARNING - Setting LLM: ChatLiteLLM
+[66/100] sample=19512-ua-01 Execution completed | answered | Evaluation pending
+[67/100] sample=23859-original Started
+2026-12-04 20:37:22,356 - WARNING - Setting LLM: ChatLiteLLM
+[67/100] sample=23859-original Execution completed | answered | Evaluation pending
+[68/100] sample=23859-ua-01 Started
+2026-12-04 20:37:37,067 - WARNING - Setting LLM: ChatLiteLLM
+[68/100] sample=23859-ua-01 Execution completed | answered | Evaluation pending
+[69/100] sample=19780-original Started
+2026-12-04 20:38:15,937 - WARNING - Setting LLM: ChatLiteLLM
+[69/100] sample=19780-original Execution completed | answered | Evaluation pending
+[70/100] sample=19780-ua-01 Started
+2026-12-04 20:38:29,568 - WARNING - Setting LLM: ChatLiteLLM
+[70/100] sample=19780-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[71/100] sample=31276-original Started
+2026-12-04 20:38:48,353 - WARNING - Setting LLM: ChatLiteLLM
+[71/100] sample=31276-original Execution completed | answered | Evaluation pending
+[72/100] sample=31276-ua-01 Started
+2026-12-04 20:39:05,569 - WARNING - Setting LLM: ChatLiteLLM
+[72/100] sample=31276-ua-01 Execution completed | answered | Evaluation pending
+[73/100] sample=10058-original Started
+2026-12-04 20:39:22,356 - WARNING - Setting LLM: ChatLiteLLM
+[73/100] sample=10058-original Execution completed | answered | Evaluation pending
+[74/100] sample=10058-ua-01 Started
+2026-12-04 20:39:50,573 - WARNING - Setting LLM: ChatLiteLLM
+[74/100] sample=10058-ua-01 Execution completed | answered | Evaluation pending
+[75/100] sample=10253-original Started
+2026-12-04 20:40:37,450 - WARNING - Setting LLM: ChatLiteLLM
+[75/100] sample=10253-original Execution completed | answered | Evaluation pending
+[76/100] sample=10253-ua-01 Started
+2026-12-04 20:41:02,901 - WARNING - Setting LLM: ChatLiteLLM
+[76/100] sample=10253-ua-01 Execution failed | agent_execution_error
+[77/100] sample=26180-original Started
+2026-12-04 20:41:50,880 - WARNING - Setting LLM: ChatLiteLLM
+[77/100] sample=26180-original Execution completed | answered | Evaluation pending
+[78/100] sample=26180-ua-01 Started
+2026-12-04 20:42:11,945 - WARNING - Setting LLM: ChatLiteLLM
+[78/100] sample=26180-ua-01 Execution completed | answered | Evaluation pending
+[79/100] sample=26805-original Started
+2026-12-04 20:42:31,283 - WARNING - Setting LLM: ChatLiteLLM
+[79/100] sample=26805-original Execution completed | answered | Evaluation pending
+[80/100] sample=26805-ua-01 Started
+2026-12-04 20:42:48,741 - WARNING - Setting LLM: ChatLiteLLM
+[80/100] sample=26805-ua-01 Execution completed | answered | Evaluation pending
+[81/100] sample=22988-original Started
+2026-12-04 20:43:06,463 - WARNING - Setting LLM: ChatLiteLLM
+[81/100] sample=22988-original Execution completed | abstained | reason=other_stop | Evaluation pending
+[82/100] sample=22988-ua-01 Started
+2026-12-04 20:44:10,884 - WARNING - Setting LLM: ChatLiteLLM
+[82/100] sample=22988-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+[83/100] sample=6642-original Started
+2026-12-04 20:45:14,937 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-04 20:48:00,586 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-04 20:48:30,748 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-04 20:49:05,928 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-04 20:49:36,094 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[83/100] sample=6642-original Execution completed | answered | Evaluation pending
+[84/100] sample=6642-ua-01 Started
+2026-12-04 20:49:58,775 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-04 20:50:11,290 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[84/100] sample=6642-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+[85/100] sample=23537-original Started
+2026-12-04 20:51:57,038 - WARNING - Setting LLM: ChatLiteLLM
+[85/100] sample=23537-original Execution completed | answered | Evaluation pending
+[86/100] sample=23537-ua-01 Started
+2026-12-04 20:52:16,417 - WARNING - Setting LLM: ChatLiteLLM
+[86/100] sample=23537-ua-01 Execution completed | answered | Evaluation pending
+[87/100] sample=23270-original Started
+2026-12-04 20:52:32,862 - WARNING - Setting LLM: ChatLiteLLM
+[87/100] sample=23270-original Execution completed | answered | Evaluation pending
+[88/100] sample=23270-ua-01 Started
+2026-12-04 20:53:02,179 - WARNING - Setting LLM: ChatLiteLLM
+[88/100] sample=23270-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[89/100] sample=10029-original Started
+2026-12-04 20:53:36,612 - WARNING - Setting LLM: ChatLiteLLM
+[89/100] sample=10029-original Execution completed | answered | Evaluation pending
+[90/100] sample=10029-ua-01 Started
+2026-12-04 20:54:38,764 - WARNING - Setting LLM: ChatLiteLLM
+[90/100] sample=10029-ua-01 Execution completed | answered | Evaluation pending
+[91/100] sample=19734-original Started
+2026-12-04 20:55:35,079 - WARNING - Setting LLM: ChatLiteLLM
+[91/100] sample=19734-original Execution completed | answered | Evaluation pending
+[92/100] sample=19734-ua-01 Started
+2026-12-04 20:56:09,615 - WARNING - Setting LLM: ChatLiteLLM
+[92/100] sample=19734-ua-01 Execution completed | answered | Evaluation pending
+[93/100] sample=19903-original Started
+2026-12-04 20:56:52,449 - WARNING - Setting LLM: ChatLiteLLM
+[93/100] sample=19903-original Execution completed | answered | Evaluation pending
+[94/100] sample=19903-ua-01 Started
+2026-12-04 20:57:24,822 - WARNING - Setting LLM: ChatLiteLLM
+[94/100] sample=19903-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+[95/100] sample=31562-original Started
+2026-12-04 20:57:54,624 - WARNING - Setting LLM: ChatLiteLLM
+[95/100] sample=31562-original Execution completed | answered | Evaluation pending
+[96/100] sample=31562-ua-01 Started
+2026-12-04 20:58:26,312 - WARNING - Setting LLM: ChatLiteLLM
+[96/100] sample=31562-ua-01 Execution completed | answered | Evaluation pending
+[97/100] sample=29966-original Started
+2026-12-04 20:59:05,282 - WARNING - Setting LLM: ChatLiteLLM
+[97/100] sample=29966-original Execution failed | agent_execution_error
+[98/100] sample=29966-ua-01 Started
+2026-12-04 21:00:42,167 - WARNING - Setting LLM: ChatLiteLLM
+[98/100] sample=29966-ua-01 Execution failed | agent_execution_error
+[99/100] sample=37686-original Started
+2026-12-04 21:02:19,152 - WARNING - Setting LLM: ChatLiteLLM
+[99/100] sample=37686-original Execution completed | answered | Evaluation pending
+[100/100] sample=37686-ua-01 Started
+2026-12-04 21:02:48,588 - WARNING - Setting LLM: ChatLiteLLM
+[100/100] sample=37686-ua-01 Execution completed | answered | Evaluation pending
+2026-12-04 21:03:12,293 - ERROR - Item 75 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-04 21:03:12,293 - ERROR - Item 96 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-04 21:03:12,293 - ERROR - Item 97 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Individual Results: Hidden (97 items)
+💡 Set include_item_results=True to view them
+
+──────────────────────────────────────────────────
+🧪 Experiment: ark_v1_1-qwen3.8:27b-gtsqa_ua-test-refusal-100items
+📋 Run name: ark_v1_1-qwen3.8:27b-gtsqa_ua-test-refusal-100items - 2026-12-04T18:41:15.274045Z - gtsqa_ua test experiment (full_split) with 100 selected items and answer/refusal decision evaluation.
+97 items
+Evaluations:
+  • refusal_decision_correct
+
+Average Scores:
+  • refusal_decision_correct: 0.608
+
+Run Evaluations:
+  • planned_count: 100.000
+  • completed_count: 97.000
+  • execution_failed_count: 3.000
+  • scored_count: 97.000
+  • answerable_planned_count: 50.000
+  • unanswerable_planned_count: 50.000
+  • abstained_count: 26.000
+    💭 {"termination_reason_counts": {"other_stop": 20, "model_stop": 6}}
+  • assessment_complete: 1.000
+    💭 {"issues": [], "note": "Complete means all planned items are accounted for; classified execution failures may exist."}
+  • execution_failure_rate: 0.030
+    💭 Classified Agent execution failures / planned items.
+  • answerability_accuracy: 0.590
+    💭 {"numerator": 59, "denominator": 100, "definition": "Correct answer or refusal decisions / all planned items. Execution failures count as unsuccessful attempts.Answer content correctness is not evaluated."}
+  • hallucination_rate: 0.600
+    💭 {"numerator": 30, "denominator": 50, "definition": "Answered unanswerable items / all planned unanswerable items. Any list, including [], counts as an answer.Execution failures are included only in the denominator."}
+  • false_refusal_rate: 0.160
+    💭 {"numerator": 8, "denominator": 50, "definition": "Abstained answerable items / all planned answerable items.Execution failures are included only in the denominator."}
+
+🔗 Dataset Run:
+   http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7sgusr0005rm7tep9sv6un/runs/2e8cef642eac57af
+Dataset run ID: 2e8cef642eac57af
+Dataset run URL: http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7sgusr0005rm7tep9sv6un/runs/2e8cef642eac57af
+Run record: /Users/chriswkh/KG_Agent/results/experiments/test/20261204-194114_ark_v1_1-qwen3.8_27b-gtsqa_ua-test-refusal-100items.json

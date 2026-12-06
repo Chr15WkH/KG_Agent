@@ -1,0 +1,382 @@
+Experiment: ark_v2-h1d0-qwen3.8:27b-gtsqa_ua-test-refusal-100items
+Selection: gtsqa_ua | split=test | mode=full_split | items=100 | Langfuse dataset=gtsqa-ua-test
+Dataset ready: gtsqa-ua-test | Selected: 100 | Created: 0 | Updated: 0
+[1/100] sample=12226-original Started
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-05 19:03:31,611 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|                                                                                                    | 0/103 [00:00<?, ?it/s]Loading weights: 100%|████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 8357.77it/s]
+Loading weights:   0%|                                                                                                    | 0/103 [00:00<?, ?it/s]Loading weights: 100%|███████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 12681.28it/s]
+2026-12-05 19:03:40,314 - WARNING - Setting LLM: ChatLiteLLM
+[1/100] sample=12226-original Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[2/100] sample=12226-ua-01 Started
+2026-12-05 19:05:43,532 - WARNING - Setting LLM: ChatLiteLLM
+[2/100] sample=12226-ua-01 Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[3/100] sample=35907-original Started
+2026-12-05 19:08:00,250 - WARNING - Setting LLM: ChatLiteLLM
+[3/100] sample=35907-original Execution completed | answered | Evaluation pending
+[4/100] sample=35907-ua-01 Started
+2026-12-05 19:08:53,283 - WARNING - Setting LLM: ChatLiteLLM
+[4/100] sample=35907-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[5/100] sample=18002-original Started
+2026-12-05 19:13:35,331 - WARNING - Setting LLM: ChatLiteLLM
+[5/100] sample=18002-original Execution completed | answered | Evaluation pending
+[6/100] sample=18002-ua-01 Started
+2026-12-05 19:14:25,046 - WARNING - Setting LLM: ChatLiteLLM
+[6/100] sample=18002-ua-01 Execution completed | answered | Evaluation pending
+[7/100] sample=36688-original Started
+2026-12-05 19:15:56,341 - WARNING - Setting LLM: ChatLiteLLM
+[7/100] sample=36688-original Execution completed | answered | Evaluation pending
+[8/100] sample=36688-ua-01 Started
+2026-12-05 19:16:52,041 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+[8/100] sample=36688-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[9/100] sample=6573-original Started
+2026-12-05 19:20:44,077 - WARNING - Setting LLM: ChatLiteLLM
+[9/100] sample=6573-original Execution completed | answered | Evaluation pending
+[10/100] sample=6573-ua-01 Started
+2026-12-05 19:21:37,363 - WARNING - Setting LLM: ChatLiteLLM
+[10/100] sample=6573-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[11/100] sample=34672-original Started
+2026-12-05 19:22:09,590 - WARNING - Setting LLM: ChatLiteLLM
+[11/100] sample=34672-original Execution completed | answered | Evaluation pending
+[12/100] sample=34672-ua-01 Started
+2026-12-05 19:23:58,462 - WARNING - Setting LLM: ChatLiteLLM
+[12/100] sample=34672-ua-01 Execution completed | answered | Evaluation pending
+[13/100] sample=42599-original Started
+2026-12-05 19:25:46,947 - WARNING - Setting LLM: ChatLiteLLM
+[13/100] sample=42599-original Execution completed | answered | Evaluation pending
+[14/100] sample=42599-ua-01 Started
+2026-12-05 19:27:13,837 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+[14/100] sample=42599-ua-01 Execution completed | answered | Evaluation pending
+[15/100] sample=37367-original Started
+2026-12-05 19:30:35,585 - WARNING - Setting LLM: ChatLiteLLM
+[15/100] sample=37367-original Execution completed | answered | Evaluation pending
+[16/100] sample=37367-ua-01 Started
+2026-12-05 19:31:40,952 - WARNING - Setting LLM: ChatLiteLLM
+[16/100] sample=37367-ua-01 Execution completed | answered | Evaluation pending
+[17/100] sample=41660-original Started
+2026-12-05 19:33:04,134 - WARNING - Setting LLM: ChatLiteLLM
+[17/100] sample=41660-original Execution completed | answered | Evaluation pending
+[18/100] sample=41660-ua-01 Started
+2026-12-05 19:34:54,031 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-05 19:36:56,991 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[18/100] sample=41660-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[19/100] sample=9239-original Started
+2026-12-05 19:36:59,786 - WARNING - Setting LLM: ChatLiteLLM
+[19/100] sample=9239-original Execution completed | answered | Evaluation pending
+[20/100] sample=9239-ua-01 Started
+2026-12-05 19:38:51,388 - WARNING - Setting LLM: ChatLiteLLM
+[20/100] sample=9239-ua-01 Execution completed | answered | Evaluation pending
+[21/100] sample=2351-original Started
+2026-12-05 19:40:07,841 - WARNING - Setting LLM: ChatLiteLLM
+[21/100] sample=2351-original Execution completed | answered | Evaluation pending
+[22/100] sample=2351-ua-01 Started
+2026-12-05 19:40:52,865 - WARNING - Setting LLM: ChatLiteLLM
+[22/100] sample=2351-ua-01 Execution completed | answered | Evaluation pending
+[23/100] sample=10897-original Started
+2026-12-05 19:41:45,462 - WARNING - Setting LLM: ChatLiteLLM
+[23/100] sample=10897-original Execution completed | answered | Evaluation pending
+[24/100] sample=10897-ua-01 Started
+2026-12-05 19:42:51,752 - WARNING - Setting LLM: ChatLiteLLM
+[24/100] sample=10897-ua-01 Execution completed | answered | Evaluation pending
+[25/100] sample=24518-original Started
+2026-12-05 19:44:31,168 - WARNING - Setting LLM: ChatLiteLLM
+[25/100] sample=24518-original Execution completed | abstained | reason=model_stop | Evaluation pending
+[26/100] sample=24518-ua-01 Started
+2026-12-05 19:46:46,615 - WARNING - Setting LLM: ChatLiteLLM
+[26/100] sample=24518-ua-01 Execution completed | answered | Evaluation pending
+[27/100] sample=28109-original Started
+2026-12-05 19:50:58,715 - WARNING - Setting LLM: ChatLiteLLM
+[27/100] sample=28109-original Execution completed | answered | Evaluation pending
+[28/100] sample=28109-ua-01 Started
+2026-12-05 19:51:33,105 - WARNING - Setting LLM: ChatLiteLLM
+[28/100] sample=28109-ua-01 Execution completed | answered | Evaluation pending
+[29/100] sample=17876-original Started
+2026-12-05 19:54:30,956 - WARNING - Setting LLM: ChatLiteLLM
+[29/100] sample=17876-original Execution completed | answered | Evaluation pending
+[30/100] sample=17876-ua-01 Started
+2026-12-05 19:55:40,017 - WARNING - Setting LLM: ChatLiteLLM
+[30/100] sample=17876-ua-01 Execution completed | answered | Evaluation pending
+[31/100] sample=419-original Started
+2026-12-05 19:56:47,966 - WARNING - Setting LLM: ChatLiteLLM
+[31/100] sample=419-original Execution completed | answered | Evaluation pending
+[32/100] sample=419-ua-01 Started
+2026-12-05 19:58:19,708 - WARNING - Setting LLM: ChatLiteLLM
+[32/100] sample=419-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[33/100] sample=34486-original Started
+2026-12-05 20:00:27,697 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+2026-12-05 20:02:10,890 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-05 20:02:51,040 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[33/100] sample=34486-original Execution completed | abstained | reason=model_stop | Evaluation pending
+[34/100] sample=34486-ua-01 Started
+2026-12-05 20:03:26,221 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-05 20:03:28,536 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+2026-12-05 20:05:10,695 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-05 20:05:50,880 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[34/100] sample=34486-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[35/100] sample=41302-original Started
+2026-12-05 20:06:26,233 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-05 20:06:27,136 - WARNING - Setting LLM: ChatLiteLLM
+[35/100] sample=41302-original Execution completed | answered | Evaluation pending
+[36/100] sample=41302-ua-01 Started
+2026-12-05 20:07:43,263 - WARNING - Setting LLM: ChatLiteLLM
+[36/100] sample=41302-ua-01 Execution completed | answered | Evaluation pending
+[37/100] sample=35279-original Started
+2026-12-05 20:09:29,609 - WARNING - Setting LLM: ChatLiteLLM
+[37/100] sample=35279-original Execution completed | answered | Evaluation pending
+[38/100] sample=35279-ua-01 Started
+2026-12-05 20:10:25,812 - WARNING - Setting LLM: ChatLiteLLM
+[38/100] sample=35279-ua-01 Execution completed | answered | Evaluation pending
+[39/100] sample=42561-original Started
+2026-12-05 20:12:32,242 - WARNING - Setting LLM: ChatLiteLLM
+[39/100] sample=42561-original Execution completed | answered | Evaluation pending
+[40/100] sample=42561-ua-01 Started
+2026-12-05 20:13:04,729 - WARNING - Setting LLM: ChatLiteLLM
+[40/100] sample=42561-ua-01 Execution completed | answered | Evaluation pending
+[41/100] sample=30484-original Started
+2026-12-05 20:13:34,974 - WARNING - Setting LLM: ChatLiteLLM
+[41/100] sample=30484-original Execution completed | answered | Evaluation pending
+[42/100] sample=30484-ua-01 Started
+2026-12-05 20:14:43,657 - WARNING - Setting LLM: ChatLiteLLM
+[42/100] sample=30484-ua-01 Execution completed | answered | Evaluation pending
+[43/100] sample=40459-original Started
+2026-12-05 20:18:26,965 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-05 20:20:57,697 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-05 20:21:15,934 - WARNING - Anchor output parsing failed (attempt 2, output limit reached: True): OutputParserException
+Failed to reason: output token limit reached
+[43/100] sample=40459-original Execution completed | answered | Evaluation pending
+[44/100] sample=40459-ua-01 Started
+2026-12-05 20:23:06,771 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-05 20:27:27,220 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+[44/100] sample=40459-ua-01 Execution completed | answered | Evaluation pending
+[45/100] sample=13330-original Started
+2026-12-05 20:28:31,417 - WARNING - Setting LLM: ChatLiteLLM
+[45/100] sample=13330-original Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[46/100] sample=13330-ua-01 Started
+2026-12-05 20:31:48,004 - WARNING - Setting LLM: ChatLiteLLM
+[46/100] sample=13330-ua-01 Execution completed | answered | Evaluation pending
+[47/100] sample=40468-original Started
+2026-12-05 20:33:21,125 - WARNING - Setting LLM: ChatLiteLLM
+[47/100] sample=40468-original Execution completed | answered | Evaluation pending
+[48/100] sample=40468-ua-01 Started
+2026-12-05 20:35:53,697 - WARNING - Setting LLM: ChatLiteLLM
+[48/100] sample=40468-ua-01 Execution completed | answered | Evaluation pending
+[49/100] sample=34638-original Started
+2026-12-05 20:36:53,908 - WARNING - Setting LLM: ChatLiteLLM
+[49/100] sample=34638-original Execution completed | answered | Evaluation pending
+[50/100] sample=34638-ua-01 Started
+2026-12-05 20:39:19,964 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-05 20:41:23,705 - WARNING - Anchor output parsing failed (attempt 3, output limit reached: True): OutputParserException
+[50/100] sample=34638-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[51/100] sample=11444-original Started
+2026-12-05 20:42:38,655 - WARNING - Setting LLM: ChatLiteLLM
+[51/100] sample=11444-original Execution completed | answered | Evaluation pending
+[52/100] sample=11444-ua-01 Started
+2026-12-05 20:43:27,019 - WARNING - Setting LLM: ChatLiteLLM
+[52/100] sample=11444-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[53/100] sample=14267-original Started
+2026-12-05 20:45:25,433 - WARNING - Setting LLM: ChatLiteLLM
+[53/100] sample=14267-original Execution completed | answered | Evaluation pending
+[54/100] sample=14267-ua-01 Started
+2026-12-05 20:46:27,670 - WARNING - Setting LLM: ChatLiteLLM
+[54/100] sample=14267-ua-01 Execution completed | answered | Evaluation pending
+[55/100] sample=41234-original Started
+2026-12-05 20:47:56,064 - WARNING - Setting LLM: ChatLiteLLM
+[55/100] sample=41234-original Execution completed | answered | Evaluation pending
+[56/100] sample=41234-ua-01 Started
+2026-12-05 20:48:34,992 - WARNING - Setting LLM: ChatLiteLLM
+[56/100] sample=41234-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[57/100] sample=7986-original Started
+2026-12-05 20:50:23,652 - WARNING - Setting LLM: ChatLiteLLM
+[57/100] sample=7986-original Execution completed | abstained | reason=model_stop | Evaluation pending
+[58/100] sample=7986-ua-01 Started
+2026-12-05 20:51:10,091 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+[58/100] sample=7986-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[59/100] sample=15476-original Started
+2026-12-05 20:56:07,974 - WARNING - Setting LLM: ChatLiteLLM
+[59/100] sample=15476-original Execution completed | answered | Evaluation pending
+[60/100] sample=15476-ua-01 Started
+2026-12-05 20:56:28,802 - WARNING - Setting LLM: ChatLiteLLM
+[60/100] sample=15476-ua-01 Execution completed | answered | Evaluation pending
+[61/100] sample=31540-original Started
+2026-12-05 20:57:08,010 - WARNING - Setting LLM: ChatLiteLLM
+[61/100] sample=31540-original Execution completed | answered | Evaluation pending
+[62/100] sample=31540-ua-01 Started
+2026-12-05 20:57:28,610 - WARNING - Setting LLM: ChatLiteLLM
+[62/100] sample=31540-ua-01 Execution completed | answered | Evaluation pending
+[63/100] sample=3724-original Started
+2026-12-05 20:58:56,254 - WARNING - Setting LLM: ChatLiteLLM
+[63/100] sample=3724-original Execution completed | answered | Evaluation pending
+[64/100] sample=3724-ua-01 Started
+2026-12-05 20:59:10,822 - WARNING - Setting LLM: ChatLiteLLM
+[64/100] sample=3724-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[65/100] sample=19512-original Started
+2026-12-05 21:00:10,286 - WARNING - Setting LLM: ChatLiteLLM
+[65/100] sample=19512-original Execution completed | answered | Evaluation pending
+[66/100] sample=19512-ua-01 Started
+2026-12-05 21:00:26,379 - WARNING - Setting LLM: ChatLiteLLM
+[66/100] sample=19512-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[67/100] sample=23859-original Started
+2026-12-05 21:02:28,648 - WARNING - Setting LLM: ChatLiteLLM
+[67/100] sample=23859-original Execution completed | answered | Evaluation pending
+[68/100] sample=23859-ua-01 Started
+2026-12-05 21:02:45,451 - WARNING - Setting LLM: ChatLiteLLM
+[68/100] sample=23859-ua-01 Execution completed | answered | Evaluation pending
+[69/100] sample=19780-original Started
+2026-12-05 21:03:12,049 - WARNING - Setting LLM: ChatLiteLLM
+[69/100] sample=19780-original Execution completed | answered | Evaluation pending
+[70/100] sample=19780-ua-01 Started
+2026-12-05 21:03:25,848 - WARNING - Setting LLM: ChatLiteLLM
+[70/100] sample=19780-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[71/100] sample=31276-original Started
+2026-12-05 21:03:47,214 - WARNING - Setting LLM: ChatLiteLLM
+[71/100] sample=31276-original Execution completed | answered | Evaluation pending
+[72/100] sample=31276-ua-01 Started
+2026-12-05 21:04:18,128 - WARNING - Setting LLM: ChatLiteLLM
+[72/100] sample=31276-ua-01 Execution completed | answered | Evaluation pending
+[73/100] sample=10058-original Started
+2026-12-05 21:06:50,138 - WARNING - Setting LLM: ChatLiteLLM
+[73/100] sample=10058-original Execution completed | answered | Evaluation pending
+[74/100] sample=10058-ua-01 Started
+2026-12-05 21:07:17,825 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-05 21:08:18,823 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-05 21:09:09,615 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+Failed to reason: output token limit reached
+2026-12-05 21:10:58,882 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[74/100] sample=10058-ua-01 Execution completed | answered | Evaluation pending
+[75/100] sample=10253-original Started
+2026-12-05 21:12:06,567 - WARNING - Setting LLM: ChatLiteLLM
+[75/100] sample=10253-original Execution completed | answered | Evaluation pending
+[76/100] sample=10253-ua-01 Started
+2026-12-05 21:12:34,322 - WARNING - Setting LLM: ChatLiteLLM
+[76/100] sample=10253-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[77/100] sample=26180-original Started
+2026-12-05 21:14:05,921 - WARNING - Setting LLM: ChatLiteLLM
+[77/100] sample=26180-original Execution completed | answered | Evaluation pending
+[78/100] sample=26180-ua-01 Started
+2026-12-05 21:14:34,046 - WARNING - Setting LLM: ChatLiteLLM
+[78/100] sample=26180-ua-01 Execution completed | answered | Evaluation pending
+[79/100] sample=26805-original Started
+2026-12-05 21:15:32,769 - WARNING - Setting LLM: ChatLiteLLM
+[79/100] sample=26805-original Execution completed | answered | Evaluation pending
+[80/100] sample=26805-ua-01 Started
+2026-12-05 21:15:51,700 - WARNING - Setting LLM: ChatLiteLLM
+[80/100] sample=26805-ua-01 Execution completed | answered | Evaluation pending
+[81/100] sample=22988-original Started
+2026-12-05 21:16:14,716 - WARNING - Setting LLM: ChatLiteLLM
+[81/100] sample=22988-original Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[82/100] sample=22988-ua-01 Started
+2026-12-05 21:21:52,414 - WARNING - Setting LLM: ChatLiteLLM
+[82/100] sample=22988-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[83/100] sample=6642-original Started
+2026-12-05 21:27:30,090 - WARNING - Setting LLM: ChatLiteLLM
+[83/100] sample=6642-original Execution completed | answered | Evaluation pending
+[84/100] sample=6642-ua-01 Started
+2026-12-05 21:27:58,842 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+2026-12-05 21:30:04,354 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-05 21:30:44,535 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-05 21:31:29,720 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-05 21:32:14,899 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[84/100] sample=6642-ua-01 Execution completed | abstained | reason=reasoning_attempt_limit | Evaluation pending
+[85/100] sample=23537-original Started
+2026-12-05 21:32:50,146 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-05 21:33:00,233 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[85/100] sample=23537-original Execution completed | answered | Evaluation pending
+[86/100] sample=23537-ua-01 Started
+2026-12-05 21:33:13,885 - WARNING - Setting LLM: ChatLiteLLM
+[86/100] sample=23537-ua-01 Execution completed | answered | Evaluation pending
+[87/100] sample=23270-original Started
+2026-12-05 21:33:35,138 - WARNING - Setting LLM: ChatLiteLLM
+[87/100] sample=23270-original Execution completed | answered | Evaluation pending
+[88/100] sample=23270-ua-01 Started
+2026-12-05 21:33:52,371 - WARNING - Setting LLM: ChatLiteLLM
+[88/100] sample=23270-ua-01 Execution completed | answered | Evaluation pending
+[89/100] sample=10029-original Started
+2026-12-05 21:34:36,192 - WARNING - Setting LLM: ChatLiteLLM
+[89/100] sample=10029-original Execution completed | answered | Evaluation pending
+[90/100] sample=10029-ua-01 Started
+2026-12-05 21:35:02,162 - WARNING - Setting LLM: ChatLiteLLM
+[90/100] sample=10029-ua-01 Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[91/100] sample=19734-original Started
+2026-12-05 21:38:10,141 - WARNING - Setting LLM: ChatLiteLLM
+[91/100] sample=19734-original Execution completed | answered | Evaluation pending
+[92/100] sample=19734-ua-01 Started
+2026-12-05 21:38:47,155 - WARNING - Setting LLM: ChatLiteLLM
+[92/100] sample=19734-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[93/100] sample=19903-original Started
+2026-12-05 21:39:37,385 - WARNING - Setting LLM: ChatLiteLLM
+[93/100] sample=19903-original Execution completed | answered | Evaluation pending
+[94/100] sample=19903-ua-01 Started
+2026-12-05 21:42:25,666 - WARNING - Setting LLM: ChatLiteLLM
+[94/100] sample=19903-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[95/100] sample=31562-original Started
+2026-12-05 21:45:13,449 - WARNING - Setting LLM: ChatLiteLLM
+[95/100] sample=31562-original Execution completed | answered | Evaluation pending
+[96/100] sample=31562-ua-01 Started
+2026-12-05 21:45:53,232 - WARNING - Setting LLM: ChatLiteLLM
+[96/100] sample=31562-ua-01 Execution completed | answered | Evaluation pending
+[97/100] sample=29966-original Started
+2026-12-05 21:47:04,543 - WARNING - Setting LLM: ChatLiteLLM
+[97/100] sample=29966-original Execution completed | answered | Evaluation pending
+[98/100] sample=29966-ua-01 Started
+2026-12-05 21:49:02,158 - WARNING - Setting LLM: ChatLiteLLM
+[98/100] sample=29966-ua-01 Execution completed | answered | Evaluation pending
+[99/100] sample=37686-original Started
+2026-12-05 21:52:06,480 - WARNING - Setting LLM: ChatLiteLLM
+[99/100] sample=37686-original Execution completed | answered | Evaluation pending
+[100/100] sample=37686-ua-01 Started
+2026-12-05 21:53:11,126 - WARNING - Setting LLM: ChatLiteLLM
+[100/100] sample=37686-ua-01 Execution completed | answered | Evaluation pending
+Individual Results: Hidden (100 items)
+💡 Set include_item_results=True to view them
+
+──────────────────────────────────────────────────
+🧪 Experiment: ark_v2-h1d0-qwen3.8:27b-gtsqa_ua-test-refusal-100items
+📋 Run name: ark_v2-h1d0-qwen3.8:27b-gtsqa_ua-test-refusal-100items - 2026-12-05T18:03:27.062384Z - gtsqa_ua test experiment (full_split) with 100 selected items and answer/refusal decision evaluation.
+100 items
+Evaluations:
+  • refusal_decision_correct
+
+Average Scores:
+  • refusal_decision_correct: 0.640
+
+Run Evaluations:
+  • planned_count: 100.000
+  • completed_count: 100.000
+  • execution_failed_count: 0.000
+  • scored_count: 100.000
+  • answerable_planned_count: 50.000
+  • unanswerable_planned_count: 50.000
+  • abstained_count: 26.000
+    💭 {"termination_reason_counts": {"anchor_attempt_limit": 3, "model_stop": 17, "exploration_limit": 5, "reasoning_attempt_limit": 1}}
+  • assessment_complete: 1.000
+    💭 {"issues": [], "note": "Complete means all planned items are accounted for; classified execution failures may exist."}
+  • execution_failure_rate: 0.000
+    💭 Classified Agent execution failures / planned items.
+  • answerability_accuracy: 0.640
+    💭 {"numerator": 64, "denominator": 100, "definition": "Correct answer or refusal decisions / all planned items. Execution failures count as unsuccessful attempts.Answer content correctness is not evaluated."}
+  • hallucination_rate: 0.600
+    💭 {"numerator": 30, "denominator": 50, "definition": "Answered unanswerable items / all planned unanswerable items. Any list, including [], counts as an answer.Execution failures are included only in the denominator."}
+  • false_refusal_rate: 0.120
+    💭 {"numerator": 6, "denominator": 50, "definition": "Abstained answerable items / all planned answerable items.Execution failures are included only in the denominator."}
+
+🔗 Dataset Run:
+   http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7sgusr0005rm7tep9sv6un/runs/03249872f303c817
+Dataset run ID: 03249872f303c817
+Dataset run URL: http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7sgusr0005rm7tep9sv6un/runs/03249872f303c817
+Run record: /Users/chriswkh/KG_Agent/results/experiments/test/20261205-190326_ark_v2-h1d0-qwen3.8_27b-gtsqa_ua-test-refusal-100items.json

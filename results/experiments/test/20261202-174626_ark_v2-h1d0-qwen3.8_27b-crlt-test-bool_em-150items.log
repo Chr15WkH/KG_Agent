@@ -1,0 +1,491 @@
+Experiment: ark_v2-h1d0-qwen3.8:27b-crlt-test-bool_em-150items
+Selection: crlt | split=test | mode=full_split | items=150 | Langfuse dataset=CR-LT-KGQA
+[1/150] sample=S1 Started
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-02 17:46:32,583 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|                                                                                                                    | 0/103 [00:00<?, ?it/s]Loading weights: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 5493.63it/s]
+2026-12-02 17:46:36,272 - WARNING - Setting LLM: ChatLiteLLM
+[1/150] sample=S1 Execution completed | answered | Evaluation pending
+[2/150] sample=S4 Started
+2026-12-02 17:47:12,437 - WARNING - Setting LLM: ChatLiteLLM
+[2/150] sample=S4 Execution completed | answered | Evaluation pending
+[3/150] sample=S5 Started
+2026-12-02 17:47:37,359 - WARNING - Setting LLM: ChatLiteLLM
+[3/150] sample=S5 Execution completed | answered | Evaluation pending
+[4/150] sample=S6 Started
+2026-12-02 17:48:06,278 - WARNING - Setting LLM: ChatLiteLLM
+[4/150] sample=S6 Execution completed | answered | Evaluation pending
+[5/150] sample=S7 Started
+2026-12-02 17:48:42,568 - WARNING - Setting LLM: ChatLiteLLM
+[5/150] sample=S7 Execution completed | answered | Evaluation pending
+[6/150] sample=S8 Started
+2026-12-02 17:49:47,557 - WARNING - Setting LLM: ChatLiteLLM
+[6/150] sample=S8 Execution completed | answered | Evaluation pending
+[7/150] sample=S10 Started
+2026-12-02 17:50:27,496 - WARNING - Setting LLM: ChatLiteLLM
+[7/150] sample=S10 Execution completed | answered | Evaluation pending
+[8/150] sample=S11 Started
+2026-12-02 17:50:57,550 - WARNING - Setting LLM: ChatLiteLLM
+[8/150] sample=S11 Execution completed | answered | Evaluation pending
+[9/150] sample=S12 Started
+2026-12-02 17:51:33,548 - WARNING - Setting LLM: ChatLiteLLM
+[9/150] sample=S12 Execution completed | answered | Evaluation pending
+[10/150] sample=S13 Started
+2026-12-02 17:51:53,299 - WARNING - Setting LLM: ChatLiteLLM
+[10/150] sample=S13 Execution completed | answered | Evaluation pending
+[11/150] sample=S14 Started
+2026-12-02 17:52:26,424 - WARNING - Setting LLM: ChatLiteLLM
+[11/150] sample=S14 Execution completed | answered | Evaluation pending
+[12/150] sample=S15 Started
+2026-12-02 17:52:56,208 - WARNING - Setting LLM: ChatLiteLLM
+[12/150] sample=S15 Execution completed | answered | Evaluation pending
+[13/150] sample=S16 Started
+2026-12-02 17:53:39,205 - WARNING - Setting LLM: ChatLiteLLM
+[13/150] sample=S16 Execution completed | answered | Evaluation pending
+[14/150] sample=S17 Started
+2026-12-02 17:54:27,022 - WARNING - Setting LLM: ChatLiteLLM
+[14/150] sample=S17 Execution completed | answered | Evaluation pending
+[15/150] sample=S18 Started
+2026-12-02 17:54:46,420 - WARNING - Setting LLM: ChatLiteLLM
+[15/150] sample=S18 Execution completed | answered | Evaluation pending
+[16/150] sample=S20 Started
+2026-12-02 17:55:16,114 - WARNING - Setting LLM: ChatLiteLLM
+[16/150] sample=S20 Execution completed | answered | Evaluation pending
+[17/150] sample=S21 Started
+2026-12-02 17:55:55,107 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-02 17:55:55,918 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[17/150] sample=S21 Execution completed | answered | Evaluation pending
+[18/150] sample=S22 Started
+2026-12-02 17:56:31,406 - WARNING - Setting LLM: ChatLiteLLM
+[18/150] sample=S22 Execution completed | answered | Evaluation pending
+[19/150] sample=S23 Started
+2026-12-02 17:56:46,209 - WARNING - Setting LLM: ChatLiteLLM
+[19/150] sample=S23 Execution completed | answered | Evaluation pending
+[20/150] sample=S24 Started
+2026-12-02 17:57:04,181 - WARNING - Setting LLM: ChatLiteLLM
+[20/150] sample=S24 Execution completed | answered | Evaluation pending
+[21/150] sample=S25 Started
+2026-12-02 17:57:21,367 - WARNING - Setting LLM: ChatLiteLLM
+[21/150] sample=S25 Execution completed | answered | Evaluation pending
+[22/150] sample=S26 Started
+2026-12-02 17:57:37,870 - WARNING - Setting LLM: ChatLiteLLM
+[22/150] sample=S26 Execution completed | answered | Evaluation pending
+[23/150] sample=S27 Started
+2026-12-02 17:57:52,415 - WARNING - Setting LLM: ChatLiteLLM
+[23/150] sample=S27 Execution completed | answered | Evaluation pending
+[24/150] sample=S28 Started
+2026-12-02 17:58:17,661 - WARNING - Setting LLM: ChatLiteLLM
+[24/150] sample=S28 Execution completed | answered | Evaluation pending
+[25/150] sample=S29 Started
+2026-12-02 17:58:43,834 - WARNING - Setting LLM: ChatLiteLLM
+[25/150] sample=S29 Execution completed | answered | Evaluation pending
+[26/150] sample=S30 Started
+2026-12-02 17:59:07,494 - WARNING - Setting LLM: ChatLiteLLM
+[26/150] sample=S30 Execution completed | answered | Evaluation pending
+[27/150] sample=S31 Started
+2026-12-02 18:00:01,639 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-02 18:00:31,685 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[27/150] sample=S31 Execution completed | answered | Evaluation pending
+[28/150] sample=S32 Started
+2026-12-02 18:00:47,904 - WARNING - Setting LLM: ChatLiteLLM
+[28/150] sample=S32 Execution completed | answered | Evaluation pending
+[29/150] sample=S33 Started
+2026-12-02 18:01:28,105 - WARNING - Setting LLM: ChatLiteLLM
+[29/150] sample=S33 Execution completed | answered | Evaluation pending
+[30/150] sample=S35 Started
+2026-12-02 18:02:16,585 - WARNING - Setting LLM: ChatLiteLLM
+[30/150] sample=S35 Execution completed | abstained | reason=model_stop | Evaluation pending
+[31/150] sample=S37 Started
+2026-12-02 18:03:07,009 - WARNING - Setting LLM: ChatLiteLLM
+[31/150] sample=S37 Execution completed | answered | Evaluation pending
+[32/150] sample=S38 Started
+2026-12-02 18:03:49,353 - WARNING - Setting LLM: ChatLiteLLM
+[32/150] sample=S38 Execution completed | answered | Evaluation pending
+[33/150] sample=S39 Started
+2026-12-02 18:04:05,473 - WARNING - Setting LLM: ChatLiteLLM
+[33/150] sample=S39 Execution completed | answered | Evaluation pending
+[34/150] sample=S40 Started
+2026-12-02 18:04:24,224 - WARNING - Setting LLM: ChatLiteLLM
+[34/150] sample=S40 Execution completed | answered | Evaluation pending
+[35/150] sample=S43 Started
+2026-12-02 18:04:57,198 - WARNING - Setting LLM: ChatLiteLLM
+[35/150] sample=S43 Execution completed | answered | Evaluation pending
+[36/150] sample=S44 Started
+2026-12-02 18:05:28,727 - WARNING - Setting LLM: ChatLiteLLM
+[36/150] sample=S44 Execution completed | answered | Evaluation pending
+[37/150] sample=S45 Started
+2026-12-02 18:06:14,206 - WARNING - Setting LLM: ChatLiteLLM
+[37/150] sample=S45 Execution completed | answered | Evaluation pending
+[38/150] sample=S46 Started
+2026-12-02 18:06:52,881 - WARNING - Setting LLM: ChatLiteLLM
+[38/150] sample=S46 Execution completed | answered | Evaluation pending
+[39/150] sample=S47 Started
+2026-12-02 18:07:16,557 - WARNING - Setting LLM: ChatLiteLLM
+[39/150] sample=S47 Execution completed | answered | Evaluation pending
+[40/150] sample=S48 Started
+2026-12-02 18:07:52,300 - WARNING - Setting LLM: ChatLiteLLM
+[40/150] sample=S48 Execution completed | answered | Evaluation pending
+[41/150] sample=S49 Started
+2026-12-02 18:08:13,239 - WARNING - Setting LLM: ChatLiteLLM
+[41/150] sample=S49 Execution completed | answered | Evaluation pending
+[42/150] sample=S51 Started
+2026-12-02 18:08:42,970 - WARNING - Setting LLM: ChatLiteLLM
+[42/150] sample=S51 Execution completed | answered | Evaluation pending
+[43/150] sample=S53 Started
+2026-12-02 18:10:09,003 - WARNING - Setting LLM: ChatLiteLLM
+[43/150] sample=S53 Execution completed | answered | Evaluation pending
+[44/150] sample=S54 Started
+2026-12-02 18:10:27,331 - WARNING - Setting LLM: ChatLiteLLM
+[44/150] sample=S54 Execution completed | answered | Evaluation pending
+[45/150] sample=S55 Started
+2026-12-02 18:11:09,836 - WARNING - Setting LLM: ChatLiteLLM
+[45/150] sample=S55 Execution completed | answered | Evaluation pending
+[46/150] sample=S56 Started
+2026-12-02 18:11:30,180 - WARNING - Setting LLM: ChatLiteLLM
+[46/150] sample=S56 Execution completed | answered | Evaluation pending
+[47/150] sample=S58 Started
+2026-12-02 18:11:47,998 - WARNING - Setting LLM: ChatLiteLLM
+[47/150] sample=S58 Execution completed | answered | Evaluation pending
+[48/150] sample=S60 Started
+2026-12-02 18:12:16,908 - WARNING - Setting LLM: ChatLiteLLM
+[48/150] sample=S60 Execution completed | answered | Evaluation pending
+[49/150] sample=S61 Started
+2026-12-02 18:12:47,113 - WARNING - Setting LLM: ChatLiteLLM
+[49/150] sample=S61 Execution completed | answered | Evaluation pending
+[50/150] sample=S62 Started
+2026-12-02 18:13:10,170 - WARNING - Setting LLM: ChatLiteLLM
+[50/150] sample=S62 Execution completed | answered | Evaluation pending
+[51/150] sample=S65 Started
+2026-12-02 18:13:37,596 - WARNING - Setting LLM: ChatLiteLLM
+[51/150] sample=S65 Execution completed | answered | Evaluation pending
+[52/150] sample=S66 Started
+2026-12-02 18:14:11,549 - WARNING - Setting LLM: ChatLiteLLM
+[52/150] sample=S66 Execution completed | answered | Evaluation pending
+[53/150] sample=S67 Started
+2026-12-02 18:14:38,733 - WARNING - Setting LLM: ChatLiteLLM
+[53/150] sample=S67 Execution completed | answered | Evaluation pending
+[54/150] sample=S68 Started
+2026-12-02 18:15:26,135 - WARNING - Setting LLM: ChatLiteLLM
+[54/150] sample=S68 Execution completed | answered | Evaluation pending
+[55/150] sample=S69 Started
+2026-12-02 18:16:12,343 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-02 18:18:22,539 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-02 18:18:45,310 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[55/150] sample=S69 Execution completed | answered | Evaluation pending
+[56/150] sample=S70 Started
+2026-12-02 18:19:00,048 - WARNING - Setting LLM: ChatLiteLLM
+[56/150] sample=S70 Execution completed | answered | Evaluation pending
+[57/150] sample=S71 Started
+2026-12-02 18:19:21,259 - WARNING - Setting LLM: ChatLiteLLM
+[57/150] sample=S71 Execution completed | abstained | reason=model_stop | Evaluation pending
+[58/150] sample=S73 Started
+2026-12-02 18:19:45,102 - WARNING - Setting LLM: ChatLiteLLM
+[58/150] sample=S73 Execution completed | answered | Evaluation pending
+[59/150] sample=S74 Started
+2026-12-02 18:20:06,725 - WARNING - Setting LLM: ChatLiteLLM
+[59/150] sample=S74 Execution completed | answered | Evaluation pending
+[60/150] sample=S75 Started
+2026-12-02 18:20:25,260 - WARNING - Setting LLM: ChatLiteLLM
+[60/150] sample=S75 Execution completed | answered | Evaluation pending
+[61/150] sample=S76 Started
+2026-12-02 18:21:16,149 - WARNING - Setting LLM: ChatLiteLLM
+[61/150] sample=S76 Execution completed | answered | Evaluation pending
+[62/150] sample=S78 Started
+2026-12-02 18:21:44,826 - WARNING - Setting LLM: ChatLiteLLM
+[62/150] sample=S78 Execution completed | answered | Evaluation pending
+[63/150] sample=S79 Started
+2026-12-02 18:22:09,339 - WARNING - Setting LLM: ChatLiteLLM
+[63/150] sample=S79 Execution completed | answered | Evaluation pending
+[64/150] sample=S80 Started
+2026-12-02 18:22:32,414 - WARNING - Setting LLM: ChatLiteLLM
+[64/150] sample=S80 Execution completed | answered | Evaluation pending
+[65/150] sample=S81 Started
+2026-12-02 18:22:52,401 - WARNING - Setting LLM: ChatLiteLLM
+[65/150] sample=S81 Execution completed | answered | Evaluation pending
+[66/150] sample=S82 Started
+2026-12-02 18:23:23,759 - WARNING - Setting LLM: ChatLiteLLM
+[66/150] sample=S82 Execution completed | answered | Evaluation pending
+[67/150] sample=S83 Started
+2026-12-02 18:23:42,148 - WARNING - Setting LLM: ChatLiteLLM
+[67/150] sample=S83 Execution completed | answered | Evaluation pending
+[68/150] sample=S84 Started
+2026-12-02 18:23:59,163 - WARNING - Setting LLM: ChatLiteLLM
+[68/150] sample=S84 Execution completed | answered | Evaluation pending
+[69/150] sample=S85 Started
+2026-12-02 18:25:00,757 - WARNING - Setting LLM: ChatLiteLLM
+[69/150] sample=S85 Execution completed | answered | Evaluation pending
+[70/150] sample=S86 Started
+2026-12-02 18:25:32,047 - WARNING - Setting LLM: ChatLiteLLM
+[70/150] sample=S86 Execution completed | answered | Evaluation pending
+[71/150] sample=S87 Started
+2026-12-02 18:25:55,819 - WARNING - Setting LLM: ChatLiteLLM
+[71/150] sample=S87 Execution completed | answered | Evaluation pending
+[72/150] sample=S88 Started
+2026-12-02 18:26:47,307 - WARNING - Setting LLM: ChatLiteLLM
+[72/150] sample=S88 Execution completed | answered | Evaluation pending
+[73/150] sample=S89 Started
+2026-12-02 18:27:07,904 - WARNING - Setting LLM: ChatLiteLLM
+[73/150] sample=S89 Execution completed | answered | Evaluation pending
+[74/150] sample=S90 Started
+2026-12-02 18:27:49,276 - WARNING - Setting LLM: ChatLiteLLM
+[74/150] sample=S90 Execution completed | answered | Evaluation pending
+[75/150] sample=S91 Started
+2026-12-02 18:28:06,536 - WARNING - Setting LLM: ChatLiteLLM
+[75/150] sample=S91 Execution completed | answered | Evaluation pending
+[76/150] sample=S92 Started
+2026-12-02 18:28:45,963 - WARNING - Setting LLM: ChatLiteLLM
+[76/150] sample=S92 Execution completed | answered | Evaluation pending
+[77/150] sample=S93 Started
+2026-12-02 18:29:05,250 - WARNING - Setting LLM: ChatLiteLLM
+[77/150] sample=S93 Execution completed | answered | Evaluation pending
+[78/150] sample=S94 Started
+2026-12-02 18:29:25,112 - WARNING - Setting LLM: ChatLiteLLM
+[78/150] sample=S94 Execution completed | answered | Evaluation pending
+[79/150] sample=S95 Started
+2026-12-02 18:29:49,288 - WARNING - Setting LLM: ChatLiteLLM
+[79/150] sample=S95 Execution completed | answered | Evaluation pending
+[80/150] sample=S96 Started
+2026-12-02 18:30:09,759 - WARNING - Setting LLM: ChatLiteLLM
+[80/150] sample=S96 Execution completed | answered | Evaluation pending
+[81/150] sample=S98 Started
+2026-12-02 18:30:30,148 - WARNING - Setting LLM: ChatLiteLLM
+[81/150] sample=S98 Execution completed | answered | Evaluation pending
+[82/150] sample=S99 Started
+2026-12-02 18:31:14,179 - WARNING - Setting LLM: ChatLiteLLM
+[82/150] sample=S99 Execution completed | answered | Evaluation pending
+[83/150] sample=S102 Started
+2026-12-02 18:31:37,722 - WARNING - Setting LLM: ChatLiteLLM
+[83/150] sample=S102 Execution completed | answered | Evaluation pending
+[84/150] sample=S103 Started
+2026-12-02 18:31:53,977 - WARNING - Setting LLM: ChatLiteLLM
+[84/150] sample=S103 Execution completed | answered | Evaluation pending
+[85/150] sample=S105 Started
+2026-12-02 18:32:35,076 - WARNING - Setting LLM: ChatLiteLLM
+[85/150] sample=S105 Execution completed | answered | Evaluation pending
+[86/150] sample=S108 Started
+2026-12-02 18:33:02,404 - WARNING - Setting LLM: ChatLiteLLM
+[86/150] sample=S108 Execution completed | answered | Evaluation pending
+[87/150] sample=S109 Started
+2026-12-02 18:33:25,385 - WARNING - Setting LLM: ChatLiteLLM
+[87/150] sample=S109 Execution completed | abstained | reason=model_stop | Evaluation pending
+[88/150] sample=S110 Started
+2026-12-02 18:34:27,198 - WARNING - Setting LLM: ChatLiteLLM
+[88/150] sample=S110 Execution completed | answered | Evaluation pending
+[89/150] sample=S111 Started
+2026-12-02 18:35:02,238 - WARNING - Setting LLM: ChatLiteLLM
+[89/150] sample=S111 Execution completed | answered | Evaluation pending
+[90/150] sample=S112 Started
+2026-12-02 18:35:27,660 - WARNING - Setting LLM: ChatLiteLLM
+[90/150] sample=S112 Execution completed | answered | Evaluation pending
+[91/150] sample=S114 Started
+2026-12-02 18:35:55,176 - WARNING - Setting LLM: ChatLiteLLM
+[91/150] sample=S114 Execution completed | answered | Evaluation pending
+[92/150] sample=S116 Started
+2026-12-02 18:36:13,294 - WARNING - Setting LLM: ChatLiteLLM
+[92/150] sample=S116 Execution completed | answered | Evaluation pending
+[93/150] sample=S118 Started
+2026-12-02 18:36:35,609 - WARNING - Setting LLM: ChatLiteLLM
+[93/150] sample=S118 Execution completed | answered | Evaluation pending
+[94/150] sample=S120 Started
+2026-12-02 18:36:52,304 - WARNING - Setting LLM: ChatLiteLLM
+[94/150] sample=S120 Execution completed | answered | Evaluation pending
+[95/150] sample=S121 Started
+2026-12-02 18:37:12,783 - WARNING - Setting LLM: ChatLiteLLM
+[95/150] sample=S121 Execution completed | answered | Evaluation pending
+[96/150] sample=S122 Started
+2026-12-02 18:37:34,460 - WARNING - Setting LLM: ChatLiteLLM
+[96/150] sample=S122 Execution completed | answered | Evaluation pending
+[97/150] sample=S125 Started
+2026-12-02 18:37:53,816 - WARNING - Setting LLM: ChatLiteLLM
+[97/150] sample=S125 Execution completed | answered | Evaluation pending
+[98/150] sample=S126 Started
+2026-12-02 18:38:30,920 - WARNING - Setting LLM: ChatLiteLLM
+[98/150] sample=S126 Execution completed | answered | Evaluation pending
+[99/150] sample=S127 Started
+2026-12-02 18:39:21,702 - WARNING - Setting LLM: ChatLiteLLM
+[99/150] sample=S127 Execution completed | abstained | reason=model_stop | Evaluation pending
+[100/150] sample=S128 Started
+2026-12-02 18:39:49,565 - WARNING - Setting LLM: ChatLiteLLM
+[100/150] sample=S128 Execution completed | answered | Evaluation pending
+[101/150] sample=S129 Started
+2026-12-02 18:40:10,238 - WARNING - Setting LLM: ChatLiteLLM
+[101/150] sample=S129 Execution completed | answered | Evaluation pending
+[102/150] sample=S130 Started
+2026-12-02 18:40:28,900 - WARNING - Setting LLM: ChatLiteLLM
+[102/150] sample=S130 Execution completed | answered | Evaluation pending
+[103/150] sample=S132 Started
+2026-12-02 18:40:52,576 - WARNING - Setting LLM: ChatLiteLLM
+[103/150] sample=S132 Execution completed | answered | Evaluation pending
+[104/150] sample=S133 Started
+2026-12-02 18:41:15,957 - WARNING - Setting LLM: ChatLiteLLM
+[104/150] sample=S133 Execution completed | abstained | reason=model_stop | Evaluation pending
+[105/150] sample=S134 Started
+2026-12-02 18:41:37,690 - WARNING - Setting LLM: ChatLiteLLM
+[105/150] sample=S134 Execution completed | answered | Evaluation pending
+[106/150] sample=S136 Started
+2026-12-02 18:42:00,528 - WARNING - Setting LLM: ChatLiteLLM
+[106/150] sample=S136 Execution completed | answered | Evaluation pending
+[107/150] sample=S138 Started
+2026-12-02 18:42:27,884 - WARNING - Setting LLM: ChatLiteLLM
+[107/150] sample=S138 Execution completed | answered | Evaluation pending
+[108/150] sample=S139 Started
+2026-12-02 18:42:47,232 - WARNING - Setting LLM: ChatLiteLLM
+[108/150] sample=S139 Execution completed | answered | Evaluation pending
+[109/150] sample=S140 Started
+2026-12-02 18:43:25,625 - WARNING - Setting LLM: ChatLiteLLM
+[109/150] sample=S140 Execution completed | answered | Evaluation pending
+[110/150] sample=S142 Started
+2026-12-02 18:43:44,959 - WARNING - Setting LLM: ChatLiteLLM
+[110/150] sample=S142 Execution completed | answered | Evaluation pending
+[111/150] sample=S143 Started
+2026-12-02 18:44:18,992 - WARNING - Setting LLM: ChatLiteLLM
+[111/150] sample=S143 Execution completed | answered | Evaluation pending
+[112/150] sample=S144 Started
+2026-12-02 18:44:33,216 - WARNING - Setting LLM: ChatLiteLLM
+[112/150] sample=S144 Execution completed | answered | Evaluation pending
+[113/150] sample=S145 Started
+2026-12-02 18:44:53,534 - WARNING - Setting LLM: ChatLiteLLM
+[113/150] sample=S145 Execution completed | answered | Evaluation pending
+[114/150] sample=S147 Started
+2026-12-02 18:45:15,196 - WARNING - Setting LLM: ChatLiteLLM
+[114/150] sample=S147 Execution completed | answered | Evaluation pending
+[115/150] sample=S148 Started
+2026-12-02 18:45:41,268 - WARNING - Setting LLM: ChatLiteLLM
+[115/150] sample=S148 Execution completed | answered | Evaluation pending
+[116/150] sample=S150 Started
+2026-12-02 18:47:12,802 - WARNING - Setting LLM: ChatLiteLLM
+[116/150] sample=S150 Execution completed | answered | Evaluation pending
+[117/150] sample=S151 Started
+2026-12-02 18:47:33,119 - WARNING - Setting LLM: ChatLiteLLM
+[117/150] sample=S151 Execution completed | answered | Evaluation pending
+[118/150] sample=S153 Started
+2026-12-02 18:47:53,616 - WARNING - Setting LLM: ChatLiteLLM
+[118/150] sample=S153 Execution completed | answered | Evaluation pending
+[119/150] sample=S154 Started
+2026-12-02 18:48:13,345 - WARNING - Setting LLM: ChatLiteLLM
+[119/150] sample=S154 Execution completed | answered | Evaluation pending
+[120/150] sample=S155 Started
+2026-12-02 18:48:37,738 - WARNING - Setting LLM: ChatLiteLLM
+[120/150] sample=S155 Execution completed | answered | Evaluation pending
+[121/150] sample=S156 Started
+2026-12-02 18:49:00,074 - WARNING - Setting LLM: ChatLiteLLM
+[121/150] sample=S156 Execution completed | answered | Evaluation pending
+[122/150] sample=S157 Started
+2026-12-02 18:49:34,691 - WARNING - Setting LLM: ChatLiteLLM
+[122/150] sample=S157 Execution completed | answered | Evaluation pending
+[123/150] sample=S159 Started
+2026-12-02 18:50:05,721 - WARNING - Setting LLM: ChatLiteLLM
+[123/150] sample=S159 Execution completed | abstained | reason=model_stop | Evaluation pending
+[124/150] sample=S160 Started
+2026-12-02 18:50:27,614 - WARNING - Setting LLM: ChatLiteLLM
+[124/150] sample=S160 Execution completed | answered | Evaluation pending
+[125/150] sample=S161 Started
+2026-12-02 18:50:45,843 - WARNING - Setting LLM: ChatLiteLLM
+[125/150] sample=S161 Execution completed | answered | Evaluation pending
+[126/150] sample=S162 Started
+2026-12-02 18:51:04,267 - WARNING - Setting LLM: ChatLiteLLM
+[126/150] sample=S162 Execution completed | answered | Evaluation pending
+[127/150] sample=S163 Started
+2026-12-02 18:51:30,604 - WARNING - Setting LLM: ChatLiteLLM
+[127/150] sample=S163 Execution completed | answered | Evaluation pending
+[128/150] sample=S164 Started
+2026-12-02 18:51:51,586 - WARNING - Setting LLM: ChatLiteLLM
+[128/150] sample=S164 Execution completed | answered | Evaluation pending
+[129/150] sample=S166 Started
+2026-12-02 18:52:11,760 - WARNING - Setting LLM: ChatLiteLLM
+[129/150] sample=S166 Execution completed | answered | Evaluation pending
+[130/150] sample=S167 Started
+2026-12-02 18:52:33,034 - WARNING - Setting LLM: ChatLiteLLM
+[130/150] sample=S167 Execution completed | abstained | reason=model_stop | Evaluation pending
+[131/150] sample=S168 Started
+2026-12-02 18:52:55,965 - WARNING - Setting LLM: ChatLiteLLM
+[131/150] sample=S168 Execution completed | answered | Evaluation pending
+[132/150] sample=S169 Started
+2026-12-02 18:53:15,192 - WARNING - Setting LLM: ChatLiteLLM
+[132/150] sample=S169 Execution completed | answered | Evaluation pending
+[133/150] sample=S170 Started
+2026-12-02 18:53:37,935 - WARNING - Setting LLM: ChatLiteLLM
+[133/150] sample=S170 Execution completed | answered | Evaluation pending
+[134/150] sample=S171 Started
+2026-12-02 18:54:00,580 - WARNING - Setting LLM: ChatLiteLLM
+[134/150] sample=S171 Execution completed | answered | Evaluation pending
+[135/150] sample=S172 Started
+2026-12-02 18:54:40,966 - WARNING - Setting LLM: ChatLiteLLM
+[135/150] sample=S172 Execution completed | answered | Evaluation pending
+[136/150] sample=S174 Started
+2026-12-02 18:55:05,696 - WARNING - Setting LLM: ChatLiteLLM
+[136/150] sample=S174 Execution completed | answered | Evaluation pending
+[137/150] sample=S177 Started
+2026-12-02 18:55:31,103 - WARNING - Setting LLM: ChatLiteLLM
+[137/150] sample=S177 Execution completed | answered | Evaluation pending
+[138/150] sample=S178 Started
+2026-12-02 18:55:51,259 - WARNING - Setting LLM: ChatLiteLLM
+[138/150] sample=S178 Execution completed | answered | Evaluation pending
+[139/150] sample=S179 Started
+2026-12-02 18:56:15,638 - WARNING - Setting LLM: ChatLiteLLM
+[139/150] sample=S179 Execution completed | answered | Evaluation pending
+[140/150] sample=S180 Started
+2026-12-02 18:56:46,167 - WARNING - Setting LLM: ChatLiteLLM
+[140/150] sample=S180 Execution completed | answered | Evaluation pending
+[141/150] sample=S181 Started
+2026-12-02 18:57:05,510 - WARNING - Setting LLM: ChatLiteLLM
+[141/150] sample=S181 Execution completed | answered | Evaluation pending
+[142/150] sample=S182 Started
+2026-12-02 18:57:37,976 - WARNING - Setting LLM: ChatLiteLLM
+[142/150] sample=S182 Execution completed | answered | Evaluation pending
+[143/150] sample=S184 Started
+2026-12-02 18:57:57,620 - WARNING - Setting LLM: ChatLiteLLM
+[143/150] sample=S184 Execution completed | answered | Evaluation pending
+[144/150] sample=S186 Started
+2026-12-02 18:58:09,431 - WARNING - Setting LLM: ChatLiteLLM
+[144/150] sample=S186 Execution completed | answered | Evaluation pending
+[145/150] sample=S189 Started
+2026-12-02 18:58:26,297 - WARNING - Setting LLM: ChatLiteLLM
+[145/150] sample=S189 Execution completed | answered | Evaluation pending
+[146/150] sample=S190 Started
+2026-12-02 18:59:47,998 - WARNING - Setting LLM: ChatLiteLLM
+[146/150] sample=S190 Execution completed | answered | Evaluation pending
+[147/150] sample=S191 Started
+2026-12-02 19:00:07,339 - WARNING - Setting LLM: ChatLiteLLM
+[147/150] sample=S191 Execution completed | answered | Evaluation pending
+[148/150] sample=S194 Started
+2026-12-02 19:00:31,428 - WARNING - Setting LLM: ChatLiteLLM
+[148/150] sample=S194 Execution completed | answered | Evaluation pending
+[149/150] sample=S196 Started
+2026-12-02 19:01:23,970 - WARNING - Setting LLM: ChatLiteLLM
+[149/150] sample=S196 Execution completed | answered | Evaluation pending
+[150/150] sample=S199 Started
+2026-12-02 19:01:38,290 - WARNING - Setting LLM: ChatLiteLLM
+[150/150] sample=S199 Execution completed | answered | Evaluation pending
+Individual Results: Hidden (150 items)
+💡 Set include_item_results=True to view them
+
+──────────────────────────────────────────────────
+🧪 Experiment: ark_v2-h1d0-qwen3.8:27b-crlt-test-bool_em-150items
+📋 Run name: ark_v2-h1d0-qwen3.8:27b-crlt-test-bool_em-150items - 2026-12-02T16:46:27.460659Z - crlt test experiment (full_split) with 150 selected items and Boolean exact-match and end-to-end accuracy evaluation.
+150 items
+Evaluations:
+  • boolean_exact_match
+
+Average Scores:
+  • boolean_exact_match: 0.927
+
+Run Evaluations:
+  • EM_planned_count: 150.000
+  • EM_completed_count: 150.000
+  • EM_execution_failed_count: 0.000
+  • EM_scored_count: 150.000
+  • EM_correct_count: 139.000
+  • EM_abstained_count: 7.000
+    💭 {"termination_reason_counts": {"model_stop": 7}}
+  • EM_assessment_complete: 1.000
+    💭 {"issues": []}
+  • end_to_end_accuracy: 0.927
+    💭 Correct answers / all planned items. Classified execution failures count as unsuccessful attempts. 
+  • EM_execution_failure_rate: 0.000
+
+🔗 Dataset Run:
+   http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmwdabkr6007krm7tdcd7ih5u/runs/f71bbd85e94edb1a
+Dataset run ID: f71bbd85e94edb1a
+Dataset run URL: http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmwdabkr6007krm7tdcd7ih5u/runs/f71bbd85e94edb1a
+Run record: /Users/chriswkh/KG_Agent/results/experiments/test/20261202-174626_ark_v2-h1d0-qwen3.8_27b-crlt-test-bool_em-150items.json

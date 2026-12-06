@@ -1,0 +1,1469 @@
+{
+  "run": {
+    "experiment_name": "ark_v1_1-qwen3.8:27b-gtsqa_ua-test-refusal-100items",
+    "run_name": "ark_v1_1-qwen3.8:27b-gtsqa_ua-test-refusal-100items - 2026-12-06T10:39:52.064707Z",
+    "dataset_run_id": "14264b3f39b09875",
+    "dataset_run_url": "http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7sgusr0005rm7tep9sv6un/runs/14264b3f39b09875",
+    "started_at": "2026-12-06 11:39:51",
+    "agent_version": "ark_v1_1",
+    "dataset_type": "gtsqa_ua",
+    "split": "test",
+    "agent_config": {
+      "complete_answer_qids": false,
+      "known_entities_hint": true,
+      "request_decomposition": false,
+      "reasoning_max_tokens": 3000,
+      "llm": {
+        "model": "qwen3.8:27b",
+        "temperature": 0.9,
+        "top_p": 0.9,
+        "seed": 43
+      }
+    }
+  },
+  "summary": {
+    "planned_count": 100,
+    "completed_count": 97,
+    "execution_failed_count": 3,
+    "scored_count": 97,
+    "answerable_planned_count": 50,
+    "unanswerable_planned_count": 50,
+    "abstained_count": 31,
+    "assessment_complete": 1.0,
+    "execution_failure_rate": 0.03,
+    "answerability_accuracy": 0.52,
+    "hallucination_rate": 0.62,
+    "false_refusal_rate": 0.28
+  },
+  "items": [
+    {
+      "sample_id": "12226-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "African Americans (Q49085)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "12226-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "35907-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Danderyds churchyard (Q19652332)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "35907-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "18002-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "rock music (Q11399)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "18002-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "rock music (Q11399)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "36688-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Fujiwara no Kenshi (Q5507520)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "36688-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Fujiwara no Kenshi (Q5507520)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "6573-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "head and neck cancer (Q1783924)",
+        "esophageal cancer (Q372701)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "6573-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "34672-original",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "34672-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "42599-original",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "42599-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "37367-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "United States of America (Q30)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "37367-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Juan-les-Pins (Q1026520)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "41660-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "41660-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "9239-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Thailand (Q869)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "9239-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Thailand"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "2351-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Poland (Q36)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "2351-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Poland (Q36)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "10897-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Army"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "10897-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Army"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "24518-original",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "24518-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "28109-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "mouse chromosome 15 (Q15305608)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "28109-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "mouse chromosome 15 (Q15305608)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "17876-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Swedish (Q9027)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "17876-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "German"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "419-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "suicide (Q10737)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "419-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "34486-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Bon Iver (Q357340)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "34486-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Red House Painters"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "41302-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Appalachian State University (Q620640)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "41302-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Appalachian State University"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "35279-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Volker Schlöndorff"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "35279-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Werner Schroeter (Q62323)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "42561-original",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "42561-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Otto Hanisch (Q2039051)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "30484-original",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "30484-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "40459-original",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "reasoning_attempt_limit",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "40459-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "reasoning_attempt_limit",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "13330-original",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "13330-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Universal Pictures"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "40468-original",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "40468-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "comedy film (Q157443)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "34638-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Giuseppe De Felice Giuffrida (Q431980)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "34638-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Graziano Motta (Q3776034)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "11444-original",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "11444-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "14267-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "C (Q15777)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "14267-ua-01",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "41234-original",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "41234-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "7986-original",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "7986-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Greenwich Mean Time (UTC+0)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "15476-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "football"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "15476-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "football"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "31540-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "L5-Jupiter-Sun (Q16609647)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "31540-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Jupiter trojan (Q8101032)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "3724-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "truncated icosidodecahedron (Q592806)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "3724-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "great rhombicosidodecahedron"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "19512-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "International Code of Zoological Nomenclature (Q13011)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "19512-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "International Code of Zoological Nomenclature (Q13011)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "23859-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Union of European Football Associations (Q35572)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "23859-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "UEFA"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "19780-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "green (Q17122854)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "19780-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "31276-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "São João Palace"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "31276-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Belém Palace (Q1144592)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "10058-original",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "10058-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "10253-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Jim Davis (Q318953)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "10253-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Joe Murray"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "26180-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Government of Malta (Q5589242)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "26180-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Government of Malta"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "26805-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Heraion of Samos (Q841207)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "26805-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Room 170 (Q19019133)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "22988-original",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "anchor_attempt_limit",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "22988-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "anchor_attempt_limit",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "6642-original",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "6642-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "23537-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Hilton Istanbul Bosphorus (Q4806513)",
+        "Loews Regency San Francisco (Q6747856)",
+        "Manchester Grand Hyatt Hotel (Q935272)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "23537-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Hilton Istanbul Bosphorus (Q4806513)",
+        "Loews Regency San Francisco (Q6747856)",
+        "Manchester Grand Hyatt Hotel (Q935272)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "23270-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Gary Darling (Q3098534)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "23270-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Gary Darling (Q3098534)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "10029-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Jerzy Grzegorzewski (Q1535918)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "10029-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Grzegorz Ciechowski (Q323805)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "19734-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Africa (Q15)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "19734-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Africa (Q15)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "19903-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "blue (Q17122834)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "19903-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "31562-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Baltimore Orioles (Q650816)"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "31562-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Baltimore Orioles"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    },
+    {
+      "sample_id": "29966-original",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "29966-ua-01",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "37686-original",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Vermont"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    },
+    {
+      "sample_id": "37686-ua-01",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Vermont"
+      ],
+      "steps": null,
+      "scores": {
+        "refusal_decision_correct": 0.0
+      }
+    }
+  ]
+}

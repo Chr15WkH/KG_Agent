@@ -1,0 +1,55 @@
+Experiment: ark_v1_1-qwen3.8:27b-gtsqa-test-manual-entity_em+grounding-2items
+Selection: gtsqa | split=test | mode=manual | items=2 | Langfuse dataset=gtsqa-test
+Dataset ready: gtsqa-test | Selected: 2 | Created: 0 | Updated: 0
+[1/2] sample=38126 Started
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-06 14:34:23,607 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|                                                                                                    | 0/103 [00:00<?, ?it/s]Loading weights: 100%|███████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 15038.58it/s]
+2026-12-06 14:34:28,233 - WARNING - Setting LLM: ChatLiteLLM
+[1/2] sample=38126 Execution completed | answered | Evaluation pending
+[2/2] sample=7488 Started
+2026-12-06 14:35:05,760 - WARNING - Setting LLM: ChatLiteLLM
+[2/2] sample=7488 Execution completed | answered | Evaluation pending
+Individual Results: Hidden (2 items)
+💡 Set include_item_results=True to view them
+
+──────────────────────────────────────────────────
+🧪 Experiment: ark_v1_1-qwen3.8:27b-gtsqa-test-manual-entity_em+grounding-2items
+📋 Run name: ark_v1_1-qwen3.8:27b-gtsqa-test-manual-entity_em+grounding-2items - 2026-12-06T13:34:19.243611Z - gtsqa test experiment (manual) with 2 selected items and entity exact-match and graph evidence coverage evaluation.
+2 items
+Evaluations:
+  • entity_exact_match
+  • graph_evidence_coverage
+
+Average Scores:
+  • entity_exact_match: 0.500
+  • graph_evidence_coverage: 0.500
+
+Run Evaluations:
+  • EM_planned_count: 2.000
+  • EM_completed_count: 2.000
+  • EM_execution_failed_count: 0.000
+  • EM_scored_count: 2.000
+  • EM_correct_count: 1.000
+  • EM_abstained_count: 0.000
+    💭 {"termination_reason_counts": {}}
+  • EM_assessment_complete: 1.000
+    💭 {"issues": []}
+  • end_to_end_accuracy: 0.500
+    💭 Correct answers / all planned items. Classified execution failures count as unsuccessful attempts. 
+  • EM_execution_failure_rate: 0.000
+  • GG_planned_count: 2.000
+  • GG_completed_count: 2.000
+  • GG_execution_failed_count: 0.000
+  • GG_scored_count: 2.000
+  • GG_assessment_complete: 1.000
+    💭 {"issues": []}
+  • mean_graph_evidence_coverage: 0.500
+    💭 {"coverage_sum": 1.0, "planned_count": 2, "definition": "Sum of completed-item evidence coverage / all planned items. Classified execution failures contribute zero."}
+  • GG_execution_failure_rate: 0.000
+
+🔗 Dataset Run:
+   http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7m4sh50003rm7t9asba81h/runs/78261bfa8532d853
+Dataset run ID: 78261bfa8532d853
+Dataset run URL: http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7m4sh50003rm7t9asba81h/runs/78261bfa8532d853
+Run record: /Users/chriswkh/KG_Agent/results/experiments/test/20261206-143417_ark_v1_1-qwen3.8_27b-gtsqa-test-manual-entity_em+grounding-2items.json

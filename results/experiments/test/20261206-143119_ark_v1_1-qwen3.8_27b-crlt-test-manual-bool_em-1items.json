@@ -1,0 +1,50 @@
+{
+  "run": {
+    "experiment_name": "ark_v1_1-qwen3.8:27b-crlt-test-manual-bool_em-1items",
+    "run_name": "ark_v1_1-qwen3.8:27b-crlt-test-manual-bool_em-1items - 2026-12-06T13:31:19.759063Z",
+    "dataset_run_id": "31ece96179752b6e",
+    "dataset_run_url": "http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmwdabkr6007krm7tdcd7ih5u/runs/31ece96179752b6e",
+    "started_at": "2026-12-06 14:31:19",
+    "agent_version": "ark_v1_1",
+    "dataset_type": "crlt",
+    "split": "test",
+    "agent_config": {
+      "complete_answer_qids": false,
+      "known_entities_hint": true,
+      "request_decomposition": false,
+      "reasoning_max_tokens": 3000,
+      "llm": {
+        "model": "qwen3.8:27b",
+        "temperature": 0.9,
+        "top_p": 0.9,
+        "seed": 42
+      }
+    }
+  },
+  "summary": {
+    "EM_planned_count": 1,
+    "EM_completed_count": 1,
+    "EM_execution_failed_count": 0,
+    "EM_scored_count": 1,
+    "EM_correct_count": 0,
+    "EM_abstained_count": 1,
+    "EM_assessment_complete": 1.0,
+    "end_to_end_accuracy": 0.0,
+    "EM_execution_failure_rate": 0.0
+  },
+  "items": [
+    {
+      "sample_id": "S65",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 0.0
+      }
+    }
+  ]
+}

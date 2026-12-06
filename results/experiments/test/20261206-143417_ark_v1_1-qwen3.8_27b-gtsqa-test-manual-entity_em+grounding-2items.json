@@ -1,0 +1,76 @@
+{
+  "run": {
+    "experiment_name": "ark_v1_1-qwen3.8:27b-gtsqa-test-manual-entity_em+grounding-2items",
+    "run_name": "ark_v1_1-qwen3.8:27b-gtsqa-test-manual-entity_em+grounding-2items - 2026-12-06T13:34:19.243611Z",
+    "dataset_run_id": "78261bfa8532d853",
+    "dataset_run_url": "http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7m4sh50003rm7t9asba81h/runs/78261bfa8532d853",
+    "started_at": "2026-12-06 14:34:17",
+    "agent_version": "ark_v1_1",
+    "dataset_type": "gtsqa",
+    "split": "test",
+    "agent_config": {
+      "complete_answer_qids": true,
+      "known_entities_hint": true,
+      "request_decomposition": false,
+      "reasoning_max_tokens": 3000,
+      "llm": {
+        "model": "qwen3.8:27b",
+        "temperature": 0.9,
+        "top_p": 0.9,
+        "seed": 43
+      }
+    }
+  },
+  "summary": {
+    "EM_planned_count": 2,
+    "EM_completed_count": 2,
+    "EM_execution_failed_count": 0,
+    "EM_scored_count": 2,
+    "EM_correct_count": 1,
+    "EM_abstained_count": 0,
+    "EM_assessment_complete": 1.0,
+    "end_to_end_accuracy": 0.5,
+    "EM_execution_failure_rate": 0.0,
+    "GG_planned_count": 2,
+    "GG_completed_count": 2,
+    "GG_execution_failed_count": 0,
+    "GG_scored_count": 2,
+    "GG_assessment_complete": 1.0,
+    "mean_graph_evidence_coverage": 0.5,
+    "GG_execution_failure_rate": 0.0
+  },
+  "items": [
+    {
+      "sample_id": "38126",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Drew Barrymore (Q676094)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.75
+      }
+    },
+    {
+      "sample_id": "7488",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "France (Q142)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.25
+      }
+    }
+  ]
+}

@@ -1,0 +1,527 @@
+Experiment: ark_v2-h0d0-qwen3.8:27b-gtsqa-test-entity_em+grounding-148items
+Selection: gtsqa | split=test | mode=full_split | items=148 | Langfuse dataset=gtsqa-test
+Dataset ready: gtsqa-test | Selected: 148 | Created: 0 | Updated: 0
+[1/148] sample=41 Started
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-04 22:14:48,743 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|                                                                                                                    | 0/103 [00:00<?, ?it/s]Loading weights: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 9188.06it/s]
+2026-12-04 22:14:52,214 - WARNING - Setting LLM: ChatLiteLLM
+[1/148] sample=41 Execution completed | answered | Evaluation pending
+[2/148] sample=278 Started
+2026-12-04 22:15:44,199 - WARNING - Setting LLM: ChatLiteLLM
+[2/148] sample=278 Execution completed | answered | Evaluation pending
+[3/148] sample=6573 Started
+2026-12-04 22:16:31,943 - WARNING - Setting LLM: ChatLiteLLM
+[3/148] sample=6573 Execution completed | answered | Evaluation pending
+[4/148] sample=11586 Started
+2026-12-04 22:17:20,454 - WARNING - Setting LLM: ChatLiteLLM
+[4/148] sample=11586 Execution completed | answered | Evaluation pending
+[5/148] sample=12226 Started
+2026-12-04 22:18:24,965 - WARNING - Setting LLM: ChatLiteLLM
+[5/148] sample=12226 Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[6/148] sample=15737 Started
+2026-12-04 22:20:30,430 - WARNING - Setting LLM: ChatLiteLLM
+[6/148] sample=15737 Execution completed | answered | Evaluation pending
+[7/148] sample=18002 Started
+2026-12-04 22:21:30,093 - WARNING - Setting LLM: ChatLiteLLM
+[7/148] sample=18002 Execution completed | answered | Evaluation pending
+[8/148] sample=23140 Started
+2026-12-04 22:22:17,268 - WARNING - Setting LLM: ChatLiteLLM
+[8/148] sample=23140 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[9/148] sample=26485 Started
+2026-12-04 22:25:41,352 - WARNING - Setting LLM: ChatLiteLLM
+[9/148] sample=26485 Execution completed | answered | Evaluation pending
+[10/148] sample=27316 Started
+2026-12-04 22:26:13,317 - WARNING - Setting LLM: ChatLiteLLM
+[10/148] sample=27316 Execution completed | answered | Evaluation pending
+[11/148] sample=28628 Started
+2026-12-04 22:27:01,221 - WARNING - Setting LLM: ChatLiteLLM
+[11/148] sample=28628 Execution completed | abstained | reason=model_stop | Evaluation pending
+[12/148] sample=32408 Started
+2026-12-04 22:28:29,791 - WARNING - Setting LLM: ChatLiteLLM
+[12/148] sample=32408 Execution completed | answered | Evaluation pending
+[13/148] sample=33961 Started
+2026-12-04 22:29:17,573 - WARNING - Setting LLM: ChatLiteLLM
+[13/148] sample=33961 Execution completed | answered | Evaluation pending
+[14/148] sample=35907 Started
+2026-12-04 22:29:51,654 - WARNING - Setting LLM: ChatLiteLLM
+[14/148] sample=35907 Execution completed | answered | Evaluation pending
+[15/148] sample=36079 Started
+2026-12-04 22:30:38,909 - WARNING - Setting LLM: ChatLiteLLM
+[15/148] sample=36079 Execution completed | answered | Evaluation pending
+[16/148] sample=36132 Started
+2026-12-04 22:31:32,117 - WARNING - Setting LLM: ChatLiteLLM
+[16/148] sample=36132 Execution completed | answered | Evaluation pending
+[17/148] sample=36688 Started
+2026-12-04 22:32:44,334 - WARNING - Setting LLM: ChatLiteLLM
+[17/148] sample=36688 Execution completed | answered | Evaluation pending
+[18/148] sample=38126 Started
+2026-12-04 22:33:35,546 - WARNING - Setting LLM: ChatLiteLLM
+[18/148] sample=38126 Execution completed | answered | Evaluation pending
+[19/148] sample=2560 Started
+2026-12-04 22:34:28,735 - WARNING - Setting LLM: ChatLiteLLM
+[19/148] sample=2560 Execution completed | answered | Evaluation pending
+[20/148] sample=6092 Started
+2026-12-04 22:35:49,768 - WARNING - Setting LLM: ChatLiteLLM
+[20/148] sample=6092 Execution completed | answered | Evaluation pending
+[21/148] sample=9029 Started
+2026-12-04 22:37:15,567 - WARNING - Setting LLM: ChatLiteLLM
+[21/148] sample=9029 Execution completed | answered | Evaluation pending
+[22/148] sample=9066 Started
+2026-12-04 22:38:09,292 - WARNING - Setting LLM: ChatLiteLLM
+[22/148] sample=9066 Execution completed | answered | Evaluation pending
+[23/148] sample=9239 Started
+2026-12-04 22:39:01,903 - WARNING - Setting LLM: ChatLiteLLM
+[23/148] sample=9239 Execution completed | answered | Evaluation pending
+[24/148] sample=9474 Started
+2026-12-04 22:39:42,338 - WARNING - Setting LLM: ChatLiteLLM
+[24/148] sample=9474 Execution completed | abstained | reason=model_stop | Evaluation pending
+[25/148] sample=11236 Started
+2026-12-04 22:40:40,580 - WARNING - Setting LLM: ChatLiteLLM
+[25/148] sample=11236 Execution completed | answered | Evaluation pending
+[26/148] sample=11262 Started
+2026-12-04 22:41:31,589 - WARNING - Setting LLM: ChatLiteLLM
+[26/148] sample=11262 Execution completed | answered | Evaluation pending
+[27/148] sample=16160 Started
+2026-12-04 22:42:30,377 - WARNING - Setting LLM: ChatLiteLLM
+[27/148] sample=16160 Execution completed | answered | Evaluation pending
+[28/148] sample=31140 Started
+2026-12-04 22:43:49,456 - WARNING - Setting LLM: ChatLiteLLM
+[28/148] sample=31140 Execution completed | abstained | reason=model_stop | Evaluation pending
+[29/148] sample=34672 Started
+2026-12-04 22:45:08,208 - WARNING - Setting LLM: ChatLiteLLM
+[29/148] sample=34672 Execution completed | answered | Evaluation pending
+[30/148] sample=36740 Started
+2026-12-04 22:46:07,774 - WARNING - Setting LLM: ChatLiteLLM
+[30/148] sample=36740 Execution completed | answered | Evaluation pending
+[31/148] sample=37367 Started
+2026-12-04 22:47:19,001 - WARNING - Setting LLM: ChatLiteLLM
+[31/148] sample=37367 Execution completed | answered | Evaluation pending
+[32/148] sample=37645 Started
+2026-12-04 22:48:31,042 - WARNING - Setting LLM: ChatLiteLLM
+[32/148] sample=37645 Execution completed | answered | Evaluation pending
+[33/148] sample=37697 Started
+2026-12-04 22:49:13,615 - WARNING - Setting LLM: ChatLiteLLM
+[33/148] sample=37697 Execution completed | answered | Evaluation pending
+[34/148] sample=41148 Started
+2026-12-04 22:51:19,455 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-04 22:53:01,666 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[34/148] sample=41148 Execution completed | answered | Evaluation pending
+[35/148] sample=41660 Started
+2026-12-04 22:56:51,019 - WARNING - Setting LLM: ChatLiteLLM
+[35/148] sample=41660 Execution completed | answered | Evaluation pending
+[36/148] sample=42599 Started
+2026-12-04 22:58:47,927 - WARNING - Setting LLM: ChatLiteLLM
+[36/148] sample=42599 Execution completed | answered | Evaluation pending
+[37/148] sample=2351 Started
+2026-12-04 22:59:52,249 - WARNING - Setting LLM: ChatLiteLLM
+[37/148] sample=2351 Execution completed | answered | Evaluation pending
+[38/148] sample=2509 Started
+2026-12-04 23:00:46,354 - WARNING - Setting LLM: ChatLiteLLM
+[38/148] sample=2509 Execution completed | answered | Evaluation pending
+[39/148] sample=5740 Started
+2026-12-04 23:01:17,983 - WARNING - Setting LLM: ChatLiteLLM
+[39/148] sample=5740 Execution completed | answered | Evaluation pending
+[40/148] sample=9064 Started
+2026-12-04 23:02:15,425 - WARNING - Setting LLM: ChatLiteLLM
+[40/148] sample=9064 Execution completed | answered | Evaluation pending
+[41/148] sample=9518 Started
+2026-12-04 23:03:09,007 - WARNING - Setting LLM: ChatLiteLLM
+[41/148] sample=9518 Execution completed | answered | Evaluation pending
+[42/148] sample=10897 Started
+2026-12-04 23:05:27,550 - WARNING - Setting LLM: ChatLiteLLM
+[42/148] sample=10897 Execution completed | answered | Evaluation pending
+[43/148] sample=11077 Started
+2026-12-04 23:06:46,406 - WARNING - Setting LLM: ChatLiteLLM
+[43/148] sample=11077 Execution completed | answered | Evaluation pending
+[44/148] sample=11641 Started
+2026-12-04 23:07:28,612 - WARNING - Setting LLM: ChatLiteLLM
+[44/148] sample=11641 Execution completed | answered | Evaluation pending
+[45/148] sample=12935 Started
+2026-12-04 23:08:25,290 - WARNING - Setting LLM: ChatLiteLLM
+[45/148] sample=12935 Execution completed | answered | Evaluation pending
+[46/148] sample=14611 Started
+2026-12-04 23:09:44,808 - WARNING - Setting LLM: ChatLiteLLM
+[46/148] sample=14611 Execution completed | answered | Evaluation pending
+[47/148] sample=15351 Started
+2026-12-04 23:12:42,800 - WARNING - Setting LLM: ChatLiteLLM
+[47/148] sample=15351 Execution completed | answered | Evaluation pending
+[48/148] sample=17876 Started
+2026-12-04 23:13:31,479 - WARNING - Setting LLM: ChatLiteLLM
+[48/148] sample=17876 Execution completed | answered | Evaluation pending
+[49/148] sample=18454 Started
+2026-12-04 23:14:44,594 - WARNING - Setting LLM: ChatLiteLLM
+[49/148] sample=18454 Execution completed | answered | Evaluation pending
+[50/148] sample=24518 Started
+2026-12-04 23:15:49,576 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-04 23:19:06,736 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-04 23:19:21,937 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[50/148] sample=24518 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[51/148] sample=25184 Started
+2026-12-04 23:19:33,198 - WARNING - Setting LLM: ChatLiteLLM
+[51/148] sample=25184 Execution completed | answered | Evaluation pending
+[52/148] sample=28109 Started
+2026-12-04 23:20:08,913 - WARNING - Setting LLM: ChatLiteLLM
+[52/148] sample=28109 Execution completed | answered | Evaluation pending
+[53/148] sample=39676 Started
+2026-12-04 23:20:48,944 - WARNING - Setting LLM: ChatLiteLLM
+[53/148] sample=39676 Execution completed | answered | Evaluation pending
+[54/148] sample=40963 Started
+2026-12-04 23:22:29,831 - WARNING - Setting LLM: ChatLiteLLM
+[54/148] sample=40963 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[55/148] sample=419 Started
+2026-12-04 23:26:26,694 - WARNING - Setting LLM: ChatLiteLLM
+[55/148] sample=419 Execution completed | answered | Evaluation pending
+[56/148] sample=3697 Started
+2026-12-04 23:27:51,417 - WARNING - Setting LLM: ChatLiteLLM
+[56/148] sample=3697 Execution completed | answered | Evaluation pending
+[57/148] sample=6586 Started
+2026-12-04 23:28:48,022 - WARNING - Setting LLM: ChatLiteLLM
+[57/148] sample=6586 Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[58/148] sample=15504 Started
+2026-12-04 23:30:54,527 - WARNING - Setting LLM: ChatLiteLLM
+[58/148] sample=15504 Execution completed | answered | Evaluation pending
+[59/148] sample=32049 Started
+2026-12-04 23:31:38,301 - WARNING - Setting LLM: ChatLiteLLM
+[59/148] sample=32049 Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[60/148] sample=33769 Started
+2026-12-04 23:33:25,805 - WARNING - Setting LLM: ChatLiteLLM
+[60/148] sample=33769 Execution completed | answered | Evaluation pending
+[61/148] sample=34486 Started
+2026-12-04 23:35:38,238 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+[61/148] sample=34486 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[62/148] sample=34992 Started
+2026-12-04 23:39:13,326 - WARNING - Setting LLM: ChatLiteLLM
+[62/148] sample=34992 Execution completed | answered | Evaluation pending
+[63/148] sample=35279 Started
+2026-12-04 23:40:05,334 - WARNING - Setting LLM: ChatLiteLLM
+[63/148] sample=35279 Execution completed | answered | Evaluation pending
+[64/148] sample=35321 Started
+2026-12-04 23:40:59,116 - WARNING - Setting LLM: ChatLiteLLM
+[64/148] sample=35321 Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[65/148] sample=36308 Started
+2026-12-04 23:43:10,302 - WARNING - Setting LLM: ChatLiteLLM
+[65/148] sample=36308 Execution completed | answered | Evaluation pending
+[66/148] sample=36552 Started
+2026-12-04 23:44:23,687 - WARNING - Setting LLM: ChatLiteLLM
+[66/148] sample=36552 Execution completed | answered | Evaluation pending
+[67/148] sample=39984 Started
+2026-12-04 23:45:38,115 - WARNING - Setting LLM: ChatLiteLLM
+[67/148] sample=39984 Execution completed | answered | Evaluation pending
+[68/148] sample=41302 Started
+2026-12-04 23:47:06,256 - WARNING - Setting LLM: ChatLiteLLM
+[68/148] sample=41302 Execution completed | answered | Evaluation pending
+[69/148] sample=42544 Started
+2026-12-04 23:48:19,806 - WARNING - Setting LLM: ChatLiteLLM
+[69/148] sample=42544 Execution completed | answered | Evaluation pending
+[70/148] sample=42560 Started
+2026-12-04 23:49:16,583 - WARNING - Setting LLM: ChatLiteLLM
+[70/148] sample=42560 Execution completed | answered | Evaluation pending
+[71/148] sample=42561 Started
+2026-12-04 23:50:32,867 - WARNING - Setting LLM: ChatLiteLLM
+[71/148] sample=42561 Execution completed | answered | Evaluation pending
+[72/148] sample=42570 Started
+2026-12-04 23:51:41,377 - WARNING - Setting LLM: ChatLiteLLM
+[72/148] sample=42570 Execution completed | answered | Evaluation pending
+[73/148] sample=4210 Started
+2026-12-04 23:52:43,155 - WARNING - Setting LLM: ChatLiteLLM
+[73/148] sample=4210 Execution completed | answered | Evaluation pending
+[74/148] sample=8513 Started
+2026-12-04 23:54:57,087 - WARNING - Setting LLM: ChatLiteLLM
+[74/148] sample=8513 Execution completed | abstained | reason=model_stop | Evaluation pending
+[75/148] sample=12486 Started
+2026-12-04 23:56:20,657 - WARNING - Setting LLM: ChatLiteLLM
+[75/148] sample=12486 Execution completed | answered | Evaluation pending
+[76/148] sample=13330 Started
+2026-12-04 23:58:14,458 - WARNING - Setting LLM: ChatLiteLLM
+[76/148] sample=13330 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[77/148] sample=17560 Started
+2026-12-05 00:00:44,520 - WARNING - Setting LLM: ChatLiteLLM
+[77/148] sample=17560 Execution completed | answered | Evaluation pending
+[78/148] sample=27039 Started
+2026-12-05 00:01:41,788 - WARNING - Setting LLM: ChatLiteLLM
+[78/148] sample=27039 Execution completed | answered | Evaluation pending
+[79/148] sample=30484 Started
+2026-12-05 00:04:39,876 - WARNING - Setting LLM: ChatLiteLLM
+[79/148] sample=30484 Execution completed | answered | Evaluation pending
+[80/148] sample=33223 Started
+2026-12-05 00:05:47,164 - WARNING - Setting LLM: ChatLiteLLM
+[80/148] sample=33223 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[81/148] sample=33782 Started
+2026-12-05 00:08:06,235 - WARNING - Setting LLM: ChatLiteLLM
+[81/148] sample=33782 Execution completed | answered | Evaluation pending
+[82/148] sample=34638 Started
+2026-12-05 00:10:16,293 - WARNING - Setting LLM: ChatLiteLLM
+[82/148] sample=34638 Execution completed | answered | Evaluation pending
+[83/148] sample=35031 Started
+2026-12-05 00:11:38,315 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+2026-12-05 00:12:48,176 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-05 00:13:33,437 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-05 00:14:18,865 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-05 00:14:34,049 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-05 00:15:09,377 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-05 00:15:24,765 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-05 00:15:40,116 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-05 00:15:55,441 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-05 00:16:10,688 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-05 00:16:26,286 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-05 00:16:41,595 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-05 00:16:56,884 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-05 00:17:12,220 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-05 00:17:27,561 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-05 00:17:42,964 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-05 00:17:58,201 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-05 00:18:13,653 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[83/148] sample=35031 Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[84/148] sample=35462 Started
+2026-12-05 00:18:28,844 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-05 00:18:29,624 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-05 00:18:44,004 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[84/148] sample=35462 Execution completed | answered | Evaluation pending
+[85/148] sample=40459 Started
+2026-12-05 00:22:08,102 - WARNING - Setting LLM: ChatLiteLLM
+[85/148] sample=40459 Execution completed | abstained | reason=model_stop | Evaluation pending
+[86/148] sample=40461 Started
+2026-12-05 00:22:55,486 - WARNING - Setting LLM: ChatLiteLLM
+[86/148] sample=40461 Execution completed | answered | Evaluation pending
+[87/148] sample=40468 Started
+2026-12-05 00:24:39,426 - WARNING - Setting LLM: ChatLiteLLM
+[87/148] sample=40468 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[88/148] sample=40491 Started
+2026-12-05 00:28:11,800 - WARNING - Setting LLM: ChatLiteLLM
+[88/148] sample=40491 Execution completed | abstained | reason=model_stop | Evaluation pending
+[89/148] sample=40522 Started
+2026-12-05 00:28:53,593 - WARNING - Setting LLM: ChatLiteLLM
+[89/148] sample=40522 Execution completed | answered | Evaluation pending
+[90/148] sample=40531 Started
+2026-12-05 00:29:53,949 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+[90/148] sample=40531 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[91/148] sample=6942 Started
+2026-12-05 00:33:54,176 - WARNING - Setting LLM: ChatLiteLLM
+[91/148] sample=6942 Execution completed | answered | Evaluation pending
+[92/148] sample=7488 Started
+2026-12-05 00:34:56,206 - WARNING - Setting LLM: ChatLiteLLM
+[92/148] sample=7488 Execution completed | answered | Evaluation pending
+[93/148] sample=7986 Started
+2026-12-05 00:35:39,123 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+[93/148] sample=7986 Execution completed | answered | Evaluation pending
+[94/148] sample=11444 Started
+2026-12-05 00:37:50,880 - WARNING - Setting LLM: ChatLiteLLM
+[94/148] sample=11444 Execution completed | answered | Evaluation pending
+[95/148] sample=14267 Started
+2026-12-05 00:39:34,768 - WARNING - Setting LLM: ChatLiteLLM
+[95/148] sample=14267 Execution completed | answered | Evaluation pending
+[96/148] sample=14998 Started
+2026-12-05 00:40:35,485 - WARNING - Setting LLM: ChatLiteLLM
+[96/148] sample=14998 Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[97/148] sample=15476 Started
+2026-12-05 00:41:54,940 - WARNING - Setting LLM: ChatLiteLLM
+[97/148] sample=15476 Execution completed | answered | Evaluation pending
+[98/148] sample=18444 Started
+2026-12-05 00:42:31,271 - WARNING - Setting LLM: ChatLiteLLM
+[98/148] sample=18444 Execution completed | answered | Evaluation pending
+[99/148] sample=21240 Started
+2026-12-05 00:43:23,807 - WARNING - Setting LLM: ChatLiteLLM
+[99/148] sample=21240 Execution completed | answered | Evaluation pending
+[100/148] sample=26894 Started
+2026-12-05 00:44:40,102 - WARNING - Setting LLM: ChatLiteLLM
+[100/148] sample=26894 Execution completed | answered | Evaluation pending
+[101/148] sample=29075 Started
+2026-12-05 00:46:18,757 - WARNING - Setting LLM: ChatLiteLLM
+[101/148] sample=29075 Execution completed | answered | Evaluation pending
+[102/148] sample=32317 Started
+2026-12-05 00:47:17,433 - WARNING - Setting LLM: ChatLiteLLM
+[102/148] sample=32317 Execution completed | answered | Evaluation pending
+[103/148] sample=34402 Started
+2026-12-05 00:48:58,440 - WARNING - Setting LLM: ChatLiteLLM
+[103/148] sample=34402 Execution completed | abstained | reason=model_stop | Evaluation pending
+[104/148] sample=36710 Started
+2026-12-05 00:50:22,175 - WARNING - Setting LLM: ChatLiteLLM
+[104/148] sample=36710 Execution completed | answered | Evaluation pending
+[105/148] sample=38595 Started
+2026-12-05 00:51:02,919 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+[105/148] sample=38595 Execution completed | abstained | reason=model_stop | Evaluation pending
+[106/148] sample=41234 Started
+2026-12-05 00:56:03,501 - WARNING - Setting LLM: ChatLiteLLM
+[106/148] sample=41234 Execution completed | answered | Evaluation pending
+[107/148] sample=41583 Started
+2026-12-05 00:56:59,854 - WARNING - Setting LLM: ChatLiteLLM
+[107/148] sample=41583 Execution completed | answered | Evaluation pending
+[108/148] sample=41663 Started
+2026-12-05 00:59:10,413 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Failed to parse ReasoningStepResult from completion {"keys": ["LEhY", "9*wX", "5hxS", "2JL"], "implications": "The retrieved triples show four individuals who hold a Doctor of Philosophy degree: Erik A. Nielsen, Per Stig Møller, Birgitte Possing, and Stephan Dorschner. I need to determine which of these is a 'president' as mentioned in the user's question. I'll need to explore each candidate's role/position to identify the president. Starting with Per Stig Møller as he is the most prominent name.", "conclusions": [{"candidate": "Erik A. Nielsen (Q12310272)", "condition": "had a Doctor of Philosophy degree", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["LEhY"], "absent_entity": null}, {"candidate": "Per Stig Møller (Q697184)", "condition": "had a Doctor of Philosophy degree", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["9*wX"], "absent_entity": null}, {"candidate": "Birgitte Possing (Q19546767)", "condition": "had a Doctor of Philosophy degree", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["5hxS"], "absent_entity": null}, {"candidate": "Stephan Dorschner (Q2343220)", "condition": "had a Doctor of Philosophy degree", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["2JyL"], "absent_entity": null}, {"candidate": "Erik A. Nielsen (Q12310272)", "condition": "is a president", "status": "undetermined", "evidence_type": "guess", "keys": [], "absent_entity": null}, {"candidate": "Per Stig Møller (Q697184)", "condition": "is a president", "status": "undetermined", "evidence_type": "guess", "keys": [], "absent_entity": null}, {"candidate": "Birgitte Possing (Q19546767)", "condition": "is a president", "status": "undetermined", "evidence_type": "guess", "keys": [], "absent_entity": null}, {"candidate": "Stephan Dorschner (Q2343220)", "condition": "is a president", "status": "undetermined", "evidence_type": "guess", "keys": [], "absent_entity": null}], "action": "continue_path", "next_anchor": "Per Stig Møller (Q697184)", "discard_step": false}. Got: 1 validation error for ReasoningStepResult
+keys
+  Value error, Each key must have exactly 4 characters. [type=value_error, input_value=['LEhY', '9*wX', '5hxS', '2JL'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[108/148] sample=41663 Execution completed | abstained | reason=model_stop | Evaluation pending
+[109/148] sample=321 Started
+2026-12-05 01:02:08,159 - WARNING - Setting LLM: ChatLiteLLM
+[109/148] sample=321 Execution completed | answered | Evaluation pending
+[110/148] sample=2643 Started
+2026-12-05 01:02:22,187 - WARNING - Setting LLM: ChatLiteLLM
+[110/148] sample=2643 Execution completed | answered | Evaluation pending
+[111/148] sample=3724 Started
+2026-12-05 01:02:36,535 - WARNING - Setting LLM: ChatLiteLLM
+[111/148] sample=3724 Execution completed | answered | Evaluation pending
+[112/148] sample=19512 Started
+2026-12-05 01:02:52,532 - WARNING - Setting LLM: ChatLiteLLM
+[112/148] sample=19512 Execution completed | answered | Evaluation pending
+[113/148] sample=19558 Started
+2026-12-05 01:03:08,198 - WARNING - Setting LLM: ChatLiteLLM
+[113/148] sample=19558 Execution completed | answered | Evaluation pending
+[114/148] sample=19780 Started
+2026-12-05 01:03:23,251 - WARNING - Setting LLM: ChatLiteLLM
+[114/148] sample=19780 Execution completed | answered | Evaluation pending
+[115/148] sample=20068 Started
+2026-12-05 01:03:36,560 - WARNING - Setting LLM: ChatLiteLLM
+[115/148] sample=20068 Execution completed | answered | Evaluation pending
+[116/148] sample=20086 Started
+2026-12-05 01:03:50,386 - WARNING - Setting LLM: ChatLiteLLM
+[116/148] sample=20086 Execution completed | answered | Evaluation pending
+[117/148] sample=23859 Started
+2026-12-05 01:04:04,517 - WARNING - Setting LLM: ChatLiteLLM
+[117/148] sample=23859 Execution completed | answered | Evaluation pending
+[118/148] sample=31540 Started
+2026-12-05 01:04:18,746 - WARNING - Setting LLM: ChatLiteLLM
+[118/148] sample=31540 Execution completed | answered | Evaluation pending
+[119/148] sample=10058 Started
+2026-12-05 01:04:34,874 - WARNING - Setting LLM: ChatLiteLLM
+[119/148] sample=10058 Execution completed | answered | Evaluation pending
+[120/148] sample=10253 Started
+2026-12-05 01:05:05,072 - WARNING - Setting LLM: ChatLiteLLM
+[120/148] sample=10253 Execution completed | answered | Evaluation pending
+[121/148] sample=26180 Started
+2026-12-05 01:05:34,399 - WARNING - Setting LLM: ChatLiteLLM
+[121/148] sample=26180 Execution completed | answered | Evaluation pending
+[122/148] sample=26621 Started
+2026-12-05 01:05:57,847 - WARNING - Setting LLM: ChatLiteLLM
+[122/148] sample=26621 Execution completed | answered | Evaluation pending
+[123/148] sample=26805 Started
+2026-12-05 01:06:25,058 - WARNING - Setting LLM: ChatLiteLLM
+[123/148] sample=26805 Execution completed | answered | Evaluation pending
+[124/148] sample=27520 Started
+2026-12-05 01:06:39,848 - WARNING - Setting LLM: ChatLiteLLM
+[124/148] sample=27520 Execution completed | answered | Evaluation pending
+[125/148] sample=28233 Started
+2026-12-05 01:07:07,375 - WARNING - Setting LLM: ChatLiteLLM
+[125/148] sample=28233 Execution completed | answered | Evaluation pending
+[126/148] sample=31276 Started
+2026-12-05 01:07:40,867 - WARNING - Setting LLM: ChatLiteLLM
+[126/148] sample=31276 Execution completed | answered | Evaluation pending
+[127/148] sample=31316 Started
+2026-12-05 01:08:08,401 - WARNING - Setting LLM: ChatLiteLLM
+[127/148] sample=31316 Execution completed | answered | Evaluation pending
+[128/148] sample=31359 Started
+2026-12-05 01:08:35,815 - WARNING - Setting LLM: ChatLiteLLM
+[128/148] sample=31359 Execution completed | answered | Evaluation pending
+[129/148] sample=6642 Started
+2026-12-05 01:10:40,136 - WARNING - Setting LLM: ChatLiteLLM
+[129/148] sample=6642 Execution completed | answered | Evaluation pending
+[130/148] sample=8509 Started
+2026-12-05 01:12:12,730 - WARNING - Setting LLM: ChatLiteLLM
+[130/148] sample=8509 Execution completed | answered | Evaluation pending
+[131/148] sample=10014 Started
+2026-12-05 01:12:42,764 - WARNING - Setting LLM: ChatLiteLLM
+[131/148] sample=10014 Execution completed | answered | Evaluation pending
+[132/148] sample=10029 Started
+2026-12-05 01:13:00,153 - WARNING - Setting LLM: ChatLiteLLM
+[132/148] sample=10029 Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[133/148] sample=13045 Started
+2026-12-05 01:14:37,394 - WARNING - Setting LLM: ChatLiteLLM
+[133/148] sample=13045 Execution completed | answered | Evaluation pending
+[134/148] sample=14243 Started
+2026-12-05 01:15:14,006 - WARNING - Setting LLM: ChatLiteLLM
+[134/148] sample=14243 Execution completed | answered | Evaluation pending
+[135/148] sample=22988 Started
+2026-12-05 01:15:40,719 - WARNING - Setting LLM: ChatLiteLLM
+[135/148] sample=22988 Execution completed | answered | Evaluation pending
+[136/148] sample=23270 Started
+2026-12-05 01:16:13,962 - WARNING - Setting LLM: ChatLiteLLM
+[136/148] sample=23270 Execution completed | answered | Evaluation pending
+[137/148] sample=23293 Started
+2026-12-05 01:16:52,413 - WARNING - Setting LLM: ChatLiteLLM
+[137/148] sample=23293 Execution completed | answered | Evaluation pending
+[138/148] sample=23537 Started
+2026-12-05 01:17:19,503 - WARNING - Setting LLM: ChatLiteLLM
+[138/148] sample=23537 Execution completed | answered | Evaluation pending
+[139/148] sample=16480 Started
+2026-12-05 01:17:44,499 - WARNING - Setting LLM: ChatLiteLLM
+[139/148] sample=16480 Execution completed | answered | Evaluation pending
+[140/148] sample=18560 Started
+2026-12-05 01:19:48,627 - WARNING - Setting LLM: ChatLiteLLM
+[140/148] sample=18560 Execution completed | answered | Evaluation pending
+[141/148] sample=19497 Started
+2026-12-05 01:20:19,299 - WARNING - Setting LLM: ChatLiteLLM
+[141/148] sample=19497 Execution completed | answered | Evaluation pending
+[142/148] sample=19734 Started
+2026-12-05 01:21:01,769 - WARNING - Setting LLM: ChatLiteLLM
+[142/148] sample=19734 Execution completed | answered | Evaluation pending
+[143/148] sample=19903 Started
+2026-12-05 01:21:39,883 - WARNING - Setting LLM: ChatLiteLLM
+[143/148] sample=19903 Execution completed | answered | Evaluation pending
+[144/148] sample=26672 Started
+2026-12-05 01:22:20,341 - WARNING - Setting LLM: ChatLiteLLM
+[144/148] sample=26672 Execution completed | answered | Evaluation pending
+[145/148] sample=29966 Started
+2026-12-05 01:23:03,078 - WARNING - Setting LLM: ChatLiteLLM
+[145/148] sample=29966 Execution completed | answered | Evaluation pending
+[146/148] sample=31562 Started
+2026-12-05 01:25:34,370 - WARNING - Setting LLM: ChatLiteLLM
+[146/148] sample=31562 Execution completed | answered | Evaluation pending
+[147/148] sample=32285 Started
+2026-12-05 01:26:12,084 - WARNING - Setting LLM: ChatLiteLLM
+[147/148] sample=32285 Execution completed | answered | Evaluation pending
+[148/148] sample=37686 Started
+2026-12-05 01:26:49,151 - WARNING - Setting LLM: ChatLiteLLM
+[148/148] sample=37686 Execution completed | answered | Evaluation pending
+Individual Results: Hidden (148 items)
+💡 Set include_item_results=True to view them
+
+──────────────────────────────────────────────────
+🧪 Experiment: ark_v2-h0d0-qwen3.8:27b-gtsqa-test-entity_em+grounding-148items
+📋 Run name: ark_v2-h0d0-qwen3.8:27b-gtsqa-test-entity_em+grounding-148items - 2026-12-04T21:14:44.018743Z - gtsqa test experiment (full_split) with 148 selected items and entity exact-match and graph evidence coverage evaluation.
+148 items
+Evaluations:
+  • graph_evidence_coverage
+  • entity_exact_match
+
+Average Scores:
+  • graph_evidence_coverage: 0.685
+  • entity_exact_match: 0.716
+
+Run Evaluations:
+  • EM_planned_count: 148.000
+  • EM_completed_count: 148.000
+  • EM_execution_failed_count: 0.000
+  • EM_scored_count: 148.000
+  • EM_correct_count: 106.000
+  • EM_abstained_count: 24.000
+    💭 {"termination_reason_counts": {"anchor_attempt_limit": 7, "exploration_limit": 8, "model_stop": 9}}
+  • EM_assessment_complete: 1.000
+    💭 {"issues": []}
+  • end_to_end_accuracy: 0.716
+    💭 Correct answers / all planned items. Classified execution failures count as unsuccessful attempts. 
+  • EM_execution_failure_rate: 0.000
+  • GG_planned_count: 148.000
+  • GG_completed_count: 148.000
+  • GG_execution_failed_count: 0.000
+  • GG_scored_count: 148.000
+  • GG_assessment_complete: 1.000
+    💭 {"issues": []}
+  • mean_graph_evidence_coverage: 0.685
+    💭 {"coverage_sum": 101.33333333333334, "planned_count": 148, "definition": "Sum of completed-item evidence coverage / all planned items. Classified execution failures contribute zero."}
+  • GG_execution_failure_rate: 0.000
+
+🔗 Dataset Run:
+   http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7m4sh50003rm7t9asba81h/runs/364aff50dbf094e3
+Dataset run ID: 364aff50dbf094e3
+Dataset run URL: http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7m4sh50003rm7t9asba81h/runs/364aff50dbf094e3
+Run record: /Users/chriswkh/KG_Agent/results/experiments/test/20261204-221331_ark_v2-h0d0-qwen3.8_27b-gtsqa-test-entity_em+grounding-148items.json

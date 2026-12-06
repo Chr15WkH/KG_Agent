@@ -1,0 +1,2323 @@
+{
+  "run": {
+    "experiment_name": "ark_v1_1-qwen3.8:27b-gtsqa-test-entity_em+grounding-148items",
+    "run_name": "ark_v1_1-qwen3.8:27b-gtsqa-test-entity_em+grounding-148items - 2026-12-03T21:21:45.366617Z",
+    "dataset_run_id": "520229569d3c1106",
+    "dataset_run_url": "http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7m4sh50003rm7t9asba81h/runs/520229569d3c1106",
+    "started_at": "2026-12-03 22:20:30",
+    "agent_version": "ark_v1_1",
+    "dataset_type": "gtsqa",
+    "split": "test",
+    "agent_config": {
+      "complete_answer_qids": true,
+      "known_entities_hint": true,
+      "request_decomposition": false,
+      "reasoning_max_tokens": 3000,
+      "llm": {
+        "model": "qwen3.8:27b",
+        "temperature": 0.9,
+        "top_p": 0.9,
+        "seed": 42
+      }
+    }
+  },
+  "summary": {
+    "EM_planned_count": 148,
+    "EM_completed_count": 147,
+    "EM_execution_failed_count": 1,
+    "EM_scored_count": 147,
+    "EM_correct_count": 73,
+    "EM_abstained_count": 45,
+    "EM_assessment_complete": 1.0,
+    "end_to_end_accuracy": 0.49324324324324326,
+    "EM_execution_failure_rate": 0.006756756756756757,
+    "GG_planned_count": 148,
+    "GG_completed_count": 147,
+    "GG_execution_failed_count": 1,
+    "GG_scored_count": 147,
+    "GG_assessment_complete": 1.0,
+    "mean_graph_evidence_coverage": 0.4690315315315315,
+    "GG_execution_failure_rate": 0.006756756756756757
+  },
+  "items": [
+    {
+      "sample_id": "41",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "278",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Conservative Party of Norway (Q586364)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "6573",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "head and neck cancer (Q1783924)",
+        "esophageal cancer (Q372701)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.75
+      }
+    },
+    {
+      "sample_id": "11586",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Christianity (Q5043)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.75
+      }
+    },
+    {
+      "sample_id": "12226",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "15737",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Asia"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "18002",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "rock music (Q11399)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "23140",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "26485",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "John R. Neill (Q45111)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "27316",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "UTC−08:00 (Q2204)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "28628",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Amaury VII de Montfort (Q453363)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "32408",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "House of Hohenzollern (Q83969)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "33961",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Mazandaran Province (Q308864)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "35907",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Danderyds churchyard (Q19652332)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "36079",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "William, Lord of Coucy (Q2043160)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.75
+      }
+    },
+    {
+      "sample_id": "36132",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "36688",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Fujiwara no Kenshi (Q5507520)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "38126",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "2560",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Luxembourg (Q32)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.75
+      }
+    },
+    {
+      "sample_id": "6092",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "painter (Q1028181)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "9029",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Chicago (Q1297)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "9066",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Ukraine (Q212)",
+        "Russia (Q159)",
+        "Soviet Union (Q15180)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.75
+      }
+    },
+    {
+      "sample_id": "9239",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Thailand (Q115)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "9474",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "organ (Q1444)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "11236",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Royal Society (Q123885)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "11262",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Royal Society (Q123885)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.75
+      }
+    },
+    {
+      "sample_id": "16160",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "CET (Q1123525)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "31140",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "34672",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Frederick Fung (Q200501)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "36740",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Arriva (Q680991)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.75
+      }
+    },
+    {
+      "sample_id": "37367",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Juan-les-Pins (Q1026520)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.75
+      }
+    },
+    {
+      "sample_id": "37645",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Joachim Wanke (Q74230)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "37697",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "rat (Q11137)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "41148",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "41660",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "42599",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Federal Agency for State Property Management (Q1659060)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "2351",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Poland (Q36)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.75
+      }
+    },
+    {
+      "sample_id": "2509",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Portuguese (Q5146)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.75
+      }
+    },
+    {
+      "sample_id": "5740",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Basel"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "9064",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Russia (Q159)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.75
+      }
+    },
+    {
+      "sample_id": "9518",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "kidney failure (Q476921)",
+        "pneumonia (Q12192)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "10897",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "United States Army (Q9212)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "11077",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Roman Catholic (Q4808)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "11641",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Catholicism (Q1841)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "12935",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Appletons' Cyclopædia of American Biography (Q12912667)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "14611",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Mannheim (Q2119)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "15351",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Harvard University (Q13371)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "17876",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Swedish (Q9027)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "18454",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Canada (Q16)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "24518",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "25184",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Florida"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "28109",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "mouse chromosome 15 (Q15305608)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "39676",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Nippon Yusen (Q1478918)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.75
+      }
+    },
+    {
+      "sample_id": "40963",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "419",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "3697",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Latin script (Q8229)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "6586",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "15504",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Asunción (Q2933)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "32049",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "33769",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "34486",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "34992",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "35279",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Volker Schlöndorff (Q35596)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "35321",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "36308",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Raphael (Q5597)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "36552",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Yegor Gaidar (Q82695)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.75
+      }
+    },
+    {
+      "sample_id": "39984",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Chan Kwong-wing (Q5070332)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "41302",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Appalachian State University (Q620640)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.75
+      }
+    },
+    {
+      "sample_id": "42544",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Johan Sandahl (Q6091559)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "42560",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "42561",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Néstor Almendros (Q155423)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.75
+      }
+    },
+    {
+      "sample_id": "42570",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Bruce Timm (Q369717)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "4210",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "United Kingdom (Q145)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "8513",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "exploration_limit",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "12486",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "George Barnes (Q721897)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "13330",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "17560",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "27039",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "exploration_limit",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "30484",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "M. S. Bartlett (Q727546)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "33223",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Ikigai (Q10267765)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "33782",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "34638",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "35031",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "35462",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Paavo Lipponen (Q29110)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "40459",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "40461",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "40468",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "sport film (Q1339864)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "40491",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "40522",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "40531",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "6942",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "English (Q1860)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "7488",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "France (Q142)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "7986",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Central European Time (Q19557)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "11444",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Russian (Q7737)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "14267",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "C (Q19246)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "14998",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "15476",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "American football (Q41323)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "18444",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Canada (Q16)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "21240",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Cistercians (Q166861)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.75
+      }
+    },
+    {
+      "sample_id": "26894",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "29075",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Henry I of Lorraine, duke of Guise (Q313700)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "32317",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Stuttgart (Q1022)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.25
+      }
+    },
+    {
+      "sample_id": "34402",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "36710",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Glasnevin Cemetery (Q1263215)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.75
+      }
+    },
+    {
+      "sample_id": "38595",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "41234",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Gilbane Building Company (Q5560727)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "41583",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "41663",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "321",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Audrey Mildmay (Q4274902)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "2643",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Lloyd (Q1287630)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "3724",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "truncated icosidodecahedron (Q592806)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "19512",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "International Code of Zoological Nomenclature (Q13011)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "19558",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Zechstein (Q184168)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "19780",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "green (Q17122854)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "20068",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Udo Hebel (Q15634213)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "20086",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "air (Q7391292)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "23859",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Union of European Football Associations (Q35572)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "31540",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "L5-Jupiter-Sun (Q16609647)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "10058",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Wilhelm, German Crown Prince (Q57621)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "10253",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Jim Davis (Q318953)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "26180",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Government of Malta"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "26621",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Arup (Q716737)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "26805",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Heraion of Samos (Q841207)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "27520",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "28233",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Slave River (Q2226)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "31276",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Belém Palace (Q1144592)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "31316",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "31359",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "6642",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "8509",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Croydon F.C. (Q5189667)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "10014",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Evan Goldberg (Q3061320)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "10029",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Grzegorz Ciechowski (Q323805)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "13045",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Steve Nash (Q192955)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "14243",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Elsevier (Q746413)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.5
+      }
+    },
+    {
+      "sample_id": "22988",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "23270",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Bill Miller (Q4910193)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "23293",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Crusade (Q737343)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "23537",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Hilton Istanbul Bosphorus (Q4806513)",
+        "Loews Regency San Francisco (Q6747856)",
+        "Manchester Grand Hyatt Hotel (Q935272)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "16480",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Nintendo"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "18560",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "19497",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Walter P Moore Engineers and Consultants (Q7965773)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.3333333333333333
+      }
+    },
+    {
+      "sample_id": "19734",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Africa (Q15)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "19903",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "26672",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "black (Q23445)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "29966",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "31562",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Baltimore Orioles (Q650816)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 1.0
+      }
+    },
+    {
+      "sample_id": "32285",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.3333333333333333
+      }
+    },
+    {
+      "sample_id": "37686",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    }
+  ]
+}
