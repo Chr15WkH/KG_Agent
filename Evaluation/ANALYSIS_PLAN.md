@@ -221,16 +221,19 @@ All tests compare two systems A and B run with the same seed on the same set of 
 - Sources:
   - the number of calls and the tokens are taken from the Langfuse traces (each item's trace is located
     through the experiment items);
-  - the mean run time per item is the mean latency of the traces of a run, read from Langfuse through
-    the API rather than copied from the web interface. It is computed over all planned items, including
-    items with an incomplete trace: on the seed-42 GTSQA-UA runs, it agreed within a few seconds with
-    the total wall-clock time of the run divided by the number of items, also for the run with the most
-    export failures. For items that were rerun, the trace of the rerun replaces the interrupted trace.
+  - the run time of an item is the duration of its experiment item in Langfuse (end − start), read
+    through the API rather than copied from the web interface. The server runs Langfuse v4 in
+    events_only mode, where a single trace cannot be retrieved; on the development set, the duration
+    of the experiment item agreed within 0.06 s with the time span of the trace's observations.
+    The mean run time per item is computed over all planned items, including items with an incomplete
+    trace: on the seed-42 GTSQA-UA runs, it agreed within a few seconds with the total wall-clock time
+    of the run divided by the number of items, also for the run with the most export failures.
+    For items that were rerun, the experiment item of the rerun replaces the interrupted one.
 - Trace completeness: "Failed to export span batch" causes parts of a trace to be lost, so that calls and
-  tokens are undercounted. The items running at the time of each export failure are identified from its
-  timestamp and marked as incomplete; for ARK-V2, the number of calls in the trace is additionally
-  checked against the number of steps in the local record. Incomplete items and execution failures are
-  excluded from the statistics of calls and tokens.
+  tokens are undercounted. The item running at the time of each export failure is marked as incomplete,
+  and so is the previous item if the failure occurred within 15 s after the current item started, because
+  spans are exported in batches. The same rule applies to all systems. Incomplete items and execution
+  failures are excluded from the statistics of calls and tokens.
 - Reported: the coverage of each run (items with a complete trace / planned items), the mean and median
   of the number of calls and of the tokens, and the mean run time per item.
 - Cost is only described, not tested. Run time depends on server load, and the configurations were run at
