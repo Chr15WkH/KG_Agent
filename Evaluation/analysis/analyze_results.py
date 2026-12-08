@@ -1,8 +1,9 @@
 """
-Main analysis of the evaluation runs, following Evaluation/ANALYSIS_PLAN.md (all sections except cost).
+Main analysis of the evaluation runs, following Evaluation/ANALYSIS_PLAN.md.
 
 Reads only local files: the run records in results/experiments/<split>/, the split manifests in
-Dataset/splits/ and the GTSQA gold file (graph structure types). Nothing is sent to Langfuse.
+Dataset/splits/, the GTSQA gold file (graph structure types) and the per-item cost data that
+extract_costs.py wrote to results/costs/<split>/. Nothing is sent to Langfuse.
 
 Every run regenerates all outputs of the chosen split in results/analysis/<split>/ from the run
 registry below. Runs and comparisons that the plan requires but that have no data yet appear as
@@ -18,12 +19,16 @@ import argparse
 import csv
 import json
 import math
+import statistics
 import sys
+from collections import defaultdict
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 EXPERIMENTS_DIR = PROJECT_ROOT / "results" / "experiments"
 OUTPUT_DIR = PROJECT_ROOT / "results" / "analysis"
+# Per-item cost data written by extract_costs.py (input of this script, not regenerated here)
+COSTS_DIR = PROJECT_ROOT / "results" / "costs"
 SPLIT_DIR = PROJECT_ROOT / "Dataset" / "splits"
 ALPHA = 0.05
 
@@ -82,14 +87,6 @@ def run(system, model, dataset, label, file=None, reruns=()):
             "file": file, "reruns": tuple(reruns)}
 
 
-def pending_other_models():
-    """Runs for S3 that are planned but not yet available (seed 42 only)."""
-    return [run(system, model, dataset, "seed42")
-            for model in (M9, M_CLOUD)
-            for system in ("v1.1", "v2-h1d0")
-            for dataset in ("crlt", "gtsqa", "gtsqa_ua")]
-
-
 REGISTRY = {
     "development": [
         run("v2-h1d0", M27, "gtsqa_ua", "rep1", "20261129-133853"),
@@ -130,8 +127,20 @@ REGISTRY = {
         run("v2-h1d0", M27, "gtsqa_ua", "seed43", "20261205-190326"),
         run("v1.1", M27, "gtsqa", "seed43", "20261205-215912", reruns=["20261206-143417"]),
         run("v1.1", M27, "gtsqa_ua", "seed43", "20261206-113951"),
-        # qwen3.5:9b and the cloud model (S3)
-        *pending_other_models(),
+        # qwen3.5:9b, seed 42 (S3); replace None with the timestamp prefix of the run record
+        run("v1.1", M9, "crlt", "seed42", None),
+        run("v1.1", M9, "gtsqa", "seed42", None),
+        run("v1.1", M9, "gtsqa_ua", "seed42", None),
+        run("v2-h1d0", M9, "crlt", "seed42", None),
+        run("v2-h1d0", M9, "gtsqa", "seed42", None),
+        run("v2-h1d0", M9, "gtsqa_ua", "seed42", None),
+        # cloud model, seed 42 (S3); also set M_CLOUD to the model name in the run records
+        run("v1.1", M_CLOUD, "crlt", "seed42", None),
+        run("v1.1", M_CLOUD, "gtsqa", "seed42", None),
+        run("v1.1", M_CLOUD, "gtsqa_ua", "seed42", None),
+        run("v2-h1d0", M_CLOUD, "crlt", "seed42", None),
+        run("v2-h1d0", M_CLOUD, "gtsqa", "seed42", None),
+        run("v2-h1d0", M_CLOUD, "gtsqa_ua", "seed42", None),
     ],
 }
 
@@ -528,6 +537,71 @@ def termination_reasons(runs):
     return rows
 
 
+# ======================================================================
+# Cost (ANALYSIS_PLAN.md, Section 6)
+# ======================================================================
+
+COST_FIELDS = ["planned", "with_trace", "execution_failures", "export_flagged", "counted", "coverage",
+               "llm_calls_mean", "llm_calls_median", "input_tokens_mean", "input_tokens_median",
+               "output_tokens_mean", "output_tokens_median", "runtime_items", "runtime_mean_s"]
+
+
+def load_costs(split, runs):
+    """Read the per-item cost data and check that it matches the registered runs and their reruns."""
+    path = COSTS_DIR / split / "costs_items.csv"
+    if not path.is_file():
+        return None
+    by_run = defaultdict(dict)
+    with path.open(encoding="utf-8") as file:
+        for row in csv.DictReader(file):
+            key = (row["system"], row["model"], row["dataset"], row["run"])
+            if row["sample_id"] in by_run[key]:
+                raise AnalysisError(f"{path.name}: sample {row['sample_id']} appears twice for {key}.")
+            by_run[key][row["sample_id"]] = row
+    extra = set(by_run) - set(runs)
+    if extra:
+        raise AnalysisError(f"{path.name}: cost data for runs that are not registered: {sorted(extra)}.")
+    for key, loaded in runs.items():
+        items = by_run.get(key)
+        if items is None:
+            raise AnalysisError(f"{path.name}: no cost data for {key}; run extract_costs.py again.")
+        if set(items) != set(loaded["items"]):
+            raise AnalysisError(f"{path.name}: the items of {key} differ from the run record.")
+        rerun_records = {find_record(split, p).name for p in loaded["entry"]["reruns"]}
+        for sample_id, row in items.items():
+            expected = rerun_records if sample_id in loaded["reruns"] else {loaded["path"].name}
+            if row["source_record"] not in expected:
+                raise AnalysisError(f"{path.name}: sample {sample_id} of {key} uses {row['source_record']}, "
+                                    f"expected one of {sorted(expected)}.")
+    return by_run
+
+
+def cost_metrics(items):
+    rows = list(items.values())
+
+    def flag(row, field):
+        return row[field] == "True"
+
+    counted = [r for r in rows if flag(r, "trace_found") and not flag(r, "execution_failed")
+               and not flag(r, "export_failure_flag")]
+    runtimes = [float(r["item_latency_s"]) for r in rows if r["item_latency_s"] not in ("", None)]
+    metrics = {
+        "planned": len(rows),
+        "with_trace": sum(flag(r, "trace_found") for r in rows),
+        "execution_failures": sum(flag(r, "execution_failed") for r in rows),
+        "export_flagged": sum(flag(r, "export_failure_flag") for r in rows),
+        "counted": len(counted),
+        "coverage": len(counted) / len(rows),
+        "runtime_items": len(runtimes),
+        "runtime_mean_s": mean(runtimes),
+    }
+    for field in ("llm_calls", "input_tokens", "output_tokens"):
+        values = [float(r[field]) for r in counted]
+        metrics[f"{field}_mean"] = mean(values)
+        metrics[f"{field}_median"] = float(statistics.median(values)) if values else float("nan")
+    return metrics
+
+
 def with_means(rows, labels, group_fields, numeric_fields, fill_missing=False):
     """Insert a row with run = "mean" after the rows of each configuration that has every run label.
 
@@ -615,7 +689,7 @@ def p_text(row):
     return "" if "p_value" not in row else f"{row['p_value']:.3g}"
 
 
-def write_summary(path, split, inventory, metric_rows, comparison_rows, notes):
+def write_summary(path, split, inventory, metric_rows, comparison_rows, cost_rows, notes):
     out = [f"# Analysis summary: {split} split", "",
            "Generated by `Evaluation/analysis/analyze_results.py` from its run registry; do not edit by hand.",
            "Percentages are shares of all planned items; differences are A minus B in percentage points.", ""]
@@ -651,6 +725,26 @@ def write_summary(path, split, inventory, metric_rows, comparison_rows, notes):
             [[r["comparison"], r["model"], r["dataset"], r["metric"], r["test"], r["system_a"], r["system_b"],
               r["run"], pct(r.get("mean_a")), pct(r.get("mean_b")), pct(r.get("diff")), r.get("b", ""),
               r.get("c", ""), p_text(r), r.get("decision") or r["status"]] for r in rows]), ""]
+
+    out += ["## Cost", "",
+            "Calls and tokens: mean (median) per item over items with a complete trace and no execution failure.",
+            "Run time: mean per item over all planned items with a recorded duration. "
+            "Rows with run = mean average the two runs (for medians: the mean of the two medians).", ""]
+    ok_costs = [r for r in cost_rows if r["status"] == "ok"]
+    if not ok_costs:
+        out += ["Pending: no cost data yet.", ""]
+    for dataset in ("GTSQA", "GTSQA-UA", "CR-LT-KGQA"):
+        rows = [r for r in ok_costs if r["dataset"] == dataset]
+        if not rows:
+            continue
+        out += [f"### {dataset}", "", md_table(
+            ["system", "model", "run", "counted / planned", "coverage %", "LLM calls", "input tokens",
+             "output tokens", "run time (s)"],
+            [[r["system"], r["model"], r["run"], f"{num(r['counted'])} / {num(r['planned'])}", pct(r["coverage"]),
+              f"{r['llm_calls_mean']:.1f} ({r['llm_calls_median']:.1f})",
+              f"{r['input_tokens_mean']:.0f} ({r['input_tokens_median']:.0f})",
+              f"{r['output_tokens_mean']:.0f} ({r['output_tokens_median']:.0f})",
+              f"{r['runtime_mean_s']:.1f}"] for r in rows]), ""]
 
     out += ["## Exploratory analyses", "",
             "See `by_structure.csv`, `ua_by_type.csv` and `termination_reasons.csv`.", ""]
@@ -703,6 +797,22 @@ def analyse(split):
     termination_rows = with_means(termination_reasons(runs), labels, ["termination_reason"],
                                   ["count", "of_which_abstained"], fill_missing=True)
 
+    costs = load_costs(split, runs)
+    if costs is None:
+        notes.append(f"No cost data in results/costs/{split}/costs_items.csv; run extract_costs.py first.")
+    cost_rows = []
+    for entry in REGISTRY[split]:
+        key = (entry["system"], entry["model"], entry["dataset"], entry["label"])
+        base = {"system": entry["system"], "model": entry["model"],
+                "dataset": DATASETS[entry["dataset"]]["label"], "run": entry["label"]}
+        if key not in runs:
+            cost_rows.append({**base, "status": "pending"})
+        elif costs is None:
+            cost_rows.append({**base, "status": "pending: no cost data"})
+        else:
+            cost_rows.append({**base, "status": "ok", **cost_metrics(costs[key])})
+    cost_rows = with_means(cost_rows, labels, [], COST_FIELDS)
+
     out_dir = OUTPUT_DIR / split
     out_dir.mkdir(parents=True, exist_ok=True)
     id_fields = ["system", "model", "dataset", "run"]
@@ -719,7 +829,8 @@ def analyse(split):
         "type", "n", "decision_accuracy", "answered", "abstained", "execution_failures"])
     write_csv(out_dir / "termination_reasons.csv", termination_rows, id_fields + [
         "termination_reason", "count", "of_which_abstained"])
-    write_summary(out_dir / "summary.md", split, inventory, metric_rows, comparison_rows, notes)
+    write_csv(out_dir / "costs.csv", cost_rows, id_fields + ["status"] + COST_FIELDS)
+    write_summary(out_dir / "summary.md", split, inventory, metric_rows, comparison_rows, cost_rows, notes)
     return out_dir, notes
 
 
