@@ -81,9 +81,22 @@ The check is performed only on CR-LT-KGQA, because ARK-V1 can only run on this d
 
 ## 3. Runs
 
-Fixed parameters (identical for all runs): temperature 0.9, top_p 0.9, thinking enabled,
-reasoning_max_tokens 3000, max_tokens 2000 for all other nodes, request_timeout 90 s, max_retries 1,
-PYTHONHASHSEED=0. top_k and presence_penalty use the server defaults (values to be added once confirmed).
+Settings (identical for all runs, agents and models):
+
+- Agent level: reasoning_max_tokens 3000, max_tokens 2000 for all other nodes, request_timeout 90 s,
+  max_retries 1, PYTHONHASHSEED=0.
+- Fixed: temperature 0.9, top_p 0.9. They determine the sampling distribution. Close to the model-card
+  recommendation for thinking mode (1.0 / 0.95), slightly lower to reduce randomness in the multi-step
+  loop; low temperature / greedy decoding is discouraged for thinking models.
+- Seed: reproducibility only (best-effort), not a controlled factor across models.
+- Thinking: enabled (server default; qwen3.8:27b level "medium", qwen3.5:9b on/off only).
+- Serving defaults: top_k and presence_penalty are not set; the server defaults equal the model-card
+  recommendations: top_k 20 (both models), presence_penalty 0 (qwen3.8:27b) / 1.5 (qwen3.5:9b).
+  Reason: model-specific tuning options; tuning them is out of scope. Source: server parameter report,
+  2026-11-30 (LiteLLM 1.99.1, Ollama 0.40.8).
+- Cloud model: the parameters the API actually accepts are recorded (see 3.2).
+- Limitation: identical nominal parameters do not imply identical effective sampling across models;
+  the thinking level differs between the two Qwen models.
 
 ### 3.1 qwen3.8:27b
 
