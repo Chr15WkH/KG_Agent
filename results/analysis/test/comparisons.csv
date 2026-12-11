@@ -13,10 +13,10 @@ S1,secondary,qwen3.8:27b,GTSQA,gec,sign test,v2-h1d0,v2-h0d0,seed42,ok,148,0.650
 S1,secondary,qwen3.8:27b,GTSQA-UA,decision_accuracy,McNemar,v2-h1d0,v2-h0d0,seed42,ok,100,0.6700,0.6400,0.0300,10,7,0.6291,False,not significant (single run)
 S1,secondary,qwen3.8:27b,CR-LT-KGQA,boolean_em,McNemar,v2-h1d0,v2-h0d0,seed42,ok,150,0.9267,0.9000,0.0267,8,4,0.3877,False,not significant (single run)
 S2,secondary,qwen3.8:27b,CR-LT-KGQA,boolean_em,McNemar,v2-h1d0,v1.1,seed42,ok,150,0.9267,0.8867,0.0400,12,6,0.2379,False,not significant (single run)
-S3,secondary,qwen3.5:9b,GTSQA,entity_em,McNemar,v2-h1d0,v1.1,seed42,"pending: no run registered for v2-h1d0 seed42, v1.1 seed42",,,,,,,,,
-S3,secondary,qwen3.5:9b,GTSQA,gec,sign test,v2-h1d0,v1.1,seed42,"pending: no run registered for v2-h1d0 seed42, v1.1 seed42",,,,,,,,,
-S3,secondary,qwen3.5:9b,GTSQA-UA,decision_accuracy,McNemar,v2-h1d0,v1.1,seed42,"pending: no run registered for v2-h1d0 seed42, v1.1 seed42",,,,,,,,,
-S3,secondary,qwen3.5:9b,CR-LT-KGQA,boolean_em,McNemar,v2-h1d0,v1.1,seed42,"pending: no run registered for v2-h1d0 seed42, v1.1 seed42",,,,,,,,,
+S3,secondary,qwen3.5:9b,GTSQA,entity_em,McNemar,v2-h1d0,v1.1,seed42,ok,148,0.5811,0.2230,0.3581,59,6,4.96465e-12,True,significant: A better (single run)
+S3,secondary,qwen3.5:9b,GTSQA,gec,sign test,v2-h1d0,v1.1,seed42,ok,148,0.5084,0.1869,0.3215,86,16,9.13466e-13,True,significant: A better (single run)
+S3,secondary,qwen3.5:9b,GTSQA-UA,decision_accuracy,McNemar,v2-h1d0,v1.1,seed42,ok,100,0.7800,0.2000,0.5800,60,2,8.47412e-16,True,significant: A better (single run)
+S3,secondary,qwen3.5:9b,CR-LT-KGQA,boolean_em,McNemar,v2-h1d0,v1.1,seed42,ok,150,0.7267,0.4400,0.2867,52,9,1.8028e-08,True,significant: A better (single run)
 S3,secondary,cloud model (to be selected),GTSQA,entity_em,McNemar,v2-h1d0,v1.1,seed42,"pending: no run registered for v2-h1d0 seed42, v1.1 seed42",,,,,,,,,
 S3,secondary,cloud model (to be selected),GTSQA,gec,sign test,v2-h1d0,v1.1,seed42,"pending: no run registered for v2-h1d0 seed42, v1.1 seed42",,,,,,,,,
 S3,secondary,cloud model (to be selected),GTSQA-UA,decision_accuracy,McNemar,v2-h1d0,v1.1,seed42,"pending: no run registered for v2-h1d0 seed42, v1.1 seed42",,,,,,,,,

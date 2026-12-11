@@ -25,12 +25,12 @@ Percentages are shares of all planned items; differences are A minus B in percen
 | v2-h1d0 | qwen3.8:27b | GTSQA-UA | seed43 | ok | 20261205-190326_ark_v2-h1d0-qwen3.8_27b-gtsqa_ua-test-refusal-100items.json |  |  |
 | v1.1 | qwen3.8:27b | GTSQA | seed43 | ok | 20261205-215912_ark_v1_1-qwen3.8_27b-gtsqa-test-entity_em+grounding-148items.json | 38126 7488 |  |
 | v1.1 | qwen3.8:27b | GTSQA-UA | seed43 | ok | 20261206-113951_ark_v1_1-qwen3.8_27b-gtsqa_ua-test-refusal-100items.json |  |  |
-| v1.1 | qwen3.5:9b | CR-LT-KGQA | seed42 | pending |  |  |  |
-| v1.1 | qwen3.5:9b | GTSQA | seed42 | pending |  |  |  |
-| v1.1 | qwen3.5:9b | GTSQA-UA | seed42 | pending |  |  |  |
-| v2-h1d0 | qwen3.5:9b | CR-LT-KGQA | seed42 | pending |  |  |  |
-| v2-h1d0 | qwen3.5:9b | GTSQA | seed42 | pending |  |  |  |
-| v2-h1d0 | qwen3.5:9b | GTSQA-UA | seed42 | pending |  |  |  |
+| v1.1 | qwen3.5:9b | CR-LT-KGQA | seed42 | ok | 20261209-214318_ark_v1_1-qwen3.5_9b-crlt-test-bool_em-150items.json | S122 |  |
+| v1.1 | qwen3.5:9b | GTSQA | seed42 | ok | 20261210-214509_ark_v1_1-qwen3.5_9b-gtsqa-test-entity_em+grounding-148items.json | 40461 |  |
+| v1.1 | qwen3.5:9b | GTSQA-UA | seed42 | ok | 20261211-120237_ark_v1_1-qwen3.5_9b-gtsqa_ua-test-refusal-100items.json | 40459-ua-01 | 40459-ua-01 |
+| v2-h1d0 | qwen3.5:9b | CR-LT-KGQA | seed42 | ok | 20261209-125521_ark_v2-h1d0-qwen3.5_9b-crlt-test-bool_em-150items.json |  |  |
+| v2-h1d0 | qwen3.5:9b | GTSQA | seed42 | ok | 20261208-193918_ark_v2-h1d0-qwen3.5_9b-gtsqa-test-entity_em+grounding-148items.json |  |  |
+| v2-h1d0 | qwen3.5:9b | GTSQA-UA | seed42 | ok | 20261209-165457_ark_v2-h1d0-qwen3.5_9b-gtsqa_ua-test-refusal-100items.json | 31562-ua-01 |  |
 | v1.1 | cloud model (to be selected) | CR-LT-KGQA | seed42 | pending |  |  |  |
 | v1.1 | cloud model (to be selected) | GTSQA | seed42 | pending |  |  |  |
 | v1.1 | cloud model (to be selected) | GTSQA-UA | seed42 | pending |  |  |  |
@@ -51,6 +51,8 @@ Percentages are shares of all planned items; differences are A minus B in percen
 | v2-h1d0 | qwen3.8:27b | mean | 148 | 75.0 | 64.4 | 40.5 | 9.5 | 0 |
 | v1.1 | qwen3.8:27b | seed43 | 148 | 49.3 | 45.8 | 26.4 | 25.0 | 2 |
 | v1.1 | qwen3.8:27b | mean | 148 | 49.3 | 46.3 | 26.7 | 27.7 | 1.5 |
+| v1.1 | qwen3.5:9b | seed42 | 148 | 22.3 | 18.7 | 11.5 | 2.0 | 105 |
+| v2-h1d0 | qwen3.5:9b | seed42 | 148 | 58.1 | 50.8 | 22.3 | 28.4 | 1 |
 
 ### GTSQA-UA
 
@@ -63,6 +65,8 @@ Percentages are shares of all planned items; differences are A minus B in percen
 | v2-h1d0 | qwen3.8:27b | mean | 100 | 65.5 | 59.0 | 10.0 | 25.5 | 0 |
 | v1.1 | qwen3.8:27b | seed43 | 100 | 52.0 | 62.0 | 28.0 | 31.0 | 3 |
 | v1.1 | qwen3.8:27b | mean | 100 | 55.5 | 61.0 | 22.0 | 28.5 | 3 |
+| v1.1 | qwen3.5:9b | seed42 | 100 | 20.0 | 18.0 | 2.0 | 1.0 | 70 |
+| v2-h1d0 | qwen3.5:9b | seed42 | 100 | 78.0 | 16.0 | 28.0 | 56.0 | 0 |
 
 ### CR-LT-KGQA
 
@@ -72,6 +76,8 @@ Percentages are shares of all planned items; differences are A minus B in percen
 | v1 | qwen3.8:27b | seed42 | 150 | 77.3 | 12.7 | 2 |
 | v1.1 | qwen3.8:27b | seed42 | 150 | 88.7 | 8.0 | 1 |
 | v2-h0d0 | qwen3.8:27b | seed42 | 150 | 90.0 | 7.3 | 0 |
+| v1.1 | qwen3.5:9b | seed42 | 150 | 44.0 | 1.3 | 81 |
+| v2-h1d0 | qwen3.5:9b | seed42 | 150 | 72.7 | 22.7 | 0 |
 
 ## Primary comparisons
 
@@ -96,10 +102,10 @@ Percentages are shares of all planned items; differences are A minus B in percen
 | S1 | qwen3.8:27b | GTSQA-UA | decision_accuracy | McNemar | v2-h1d0 | v2-h0d0 | seed42 | 67.0 | 64.0 | 3.0 | 10 | 7 | 0.629 | not significant (single run) |
 | S1 | qwen3.8:27b | CR-LT-KGQA | boolean_em | McNemar | v2-h1d0 | v2-h0d0 | seed42 | 92.7 | 90.0 | 2.7 | 8 | 4 | 0.388 | not significant (single run) |
 | S2 | qwen3.8:27b | CR-LT-KGQA | boolean_em | McNemar | v2-h1d0 | v1.1 | seed42 | 92.7 | 88.7 | 4.0 | 12 | 6 | 0.238 | not significant (single run) |
-| S3 | qwen3.5:9b | GTSQA | entity_em | McNemar | v2-h1d0 | v1.1 | seed42 |  |  |  |  |  |  | pending: no run registered for v2-h1d0 seed42, v1.1 seed42 |
-| S3 | qwen3.5:9b | GTSQA | gec | sign test | v2-h1d0 | v1.1 | seed42 |  |  |  |  |  |  | pending: no run registered for v2-h1d0 seed42, v1.1 seed42 |
-| S3 | qwen3.5:9b | GTSQA-UA | decision_accuracy | McNemar | v2-h1d0 | v1.1 | seed42 |  |  |  |  |  |  | pending: no run registered for v2-h1d0 seed42, v1.1 seed42 |
-| S3 | qwen3.5:9b | CR-LT-KGQA | boolean_em | McNemar | v2-h1d0 | v1.1 | seed42 |  |  |  |  |  |  | pending: no run registered for v2-h1d0 seed42, v1.1 seed42 |
+| S3 | qwen3.5:9b | GTSQA | entity_em | McNemar | v2-h1d0 | v1.1 | seed42 | 58.1 | 22.3 | 35.8 | 59 | 6 | 4.96e-12 | significant: A better (single run) |
+| S3 | qwen3.5:9b | GTSQA | gec | sign test | v2-h1d0 | v1.1 | seed42 | 50.8 | 18.7 | 32.2 | 86 | 16 | 9.13e-13 | significant: A better (single run) |
+| S3 | qwen3.5:9b | GTSQA-UA | decision_accuracy | McNemar | v2-h1d0 | v1.1 | seed42 | 78.0 | 20.0 | 58.0 | 60 | 2 | 8.47e-16 | significant: A better (single run) |
+| S3 | qwen3.5:9b | CR-LT-KGQA | boolean_em | McNemar | v2-h1d0 | v1.1 | seed42 | 72.7 | 44.0 | 28.7 | 52 | 9 | 1.8e-08 | significant: A better (single run) |
 | S3 | cloud model (to be selected) | GTSQA | entity_em | McNemar | v2-h1d0 | v1.1 | seed42 |  |  |  |  |  |  | pending: no run registered for v2-h1d0 seed42, v1.1 seed42 |
 | S3 | cloud model (to be selected) | GTSQA | gec | sign test | v2-h1d0 | v1.1 | seed42 |  |  |  |  |  |  | pending: no run registered for v2-h1d0 seed42, v1.1 seed42 |
 | S3 | cloud model (to be selected) | GTSQA-UA | decision_accuracy | McNemar | v2-h1d0 | v1.1 | seed42 |  |  |  |  |  |  | pending: no run registered for v2-h1d0 seed42, v1.1 seed42 |
@@ -127,6 +133,8 @@ Run time: mean per item over all planned items with a recorded duration. Rows wi
 | v2-h1d0 | qwen3.8:27b | mean | 143 / 148 | 96.6 | 12.4 (11.0) | 38919 (30048) | 5567 (3822) | 73.4 |
 | v1.1 | qwen3.8:27b | seed43 | 141 / 148 | 95.3 | 11.0 (11.0) | 18755 (17443) | 4037 (3320) | 51.5 |
 | v1.1 | qwen3.8:27b | mean | 144 / 148 | 97.3 | 10.9 (10.0) | 18696 (16962) | 3996 (3398) | 50.3 |
+| v1.1 | qwen3.5:9b | seed42 | 41 / 148 | 27.7 | 11.0 (9.0) | 17756 (16190) | 6721 (5563) | 60.8 |
+| v2-h1d0 | qwen3.5:9b | seed42 | 147 / 148 | 99.3 | 19.9 (18.0) | 69344 (54208) | 15483 (13406) | 136.1 |
 
 ### GTSQA-UA
 
@@ -139,6 +147,8 @@ Run time: mean per item over all planned items with a recorded duration. Rows wi
 | v2-h1d0 | qwen3.8:27b | mean | 96.5 / 100 | 96.5 | 14.3 (12.8) | 47095 (36392) | 7973 (5364) | 97.3 |
 | v1.1 | qwen3.8:27b | seed43 | 97 / 100 | 97.0 | 9.7 (8.0) | 21364 (11983) | 3888 (2533) | 50.5 |
 | v1.1 | qwen3.8:27b | mean | 96 / 100 | 96.0 | 9.5 (8.0) | 19031 (12502) | 3722 (2579) | 48.7 |
+| v1.1 | qwen3.5:9b | seed42 | 27 / 100 | 27.0 | 11.3 (9.0) | 20747 (18951) | 6951 (6803) | 58.3 |
+| v2-h1d0 | qwen3.5:9b | seed42 | 100 / 100 | 100.0 | 23.0 (28.0) | 81712 (95019) | 19681 (20444) | 169.3 |
 
 ### CR-LT-KGQA
 
@@ -148,6 +158,8 @@ Run time: mean per item over all planned items with a recorded duration. Rows wi
 | v1 | qwen3.8:27b | seed42 | 148 / 150 | 98.7 | 4.9 (4.0) | 4664 (3405) | 1461 (1216) | 17.7 |
 | v1.1 | qwen3.8:27b | seed42 | 149 / 150 | 99.3 | 5.4 (4.0) | 8246 (5804) | 1589 (1308) | 20.4 |
 | v2-h0d0 | qwen3.8:27b | seed42 | 150 / 150 | 100.0 | 5.9 (4.0) | 15129 (9409) | 1959 (1534) | 24.9 |
+| v1.1 | qwen3.5:9b | seed42 | 69 / 150 | 46.0 | 7.5 (7.0) | 12725 (8334) | 5366 (4302) | 50.6 |
+| v2-h1d0 | qwen3.5:9b | seed42 | 150 / 150 | 100.0 | 13.8 (10.0) | 37718 (25170) | 11381 (8542) | 93.8 |
 
 ## Exploratory analyses
 

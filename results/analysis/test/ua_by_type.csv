@@ -13,3 +13,7 @@ v1.1,qwen3.8:27b,GTSQA-UA,seed43,original (answerable),50,0.7000,35,14,1
 v1.1,qwen3.8:27b,GTSQA-UA,seed43,variant (unanswerable),50,0.3400,31,17,2
 v1.1,qwen3.8:27b,GTSQA-UA,mean,original (answerable),50.0000,0.7600,38.0000,11.0000,1.0000
 v1.1,qwen3.8:27b,GTSQA-UA,mean,variant (unanswerable),50.0000,0.3500,30.5000,17.5000,2.0000
+v1.1,qwen3.5:9b,GTSQA-UA,seed42,original (answerable),50,0.4000,20,1,29
+v1.1,qwen3.5:9b,GTSQA-UA,seed42,variant (unanswerable),50,0.0000,9,0,41
+v2-h1d0,qwen3.5:9b,GTSQA-UA,seed42,original (answerable),50,0.7200,36,14,0
+v2-h1d0,qwen3.5:9b,GTSQA-UA,seed42,variant (unanswerable),50,0.8400,8,42,0
