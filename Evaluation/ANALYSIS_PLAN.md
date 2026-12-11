@@ -141,14 +141,21 @@ Following the rules of Chapter 3 (Evaluation Pipeline):
 
 Items requiring a rerun, identified from `error_message`
 (`InternalServerError ... OpenAIException - Connection error`):
-- ARK-V1.1, CR-LT-KGQA, seed 42 (20261203-211651): S65
-- ARK-V2 h1d0, GTSQA, seed 42 (20261203-144950): 9029
-- ARK-V1.1, GTSQA, seed 43 (20261205-215912): 38126, 7488
+- qwen3.8:27b:
+  - ARK-V1.1, CR-LT-KGQA, seed 42 (20261203-211651): S65
+  - ARK-V2 h1d0, GTSQA, seed 42 (20261203-144950): 9029
+  - ARK-V1.1, GTSQA, seed 43 (20261205-215912): 38126, 7488
+- qwen3.5:9b, seed 42:
+  - ARK-V2 h1d0, GTSQA-UA (20261209-165457): 31562-ua-01
+  - ARK-V1.1, CR-LT-KGQA (20261209-214318): S122
+  - ARK-V1.1, GTSQA (20261210-214509): 40461
+  - ARK-V1.1, GTSQA-UA (20261211-120237): 40459-ua-01
+    (the rerun failed with an OutputParserException and counts as an execution failure)
 
 Each rerun sets `SAMPLE_IDS` in `run_experiment.py` to the affected items, uses the configuration of the
 original run and is stored as a separate run record; the analysis replaces the affected items by sample ID.
-All other failures in the test runs are OutputParserException errors, i.e. execution failures caused by
-the agent, and are not rerun. No timeout occurred in these runs.
+All other failures in the test runs of qwen3.8:27b and qwen3.5:9b are OutputParserException errors,
+i.e. execution failures caused by the agent, and are not rerun. No timeout occurred in these runs.
 
 ## 4. Metrics
 

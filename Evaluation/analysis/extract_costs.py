@@ -3,7 +3,8 @@ Extract per-item cost data from the Langfuse traces of the registered runs (ANAL
 
 For every planned item of every run in the run registry of analyze_results.py, this script records the
 trace, the number of LLM calls (GENERATION observations), the input and output tokens and the run time,
-together with the information needed to judge whether the trace is complete. For items that were rerun
+together with the information needed to judge whether the trace is complete and how many calls reached
+their output token limit (truncation check). For items that were rerun
 after an LLM service error, the trace of the rerun is used.
 
 Read-only: only list and get calls of the Langfuse public API are made, through the Langfuse SDK.
@@ -39,6 +40,13 @@ STARTED = re.compile(r"\] sample=(\S+) Started")
 # An export failure within this many seconds after an item started may also have lost spans of the
 # previous item, because spans are exported in batches.
 PREVIOUS_ITEM_WINDOW_S = 15
+# Output token limits per LLM call (truncation check). Calls inside these nodes use the agent's
+# reasoning LLM, whose limit is reasoning_max_tokens from the run record's agent_config; all other calls
+# use the default limit set in agent/<agent>/<agent>/utils.py (max_tokens=2000). A call counts as having
+# reached its limit when its output tokens (reasoning included) are >= the limit, the same rule as
+# _reached_output_limit in ARK-V2.
+REASONING_NODES = {"reasoning", "generate_answer"}
+DEFAULT_OUTPUT_LIMIT = 2000
 
 
 # ======================================================================
@@ -75,6 +83,21 @@ def observations(api, trace_id):
         cursor = page.meta.cursor
         if not cursor or not page.data:
             return result
+
+
+def in_reasoning_node(observation, by_id):
+    """True if an ancestor of the observation is one of REASONING_NODES.
+
+    If the chain of parents is broken (e.g. spans lost through an export failure), the call is
+    treated as a default call; such items are marked as incomplete anyway.
+    """
+    parent, steps = observation.parent_observation_id, 0
+    while parent in by_id and steps < 200:
+        node = by_id[parent]
+        if node.name in REASONING_NODES:
+            return True
+        parent, steps = node.parent_observation_id, steps + 1
+    return False
 
 
 class SampleMapper:
@@ -159,8 +182,13 @@ def extract_run(api, mapper, entry, split, manifest_ids, diagnostics):
     for path, record in sources:
         experiment_id = record["run"]["dataset_run_id"]
         start = from_time(record)
-        found = call(api.experiments.list, from_start_time=start, id=experiment_id, limit=10).data
-        items = experiment_items(api, experiment_id, start)
+        found = [e for e in call(api.experiments.list, from_start_time=start, id=experiment_id, limit=10).data
+                 if e.id == experiment_id]
+        returned = experiment_items(api, experiment_id, start)
+        # The API filter on the experiment ID is not always applied (observed for a run created shortly
+        # before the extraction): keep only the items that belong to this experiment.
+        items = [item for item in returned if item.experiment_id == experiment_id]
+        foreign = len(returned) - len(items)
         mapped, via, duplicates, unmapped = {}, Counter(), [], []
         for item in items:
             sample_id, how = mapper(item.experiment_item_id, dataset_name, set(manifest_ids))
@@ -174,13 +202,16 @@ def extract_run(api, mapper, entry, split, manifest_ids, diagnostics):
         report["sources"].append({
             "record": path.name, "experiment_id": experiment_id,
             "experiments_found": [(e.id, e.name) for e in found], "run_name": record["run"].get("run_name"),
-            "items": len(items), "mapped_via": dict(via), "duplicates": duplicates, "unmapped": unmapped,
+            "items": len(items), "foreign_items_dropped": foreign,
+            "mapped_via": dict(via), "duplicates": duplicates, "unmapped": unmapped,
             "export_flags": sorted(export_failure_flags(path.with_suffix(".log"))),
         })
         for sample_id, item in mapped.items():
             traces.setdefault(path.name, {})[sample_id] = item
 
     flags = {path.name: set(src["export_flags"]) for (path, _), src in zip(sources, report["sources"])}
+    record_limits = {path.name: record["run"]["agent_config"].get("reasoning_max_tokens", 3000)
+                     for path, record in sources}
     rows = []
     for sample_id, local in sorted(loaded["items"].items()):
         source = sources[0][0].name
@@ -194,6 +225,15 @@ def extract_run(api, mapper, entry, split, manifest_ids, diagnostics):
         if item is not None:
             obs = observations(api, item.trace_id)
             generations = [o for o in obs if o.type == "GENERATION"]
+            reasoning_limit = record_limits[source]
+            at_limit = at_limit_reasoning = 0
+            by_id = {x.id: x for x in obs}
+            for o in generations:
+                in_reasoning = in_reasoning_node(o, by_id)
+                limit = reasoning_limit if in_reasoning else DEFAULT_OUTPUT_LIMIT
+                if (o.usage_details or {}).get("output", 0) >= limit:
+                    at_limit += 1
+                    at_limit_reasoning += in_reasoning
             usage_keys = Counter(k for o in generations for k in (o.usage_details or {}))
             row.update({
                 "trace_id": item.trace_id,
@@ -201,6 +241,10 @@ def extract_run(api, mapper, entry, split, manifest_ids, diagnostics):
                 "llm_calls": len(generations),
                 "input_tokens": sum((o.usage_details or {}).get("input", 0) for o in generations),
                 "output_tokens": sum((o.usage_details or {}).get("output", 0) for o in generations),
+                "max_call_output_tokens": max(((o.usage_details or {}).get("output", 0) for o in generations),
+                                              default=0),
+                "calls_at_limit": at_limit,
+                "calls_at_limit_reasoning": at_limit_reasoning,
                 "item_latency_s": (item.end_time - item.start_time).total_seconds() if item.end_time else None,
             })
             diagnostics["usage_keys"].update(usage_keys)
@@ -220,7 +264,8 @@ def extract_run(api, mapper, entry, split, manifest_ids, diagnostics):
 
 FIELDS = ["system", "model", "dataset", "run", "sample_id", "source_record", "trace_found", "trace_id",
           "execution_failed", "export_failure_flag", "steps", "observations", "llm_calls", "input_tokens",
-          "output_tokens", "item_latency_s", "observations_span_s"]
+          "output_tokens", "item_latency_s", "observations_span_s",
+          "max_call_output_tokens", "calls_at_limit", "calls_at_limit_reasoning"]
 
 
 def write_diagnostics(path, split, reports, rows, diagnostics):
@@ -232,7 +277,9 @@ def write_diagnostics(path, split, reports, rows, diagnostics):
         for s in report["sources"]:
             found = "; ".join(f"{i} {'(name matches)' if n == s['run_name'] else '(name differs: ' + str(n) + ')'}"
                               for i, n in s["experiments_found"]) or "NOT FOUND"
-            out.append(f"| {report['run']} | {s['record']} | {found} | {s['items']} | {s['mapped_via']} | "
+            items_cell = str(s["items"]) + (f" ({s['foreign_items_dropped']} of other experiments dropped)"
+                                            if s["foreign_items_dropped"] else "")
+            out.append(f"| {report['run']} | {s['record']} | {found} | {items_cell} | {s['mapped_via']} | "
                        f"{s['duplicates'] or ''} | {s['unmapped'] or ''} | {' '.join(s['export_flags'])} |")
         for note in report["notes"]:
             out.append(f"\nNote: {note}")
@@ -252,6 +299,25 @@ def write_diagnostics(path, split, reports, rows, diagnostics):
     for (system, dataset), counter in sorted(pairs.items()):
         listing = ", ".join(f"steps={s} calls={c}: {n}" for (s, c), n in sorted(counter.items(), key=str))
         out.append(f"- {system} {dataset}: {listing}")
+    out.append("")
+
+    out += ["## Calls at the output limit", "",
+            "A call reached its limit if its output tokens (reasoning included) were >= the limit: "
+            "reasoning_max_tokens inside the reasoning and generate_answer nodes, "
+            f"{DEFAULT_OUTPUT_LIMIT} elsewhere. Items without a trace are not included.", "",
+            "| run | items with trace | LLM calls | calls at limit | of which reasoning/answer | "
+            "items with a call at limit | of which execution failures | max output tokens of a call |",
+            "|---|---|---|---|---|---|---|---|"]
+    grouped = defaultdict(list)
+    for r in rows:
+        if r["trace_found"]:
+            grouped[(r["system"], r["model"], r["dataset"], r["run"])].append(r)
+    for key, group in grouped.items():
+        hit = [r for r in group if r["calls_at_limit"] > 0]
+        out.append(f"| {' '.join(key)} | {len(group)} | {sum(r['llm_calls'] for r in group)} | "
+                   f"{sum(r['calls_at_limit'] for r in group)} | {sum(r['calls_at_limit_reasoning'] for r in group)} | "
+                   f"{len(hit)} | {sum(r['execution_failed'] for r in hit)} | "
+                   f"{max(r['max_call_output_tokens'] for r in group)} |")
     out.append("")
 
     compared = [r for r in rows if r.get("observations_span_s") is not None and r.get("item_latency_s") is not None]

@@ -128,12 +128,12 @@ REGISTRY = {
         run("v1.1", M27, "gtsqa", "seed43", "20261205-215912", reruns=["20261206-143417"]),
         run("v1.1", M27, "gtsqa_ua", "seed43", "20261206-113951"),
         # qwen3.5:9b, seed 42 (S3); replace None with the timestamp prefix of the run record
-        run("v1.1", M9, "crlt", "seed42", None),
-        run("v1.1", M9, "gtsqa", "seed42", None),
-        run("v1.1", M9, "gtsqa_ua", "seed42", None),
-        run("v2-h1d0", M9, "crlt", "seed42", None),
-        run("v2-h1d0", M9, "gtsqa", "seed42", None),
-        run("v2-h1d0", M9, "gtsqa_ua", "seed42", None),
+        run("v1.1", M9, "crlt", "seed42", "20261209-214318", reruns=["20261211-140513"]),
+        run("v1.1", M9, "gtsqa", "seed42", "20261210-214509", reruns=["20261211-140704"]),
+        run("v1.1", M9, "gtsqa_ua", "seed42", "20261211-120237", reruns=["20261211-141736"]),
+        run("v2-h1d0", M9, "crlt", "seed42", "20261209-125521"),
+        run("v2-h1d0", M9, "gtsqa", "seed42", "20261208-193918"),
+        run("v2-h1d0", M9, "gtsqa_ua", "seed42", "20261209-165457", reruns=["20261211-135807"]),
         # cloud model, seed 42 (S3); also set M_CLOUD to the model name in the run records
         run("v1.1", M_CLOUD, "crlt", "seed42", None),
         run("v1.1", M_CLOUD, "gtsqa", "seed42", None),
