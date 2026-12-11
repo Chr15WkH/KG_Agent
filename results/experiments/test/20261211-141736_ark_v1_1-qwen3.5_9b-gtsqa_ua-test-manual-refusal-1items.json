@@ -1,0 +1,50 @@
+{
+  "run": {
+    "experiment_name": "ark_v1_1-qwen3.5:9b-gtsqa_ua-test-manual-refusal-1items",
+    "run_name": "ark_v1_1-qwen3.5:9b-gtsqa_ua-test-manual-refusal-1items - 2026-12-11T13:17:37.321293Z",
+    "dataset_run_id": null,
+    "dataset_run_url": null,
+    "started_at": "2026-12-11 14:17:36",
+    "agent_version": "ark_v1_1",
+    "dataset_type": "gtsqa_ua",
+    "split": "test",
+    "agent_config": {
+      "complete_answer_qids": false,
+      "known_entities_hint": true,
+      "request_decomposition": false,
+      "reasoning_max_tokens": 3000,
+      "llm": {
+        "model": "qwen3.5:9b",
+        "temperature": 0.9,
+        "top_p": 0.9,
+        "seed": 42
+      }
+    }
+  },
+  "summary": {
+    "planned_count": 1,
+    "completed_count": 0,
+    "execution_failed_count": 1,
+    "scored_count": 0,
+    "answerable_planned_count": 0,
+    "unanswerable_planned_count": 1,
+    "abstained_count": 0,
+    "assessment_complete": 1.0,
+    "execution_failure_rate": 1.0,
+    "answerability_accuracy": 0.0,
+    "hallucination_rate": 0.0
+  },
+  "items": [
+    {
+      "sample_id": "40459-ua-01",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    }
+  ]
+}

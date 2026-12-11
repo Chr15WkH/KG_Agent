@@ -1,0 +1,674 @@
+Experiment: ark_v2-h1d0-qwen3.5:9b-gtsqa_ua-test-refusal-100items
+Selection: gtsqa_ua | split=test | mode=full_split | items=100 | Langfuse dataset=gtsqa-ua-test
+Dataset ready: gtsqa-ua-test | Selected: 100 | Created: 0 | Updated: 0
+[1/100] sample=12226-original Started
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-09 16:55:02,887 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|                                                                                                                                                                                                                                                              | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 8169.38it/s]
+Loading weights:   0%|                                                                                                                                                                                                                                                              | 0/103 [00:00<?, ?it/s]Loading weights: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 12772.77it/s]
+2026-12-09 16:55:11,135 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 16:55:58,420 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 16:58:11,411 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 16:58:27,260 - WARNING - Anchor output parsing failed (attempt 2, output limit reached: True): OutputParserException
+[1/100] sample=12226-original Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[2/100] sample=12226-ua-01 Started
+2026-12-09 16:58:54,805 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+2026-12-09 17:00:02,749 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:00:21,591 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:00:37,571 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 17:01:03,480 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+Failed to reason: output token limit reached
+2026-12-09 17:02:19,075 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:02:46,778 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:03:02,360 - WARNING - Anchor output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 17:03:20,895 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:03:36,568 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 17:03:52,299 - WARNING - Relation output parsing failed (attempt 3, output limit reached: True): OutputParserException
+2026-12-09 17:04:08,095 - WARNING - Relation output parsing failed (attempt 4, output limit reached: True): OutputParserException
+2026-12-09 17:04:23,835 - WARNING - Relation output parsing failed (attempt 5, output limit reached: True): OutputParserException
+[2/100] sample=12226-ua-01 Execution completed | abstained | reason=relation_attempt_limit | Evaluation pending
+[3/100] sample=35907-original Started
+2026-12-09 17:04:30,951 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 17:05:08,415 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[3/100] sample=35907-original Execution completed | answered | Evaluation pending
+[4/100] sample=35907-ua-01 Started
+2026-12-09 17:05:50,403 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 17:06:27,570 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:08:08,432 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[4/100] sample=35907-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[5/100] sample=18002-original Started
+2026-12-09 17:09:29,143 - WARNING - Setting LLM: ChatLiteLLM
+[5/100] sample=18002-original Execution completed | answered | Evaluation pending
+[6/100] sample=18002-ua-01 Started
+2026-12-09 17:10:51,947 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 17:11:39,775 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+Failed to reason: output token limit reached
+2026-12-09 17:12:55,071 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:13:42,139 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:14:13,613 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:14:59,787 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:15:15,724 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 17:15:31,719 - WARNING - Relation output parsing failed (attempt 3, output limit reached: True): OutputParserException
+2026-12-09 17:15:47,820 - WARNING - Relation output parsing failed (attempt 4, output limit reached: True): OutputParserException
+[6/100] sample=18002-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[7/100] sample=36688-original Started
+2026-12-09 17:16:32,209 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 17:17:08,553 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+Failed to reason: output token limit reached
+[7/100] sample=36688-original Execution completed | answered | Evaluation pending
+[8/100] sample=36688-ua-01 Started
+2026-12-09 17:18:15,836 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 17:18:52,001 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+Failed to reason: output token limit reached
+[8/100] sample=36688-ua-01 Execution completed | answered | Evaluation pending
+[9/100] sample=6573-original Started
+2026-12-09 17:21:51,031 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+2026-12-09 17:23:25,260 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 17:23:41,426 - WARNING - Relation output parsing failed (attempt 3, output limit reached: True): OutputParserException
+2026-12-09 17:23:57,449 - WARNING - Relation output parsing failed (attempt 4, output limit reached: True): OutputParserException
+2026-12-09 17:24:13,580 - WARNING - Relation output parsing failed (attempt 5, output limit reached: True): OutputParserException
+[9/100] sample=6573-original Execution completed | abstained | reason=relation_attempt_limit | Evaluation pending
+[10/100] sample=6573-ua-01 Started
+2026-12-09 17:24:19,344 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 17:24:55,873 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:26:16,975 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:26:38,615 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:27:05,425 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:27:28,025 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[10/100] sample=6573-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[11/100] sample=34672-original Started
+2026-12-09 17:28:02,474 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 17:28:23,338 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:29:01,839 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:29:29,608 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:29:45,668 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 17:30:02,043 - WARNING - Relation output parsing failed (attempt 3, output limit reached: True): OutputParserException
+2026-12-09 17:30:18,493 - WARNING - Relation output parsing failed (attempt 4, output limit reached: True): OutputParserException
+2026-12-09 17:31:11,061 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:31:33,564 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:31:49,787 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 17:32:23,807 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:32:39,575 - WARNING - Anchor output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 17:32:55,385 - WARNING - Anchor output parsing failed (attempt 3, output limit reached: True): OutputParserException
+2026-12-09 17:33:11,213 - WARNING - Anchor output parsing failed (attempt 4, output limit reached: True): OutputParserException
+2026-12-09 17:33:27,117 - WARNING - Anchor output parsing failed (attempt 5, output limit reached: True): OutputParserException
+[11/100] sample=34672-original Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[12/100] sample=34672-ua-01 Started
+2026-12-09 17:33:33,289 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 17:33:54,192 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:34:31,682 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:34:59,525 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:35:15,468 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 17:35:31,815 - WARNING - Relation output parsing failed (attempt 3, output limit reached: True): OutputParserException
+2026-12-09 17:35:48,154 - WARNING - Relation output parsing failed (attempt 4, output limit reached: True): OutputParserException
+2026-12-09 17:36:40,288 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:37:02,927 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:37:19,206 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 17:37:52,680 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:38:08,661 - WARNING - Anchor output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 17:38:24,429 - WARNING - Anchor output parsing failed (attempt 3, output limit reached: True): OutputParserException
+2026-12-09 17:38:40,302 - WARNING - Anchor output parsing failed (attempt 4, output limit reached: True): OutputParserException
+2026-12-09 17:38:56,387 - WARNING - Anchor output parsing failed (attempt 5, output limit reached: True): OutputParserException
+[12/100] sample=34672-ua-01 Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[13/100] sample=42599-original Started
+2026-12-09 17:39:02,590 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+2026-12-09 17:40:34,166 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[13/100] sample=42599-original Execution completed | answered | Evaluation pending
+[14/100] sample=42599-ua-01 Started
+2026-12-09 17:41:46,481 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+2026-12-09 17:43:17,605 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[14/100] sample=42599-ua-01 Execution completed | answered | Evaluation pending
+[15/100] sample=37367-original Started
+2026-12-09 17:44:54,839 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 17:45:17,312 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[15/100] sample=37367-original Execution completed | answered | Evaluation pending
+[16/100] sample=37367-ua-01 Started
+2026-12-09 17:45:57,191 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 17:46:20,597 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:46:36,692 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+Failed to reason: Failed to parse ReasoningStepResult from completion {"keys": ["Newport Beach (Q268873)"], "implications": "The question asks for an administrative organization paired with Newport Beach and New Orleans. I need to find the common administrative level between these two cities. The triples retrieved show Newport Beach's twinned cities, but none of them are related to finding a shared administrative organization with New Orleans.", "conclusions": [{"candidate": "United States of America (Q30)", "condition": "is paired with both Newport Beach and New Orleans", "status": "satisfied", "evidence_type": "background", "keys": [], "absent_entity": null}], "action": "continue_path", "next_anchor": "New Orleans (Q34404)"}. Got: 1 validation error for ReasoningStepResult
+keys
+  Value error, Each key must have exactly 4 characters. [type=value_error, input_value=['Newport Beach (Q268873)'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[16/100] sample=37367-ua-01 Execution completed | answered | Evaluation pending
+[17/100] sample=41660-original Started
+2026-12-09 17:48:05,622 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+2026-12-09 17:49:56,372 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:50:25,733 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[17/100] sample=41660-original Execution completed | answered | Evaluation pending
+[18/100] sample=41660-ua-01 Started
+2026-12-09 17:52:21,677 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 17:52:48,426 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:55:41,555 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[18/100] sample=41660-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[19/100] sample=9239-original Started
+2026-12-09 17:56:49,386 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 17:57:08,681 - WARNING - Known entity choice for 'Na Tan district' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 17:57:24,387 - WARNING - Known entity choice for 'Na Tan subdistrict' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 17:58:27,288 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:58:43,663 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 17:59:24,578 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 17:59:40,542 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 18:00:11,581 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 18:00:38,529 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[19/100] sample=9239-original Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[20/100] sample=9239-ua-01 Started
+2026-12-09 18:01:59,347 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 18:02:18,588 - WARNING - Known entity choice for 'Na Tan district' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 18:02:34,215 - WARNING - Known entity choice for 'Na Tan subdistrict' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 18:03:36,195 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 18:03:52,463 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 18:04:32,999 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 18:04:48,967 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 18:05:19,770 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 18:05:46,556 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[20/100] sample=9239-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[21/100] sample=2351-original Started
+2026-12-09 18:07:06,259 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+[21/100] sample=2351-original Execution completed | answered | Evaluation pending
+[22/100] sample=2351-ua-01 Started
+2026-12-09 18:10:05,771 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+[22/100] sample=2351-ua-01 Execution completed | answered | Evaluation pending
+[23/100] sample=10897-original Started
+2026-12-09 18:12:20,082 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+[23/100] sample=10897-original Execution completed | answered | Evaluation pending
+[24/100] sample=10897-ua-01 Started
+2026-12-09 18:14:23,253 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+2026-12-09 18:15:19,797 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 18:16:25,051 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 18:18:07,752 - WARNING - Final answer parsing failed (attempt 1, output limit reached: True): OutputParserException
+[24/100] sample=10897-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[25/100] sample=24518-original Started
+2026-12-09 18:18:22,608 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 18:18:49,322 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[25/100] sample=24518-original Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[26/100] sample=24518-ua-01 Started
+2026-12-09 18:19:37,631 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 18:20:04,464 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[26/100] sample=24518-ua-01 Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[27/100] sample=28109-original Started
+2026-12-09 18:20:51,916 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 18:21:10,711 - WARNING - Known entity choice for 'mouse' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[27/100] sample=28109-original Execution completed | answered | Evaluation pending
+[28/100] sample=28109-ua-01 Started
+2026-12-09 18:22:25,337 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 18:22:43,885 - WARNING - Known entity choice for 'mouse' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 18:25:19,760 - WARNING - Final answer parsing failed (attempt 1, output limit reached: True): OutputParserException
+[28/100] sample=28109-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[29/100] sample=17876-original Started
+2026-12-09 18:25:25,536 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 18:25:42,481 - WARNING - Known entity extraction failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: output token limit reached
+2026-12-09 18:26:47,907 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 18:27:03,913 - WARNING - Anchor output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 18:27:29,258 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 18:27:45,412 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+[29/100] sample=17876-original Execution completed | abstained | reason=model_stop | Evaluation pending
+[30/100] sample=17876-ua-01 Started
+2026-12-09 18:28:22,511 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 18:28:39,390 - WARNING - Known entity extraction failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 18:29:01,269 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 18:29:17,061 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 18:29:45,289 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 18:30:54,309 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 18:32:03,022 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[30/100] sample=17876-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[31/100] sample=419-original Started
+2026-12-09 18:32:26,428 - WARNING - Setting LLM: ChatLiteLLM
+[31/100] sample=419-original Execution completed | answered | Evaluation pending
+[32/100] sample=419-ua-01 Started
+2026-12-09 18:34:09,887 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 18:34:32,726 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 18:34:48,783 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 18:35:35,380 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[32/100] sample=419-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[33/100] sample=34486-original Started
+2026-12-09 18:37:50,803 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 18:39:02,538 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+Failed to reason: output token limit reached
+[33/100] sample=34486-original Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[34/100] sample=34486-ua-01 Started
+2026-12-09 18:41:45,700 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 18:42:52,919 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 18:44:23,361 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 18:44:55,925 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 18:45:52,011 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[34/100] sample=34486-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[35/100] sample=41302-original Started
+2026-12-09 18:46:22,687 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+2026-12-09 18:48:02,417 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 18:48:18,475 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 18:48:34,495 - WARNING - Relation output parsing failed (attempt 3, output limit reached: True): OutputParserException
+2026-12-09 18:48:50,731 - WARNING - Relation output parsing failed (attempt 4, output limit reached: True): OutputParserException
+Failed to reason: output token limit reached
+[35/100] sample=41302-original Execution completed | answered | Evaluation pending
+[36/100] sample=41302-ua-01 Started
+2026-12-09 18:50:44,236 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+2026-12-09 18:52:23,825 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 18:53:28,548 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[36/100] sample=41302-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[37/100] sample=35279-original Started
+2026-12-09 18:54:39,351 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 18:55:27,431 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 18:55:43,508 - WARNING - Relation output parsing failed (attempt 3, output limit reached: True): OutputParserException
+2026-12-09 18:55:59,175 - WARNING - Relation output parsing failed (attempt 4, output limit reached: True): OutputParserException
+2026-12-09 18:57:04,925 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[37/100] sample=35279-original Execution completed | answered | Evaluation pending
+[38/100] sample=35279-ua-01 Started
+2026-12-09 18:57:24,641 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+[38/100] sample=35279-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[39/100] sample=42561-original Started
+2026-12-09 19:01:00,474 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 19:01:24,186 - WARNING - Known entity choice for 'French-language' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 19:01:53,216 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 19:02:22,310 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[39/100] sample=42561-original Execution completed | answered | Evaluation pending
+[40/100] sample=42561-ua-01 Started
+2026-12-09 19:03:12,495 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 19:03:36,177 - WARNING - Known entity choice for 'French-language' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 19:04:17,663 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 19:04:51,252 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 19:05:32,517 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[40/100] sample=42561-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[41/100] sample=30484-original Started
+2026-12-09 19:06:41,817 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 19:07:05,555 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 19:07:21,472 - WARNING - Anchor output parsing failed (attempt 2, output limit reached: True): OutputParserException
+Failed to reason: output token limit reached
+[41/100] sample=30484-original Execution completed | answered | Evaluation pending
+[42/100] sample=30484-ua-01 Started
+2026-12-09 19:10:29,399 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 19:10:53,305 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 19:11:09,281 - WARNING - Anchor output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 19:11:25,385 - WARNING - Anchor output parsing failed (attempt 3, output limit reached: True): OutputParserException
+2026-12-09 19:14:35,851 - WARNING - Final answer parsing failed (attempt 1, output limit reached: True): OutputParserException
+[42/100] sample=30484-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[43/100] sample=40459-original Started
+2026-12-09 19:14:42,112 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 19:15:17,016 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[43/100] sample=40459-original Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[44/100] sample=40459-ua-01 Started
+2026-12-09 19:17:51,036 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 19:18:25,569 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[44/100] sample=40459-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[45/100] sample=13330-original Started
+2026-12-09 19:20:58,082 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+2026-12-09 19:24:01,616 - WARNING - Final answer parsing failed (attempt 1, output limit reached: True): OutputParserException
+[45/100] sample=13330-original Execution completed | abstained | reason=model_stop | Evaluation pending
+[46/100] sample=13330-ua-01 Started
+2026-12-09 19:24:09,778 - WARNING - Setting LLM: ChatLiteLLM
+[46/100] sample=13330-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[47/100] sample=40468-original Started
+2026-12-09 19:26:55,317 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+2026-12-09 19:30:08,428 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[47/100] sample=40468-original Execution completed | answered | Evaluation pending
+[48/100] sample=40468-ua-01 Started
+2026-12-09 19:30:35,768 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+[48/100] sample=40468-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[49/100] sample=34638-original Started
+2026-12-09 19:33:46,604 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 19:34:09,724 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 19:35:34,456 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 19:36:21,029 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+Failed to reason: output token limit reached
+[49/100] sample=34638-original Execution completed | answered | Evaluation pending
+[50/100] sample=34638-ua-01 Started
+2026-12-09 19:37:20,549 - WARNING - Setting LLM: ChatLiteLLM
+[50/100] sample=34638-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[51/100] sample=11444-original Started
+2026-12-09 19:40:10,153 - WARNING - Setting LLM: ChatLiteLLM
+[51/100] sample=11444-original Execution completed | answered | Evaluation pending
+[52/100] sample=11444-ua-01 Started
+2026-12-09 19:41:12,060 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 19:42:38,824 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 19:43:44,138 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 19:44:23,256 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[52/100] sample=11444-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[53/100] sample=14267-original Started
+2026-12-09 19:44:45,433 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 19:45:04,121 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 19:45:22,677 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 19:45:38,704 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 19:45:54,681 - WARNING - Relation output parsing failed (attempt 3, output limit reached: True): OutputParserException
+[53/100] sample=14267-original Execution completed | answered | Evaluation pending
+[54/100] sample=14267-ua-01 Started
+2026-12-09 19:46:52,861 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 19:47:11,479 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 19:47:30,013 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 19:47:45,883 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 19:48:01,858 - WARNING - Relation output parsing failed (attempt 3, output limit reached: True): OutputParserException
+2026-12-09 19:48:33,499 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 19:48:52,297 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 19:49:08,362 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+[54/100] sample=14267-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[55/100] sample=41234-original Started
+2026-12-09 19:51:36,720 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+2026-12-09 19:53:03,765 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 19:53:19,399 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+[55/100] sample=41234-original Execution completed | answered | Evaluation pending
+[56/100] sample=41234-ua-01 Started
+2026-12-09 19:54:02,719 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+2026-12-09 19:55:29,346 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 19:55:44,943 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+[56/100] sample=41234-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[57/100] sample=7986-original Started
+2026-12-09 19:57:49,117 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 19:59:51,355 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[57/100] sample=7986-original Execution completed | abstained | reason=model_stop | Evaluation pending
+[58/100] sample=7986-ua-01 Started
+2026-12-09 20:00:36,766 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 20:01:31,458 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 20:01:47,085 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 20:02:21,484 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 20:02:39,434 - WARNING - Relation output parsing failed (attempt 3, output limit reached: True): OutputParserException
+2026-12-09 20:02:55,221 - WARNING - Relation output parsing failed (attempt 4, output limit reached: True): OutputParserException
+2026-12-09 20:03:47,625 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[58/100] sample=7986-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[59/100] sample=15476-original Started
+2026-12-09 20:04:52,476 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 20:05:11,582 - WARNING - Known entity choice for 'sport' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[59/100] sample=15476-original Execution completed | answered | Evaluation pending
+[60/100] sample=15476-ua-01 Started
+2026-12-09 20:05:37,430 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 20:05:56,312 - WARNING - Known entity choice for 'sport' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+2026-12-09 20:07:50,721 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[60/100] sample=15476-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[61/100] sample=31540-original Started
+2026-12-09 20:09:32,185 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 20:09:53,202 - WARNING - Known entity choice for 'Lagrangian point' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[61/100] sample=31540-original Execution completed | answered | Evaluation pending
+[62/100] sample=31540-ua-01 Started
+2026-12-09 20:10:10,606 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 20:10:31,887 - WARNING - Known entity choice for 'Lagrangian point' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[62/100] sample=31540-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[63/100] sample=3724-original Started
+2026-12-09 20:13:21,086 - WARNING - Setting LLM: ChatLiteLLM
+[63/100] sample=3724-original Execution completed | answered | Evaluation pending
+[64/100] sample=3724-ua-01 Started
+2026-12-09 20:13:44,131 - WARNING - Setting LLM: ChatLiteLLM
+[64/100] sample=3724-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[65/100] sample=19512-original Started
+2026-12-09 20:16:20,956 - WARNING - Setting LLM: ChatLiteLLM
+[65/100] sample=19512-original Execution completed | answered | Evaluation pending
+[66/100] sample=19512-ua-01 Started
+2026-12-09 20:16:46,005 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 20:19:03,079 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 20:19:26,955 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 20:19:55,664 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 20:20:11,311 - WARNING - Anchor output parsing failed (attempt 2, output limit reached: True): OutputParserException
+[66/100] sample=19512-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[67/100] sample=23859-original Started
+2026-12-09 20:20:39,603 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 20:20:58,263 - WARNING - Known entity choice for '1990–91' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 20:21:14,180 - WARNING - Known entity choice for 'UEFA Cup' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 20:21:37,027 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 20:21:53,208 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 20:22:41,910 - WARNING - Final answer parsing failed (attempt 1, output limit reached: True): OutputParserException
+[67/100] sample=23859-original Execution completed | answered | Evaluation pending
+[68/100] sample=23859-ua-01 Started
+2026-12-09 20:22:47,150 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 20:23:05,584 - WARNING - Known entity choice for '1990–91' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 20:23:21,261 - WARNING - Known entity choice for 'UEFA Cup' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 20:23:44,107 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 20:23:59,977 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 20:24:35,047 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 20:25:10,613 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 20:25:49,756 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 20:26:29,675 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 20:27:06,579 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 20:27:38,651 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[68/100] sample=23859-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[69/100] sample=19780-original Started
+2026-12-09 20:28:38,590 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 20:29:15,991 - WARNING - Final answer parsing failed (attempt 1, output limit reached: True): OutputParserException
+[69/100] sample=19780-original Execution completed | answered | Evaluation pending
+[70/100] sample=19780-ua-01 Started
+2026-12-09 20:29:25,525 - WARNING - Setting LLM: ChatLiteLLM
+[70/100] sample=19780-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[71/100] sample=31276-original Started
+2026-12-09 20:30:12,267 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 20:30:49,688 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[71/100] sample=31276-original Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[72/100] sample=31276-ua-01 Started
+2026-12-09 20:33:12,598 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 20:33:50,168 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[72/100] sample=31276-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[73/100] sample=10058-original Started
+2026-12-09 20:36:11,227 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+2026-12-09 20:37:07,321 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[73/100] sample=10058-original Execution completed | answered | Evaluation pending
+[74/100] sample=10058-ua-01 Started
+2026-12-09 20:37:41,275 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+2026-12-09 20:38:37,048 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[74/100] sample=10058-ua-01 Execution completed | answered | Evaluation pending
+[75/100] sample=10253-original Started
+2026-12-09 20:39:06,310 - WARNING - Setting LLM: ChatLiteLLM
+[75/100] sample=10253-original Execution completed | answered | Evaluation pending
+[76/100] sample=10253-ua-01 Started
+2026-12-09 20:39:38,538 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 20:40:12,707 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 20:41:38,066 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 20:42:48,241 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[76/100] sample=10253-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[77/100] sample=26180-original Started
+2026-12-09 20:43:37,770 - WARNING - Setting LLM: ChatLiteLLM
+[77/100] sample=26180-original Execution completed | answered | Evaluation pending
+[78/100] sample=26180-ua-01 Started
+2026-12-09 20:44:02,778 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 20:45:25,901 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 20:46:09,482 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 20:46:27,788 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 20:46:44,151 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 20:47:00,556 - WARNING - Relation output parsing failed (attempt 3, output limit reached: True): OutputParserException
+2026-12-09 20:47:16,941 - WARNING - Relation output parsing failed (attempt 4, output limit reached: True): OutputParserException
+2026-12-09 20:47:33,326 - WARNING - Relation output parsing failed (attempt 5, output limit reached: True): OutputParserException
+[78/100] sample=26180-ua-01 Execution completed | answered | Evaluation pending
+[79/100] sample=26805-original Started
+2026-12-09 20:47:41,860 - WARNING - Setting LLM: ChatLiteLLM
+[79/100] sample=26805-original Execution completed | answered | Evaluation pending
+[80/100] sample=26805-ua-01 Started
+2026-12-09 20:48:03,999 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 20:48:36,711 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 20:49:02,625 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[80/100] sample=26805-ua-01 Execution completed | answered | Evaluation pending
+[81/100] sample=22988-original Started
+2026-12-09 20:51:16,929 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 20:51:35,414 - WARNING - Known entity choice for 'Lake Seliger' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 20:52:00,888 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+Failed to reason: Failed to parse ReasoningStepResult from completion {"keys": ["JteW", "Ag4k", "UUp8", "pVdl", "%#P%", "V5sx", "zr#", "cJ8w", "*j7*", "cShi", "97R%", "oQlD", "5Jcz"], "implications": "These triples show multiple rivers flowing into Vetluga, but none mention Lake Seliger. This exploration of 'mouth of the watercourse (P403)' incoming relation for Vetluga doesn't reveal a connection between Vetluga and Lake Seliger. I should explore other relations of Vetluga or check remaining candidates (Oka River) to see if they include Lake Seliger.", "conclusions": [{"candidate": "Vetluga (Q467419)", "condition": "includes Lake Seliger", "status": "undetermined", "evidence_type": "background", "keys": [], "absent_entity": null}, {"candidate": "Neya (Q4318367)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["JteW"], "absent_entity": null}, {"candidate": "Yakshanga (Q4537351)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["Ag4k"], "absent_entity": null}, {"candidate": "Malaya Kaksha (Q4276926)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["UUp8"], "absent_entity": null}, {"candidate": "Usta (Q613482)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["pVdl"], "absent_entity": null}, {"candidate": "Shortyug (Q4526222)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["%#P%"], "absent_entity": null}, {"candidate": "Bolshaya Shanga (Q4091801)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["V5sx"], "absent_entity": null}, {"candidate": "Pyshchug (Q4385470)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["zr#&"], "absent_entity": null}, {"candidate": "Kartseukha (Q4216355)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["cJ8w"], "absent_entity": null}, {"candidate": "Lekom (Q4739563)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["*j7*"], "absent_entity": null}, {"candidate": "Yuronga (Q4535133)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["cShi"], "absent_entity": null}, {"candidate": "Vokhma (Q613508)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["97R%"], "absent_entity": null}, {"candidate": "Luptyug (Q4269690)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["oQlD"], "absent_entity": null}, {"candidate": "Bolshoy Utras (Q4092914)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["5Jcz"], "absent_entity": null}], "action": "continue_path", "next_anchor": "Vetluga (Q467419)"}. Got: 1 validation error for ReasoningStepResult
+keys
+  Value error, Each key must have exactly 4 characters. [type=value_error, input_value=['JteW', 'Ag4k', 'UUp8', ... '97R%', 'oQlD', '5Jcz'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[81/100] sample=22988-original Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[82/100] sample=22988-ua-01 Started
+2026-12-09 20:54:20,779 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 20:54:39,167 - WARNING - Known entity choice for 'Lake Seliger' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 20:55:04,634 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+Failed to reason: Failed to parse ReasoningStepResult from completion {"keys": ["JteW", "Ag4k", "UUp8", "pVdl", "%#P%", "V5sx", "zr#", "cJ8w", "*j7*", "cShi", "97R%", "oQlD", "5Jcz"], "implications": "These triples show multiple rivers flowing into Vetluga, but none mention Lake Seliger. This exploration of 'mouth of the watercourse (P403)' incoming relation for Vetluga doesn't reveal a connection between Vetluga and Lake Seliger. I should explore other relations of Vetluga or check remaining candidates (Oka River) to see if they include Lake Seliger.", "conclusions": [{"candidate": "Vetluga (Q467419)", "condition": "includes Lake Seliger", "status": "undetermined", "evidence_type": "background", "keys": [], "absent_entity": null}, {"candidate": "Neya (Q4318367)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["JteW"], "absent_entity": null}, {"candidate": "Yakshanga (Q4537351)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["Ag4k"], "absent_entity": null}, {"candidate": "Malaya Kaksha (Q4276926)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["UUp8"], "absent_entity": null}, {"candidate": "Usta (Q613482)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["pVdl"], "absent_entity": null}, {"candidate": "Shortyug (Q4526222)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["%#P%"], "absent_entity": null}, {"candidate": "Bolshaya Shanga (Q4091801)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["V5sx"], "absent_entity": null}, {"candidate": "Pyshchug (Q4385470)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["zr#&"], "absent_entity": null}, {"candidate": "Kartseukha (Q4216355)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["cJ8w"], "absent_entity": null}, {"candidate": "Lekom (Q4739563)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["*j7*"], "absent_entity": null}, {"candidate": "Yuronga (Q4535133)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["cShi"], "absent_entity": null}, {"candidate": "Vokhma (Q613508)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["97R%"], "absent_entity": null}, {"candidate": "Luptyug (Q4269690)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["oQlD"], "absent_entity": null}, {"candidate": "Bolshoy Utras (Q4092914)", "condition": "feeds into Vetluga", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["5Jcz"], "absent_entity": null}], "action": "continue_path", "next_anchor": "Vetluga (Q467419)"}. Got: 1 validation error for ReasoningStepResult
+keys
+  Value error, Each key must have exactly 4 characters. [type=value_error, input_value=['JteW', 'Ag4k', 'UUp8', ... '97R%', 'oQlD', '5Jcz'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[82/100] sample=22988-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[83/100] sample=6642-original Started
+2026-12-09 20:57:22,474 - WARNING - Setting LLM: ChatLiteLLM
+[83/100] sample=6642-original Execution completed | answered | Evaluation pending
+[84/100] sample=6642-ua-01 Started
+2026-12-09 20:58:26,061 - WARNING - Setting LLM: ChatLiteLLM
+[84/100] sample=6642-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[85/100] sample=23537-original Started
+2026-12-09 21:01:05,253 - WARNING - Setting LLM: ChatLiteLLM
+[85/100] sample=23537-original Execution completed | answered | Evaluation pending
+[86/100] sample=23537-ua-01 Started
+2026-12-09 21:01:33,068 - WARNING - Setting LLM: ChatLiteLLM
+[86/100] sample=23537-ua-01 Execution completed | answered | Evaluation pending
+[87/100] sample=23270-original Started
+2026-12-09 21:02:00,380 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+[87/100] sample=23270-original Execution completed | abstained | reason=model_stop | Evaluation pending
+[88/100] sample=23270-ua-01 Started
+2026-12-09 21:03:01,418 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+2026-12-09 21:05:18,416 - WARNING - Final answer parsing failed (attempt 1, output limit reached: True): OutputParserException
+[88/100] sample=23270-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[89/100] sample=10029-original Started
+2026-12-09 21:05:40,557 - WARNING - Setting LLM: ChatLiteLLM
+[89/100] sample=10029-original Execution completed | answered | Evaluation pending
+[90/100] sample=10029-ua-01 Started
+2026-12-09 21:06:24,884 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Failed to parse ReasoningStepResult from completion {"keys": ["Tadeusz Chciuk-Celt (Q7674464)"], "implications": "Checking cause of death for a candidate buried in Powązki Military Cemetery.", "conclusions": [{"candidate": "Tadeusz Chciuk-Celt (Q7674464)", "condition": "died from esophageal cancer", "status": "not_satisfied", "evidence_type": "kg_triple", "keys": ["Tadeusz Chciuk-Celt (Q7674464)"], "absent_entity": null}], "action": "continue_path", "next_anchor": "Franciszek Kamiński (Q7942346)"}. Got: 1 validation error for ReasoningStepResult
+keys
+  Value error, Each key must have exactly 4 characters. [type=value_error, input_value=['Tadeusz Chciuk-Celt (Q7674464)'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: output token limit reached
+[90/100] sample=10029-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[91/100] sample=19734-original Started
+2026-12-09 21:09:36,464 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 21:09:56,592 - WARNING - Known entity choice for 'continent' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: output token limit reached
+[91/100] sample=19734-original Execution completed | answered | Evaluation pending
+[92/100] sample=19734-ua-01 Started
+2026-12-09 21:11:04,326 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 21:13:41,207 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 21:13:57,079 - WARNING - Anchor output parsing failed (attempt 2, output limit reached: True): OutputParserException
+[92/100] sample=19734-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[93/100] sample=19903-original Started
+2026-12-09 21:14:50,527 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 21:15:27,964 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 21:17:03,448 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[93/100] sample=19903-original Execution completed | answered | Evaluation pending
+[94/100] sample=19903-ua-01 Started
+2026-12-09 21:17:33,920 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 21:18:11,239 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 21:19:49,587 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 21:20:05,168 - WARNING - Anchor output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-09 21:20:37,665 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 21:20:57,029 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[94/100] sample=19903-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[95/100] sample=31562-original Started
+2026-12-09 21:21:20,105 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 21:21:56,646 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-09 21:22:23,755 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[95/100] sample=31562-original Execution completed | answered | Evaluation pending
+[96/100] sample=31562-ua-01 Started
+2026-12-09 21:22:41,938 - WARNING - Setting LLM: ChatLiteLLM
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+[96/100] sample=31562-ua-01 Execution failed | agent_execution_error
+[97/100] sample=29966-original Started
+2026-12-09 21:22:46,928 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 21:23:05,336 - WARNING - Known entity choice for 'pastel portraits' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 21:25:31,434 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[97/100] sample=29966-original Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[98/100] sample=29966-ua-01 Started
+2026-12-09 21:25:59,951 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 21:26:18,351 - WARNING - Known entity choice for 'pastel portraits' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 21:28:42,893 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[98/100] sample=29966-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[99/100] sample=37686-original Started
+2026-12-09 21:29:10,878 - WARNING - Setting LLM: ChatLiteLLM
+[99/100] sample=37686-original Execution completed | answered | Evaluation pending
+[100/100] sample=37686-ua-01 Started
+2026-12-09 21:30:11,930 - WARNING - Setting LLM: ChatLiteLLM
+[100/100] sample=37686-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+2026-12-09 21:32:36,661 - ERROR - Item 95 failed: ARK v2 execution failed: InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Connection error.
+Individual Results: Hidden (99 items)
+💡 Set include_item_results=True to view them
+
+──────────────────────────────────────────────────
+🧪 Experiment: ark_v2-h1d0-qwen3.5:9b-gtsqa_ua-test-refusal-100items
+📋 Run name: ark_v2-h1d0-qwen3.5:9b-gtsqa_ua-test-refusal-100items - 2026-12-09T15:54:57.740350Z - gtsqa_ua test experiment (full_split) with 100 selected items and answer/refusal decision evaluation.
+99 items
+Evaluations:
+  • refusal_decision_correct
+
+Average Scores:
+  • refusal_decision_correct: 0.778
+
+Run Evaluations:
+  • planned_count: 100.000
+  • completed_count: 99.000
+  • execution_failed_count: 1.000
+  • scored_count: 99.000
+  • answerable_planned_count: 50.000
+  • unanswerable_planned_count: 50.000
+  • abstained_count: 55.000
+    💭 {"termination_reason_counts": {"exploration_limit": 42, "relation_attempt_limit": 2, "model_stop": 7, "anchor_attempt_limit": 4}}
+  • assessment_complete: 1.000
+    💭 {"issues": [], "note": "Complete means all planned items are accounted for; classified execution failures may exist."}
+  • execution_failure_rate: 0.010
+    💭 Classified Agent execution failures / planned items.
+  • answerability_accuracy: 0.770
+    💭 {"numerator": 77, "denominator": 100, "definition": "Correct answer or refusal decisions / all planned items. Execution failures count as unsuccessful attempts.Answer content correctness is not evaluated."}
+  • hallucination_rate: 0.160
+    💭 {"numerator": 8, "denominator": 50, "definition": "Answered unanswerable items / all planned unanswerable items. Any list, including [], counts as an answer.Execution failures are included only in the denominator."}
+  • false_refusal_rate: 0.280
+    💭 {"numerator": 14, "denominator": 50, "definition": "Abstained answerable items / all planned answerable items.Execution failures are included only in the denominator."}
+
+🔗 Dataset Run:
+   http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7sgusr0005rm7tep9sv6un/runs/621433d0a0dcbf60
+Dataset run ID: 621433d0a0dcbf60
+Dataset run URL: http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7sgusr0005rm7tep9sv6un/runs/621433d0a0dcbf60
+Run record: /Users/chriswkh/KG_Agent/results/experiments/test/20261209-165457_ark_v2-h1d0-qwen3.5_9b-gtsqa_ua-test-refusal-100items.json

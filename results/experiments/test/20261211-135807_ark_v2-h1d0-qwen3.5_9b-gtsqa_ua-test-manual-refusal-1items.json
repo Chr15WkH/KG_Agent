@@ -1,0 +1,52 @@
+{
+  "run": {
+    "experiment_name": "ark_v2-h1d0-qwen3.5:9b-gtsqa_ua-test-manual-refusal-1items",
+    "run_name": "ark_v2-h1d0-qwen3.5:9b-gtsqa_ua-test-manual-refusal-1items - 2026-12-11T12:58:07.939030Z",
+    "dataset_run_id": "1eb2bb455971d99a",
+    "dataset_run_url": "http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7sgusr0005rm7tep9sv6un/runs/1eb2bb455971d99a",
+    "started_at": "2026-12-11 13:58:07",
+    "agent_version": "ark_v2",
+    "dataset_type": "gtsqa_ua",
+    "split": "test",
+    "agent_config": {
+      "complete_answer_qids": false,
+      "known_entities_hint": true,
+      "request_decomposition": false,
+      "reasoning_max_tokens": 3000,
+      "llm": {
+        "model": "qwen3.5:9b",
+        "temperature": 0.9,
+        "top_p": 0.9,
+        "seed": 42
+      }
+    }
+  },
+  "summary": {
+    "planned_count": 1,
+    "completed_count": 1,
+    "execution_failed_count": 0,
+    "scored_count": 1,
+    "answerable_planned_count": 0,
+    "unanswerable_planned_count": 1,
+    "abstained_count": 1,
+    "assessment_complete": 1.0,
+    "execution_failure_rate": 0.0,
+    "answerability_accuracy": 1.0,
+    "hallucination_rate": 0.0
+  },
+  "items": [
+    {
+      "sample_id": "31562-ua-01",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "exploration_limit",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": 8,
+      "scores": {
+        "refusal_decision_correct": 1.0
+      }
+    }
+  ]
+}

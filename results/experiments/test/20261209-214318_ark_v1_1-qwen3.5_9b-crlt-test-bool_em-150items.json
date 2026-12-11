@@ -1,0 +1,1823 @@
+{
+  "run": {
+    "experiment_name": "ark_v1_1-qwen3.5:9b-crlt-test-bool_em-150items",
+    "run_name": "ark_v1_1-qwen3.5:9b-crlt-test-bool_em-150items - 2026-12-09T20:43:19.198344Z",
+    "dataset_run_id": "9a1ea5f450adbd00",
+    "dataset_run_url": "http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmwdabkr6007krm7tdcd7ih5u/runs/9a1ea5f450adbd00",
+    "started_at": "2026-12-09 21:43:18",
+    "agent_version": "ark_v1_1",
+    "dataset_type": "crlt",
+    "split": "test",
+    "agent_config": {
+      "complete_answer_qids": false,
+      "known_entities_hint": true,
+      "request_decomposition": false,
+      "reasoning_max_tokens": 3000,
+      "llm": {
+        "model": "qwen3.5:9b",
+        "temperature": 0.9,
+        "top_p": 0.9,
+        "seed": 42
+      }
+    }
+  },
+  "summary": {
+    "EM_planned_count": 150,
+    "EM_completed_count": 68,
+    "EM_execution_failed_count": 82,
+    "EM_scored_count": 68,
+    "EM_correct_count": 65,
+    "EM_abstained_count": 2,
+    "EM_assessment_complete": 1.0,
+    "end_to_end_accuracy": 0.43333333333333335,
+    "EM_execution_failure_rate": 0.5466666666666666
+  },
+  "items": [
+    {
+      "sample_id": "S1",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S4",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S5",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S6",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S7",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S8",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S10",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "anchor_attempt_limit",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S11",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S12",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S13",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S14",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S15",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S16",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S17",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 0.0
+      }
+    },
+    {
+      "sample_id": "S18",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S20",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Failed to parse FinalAnswerYesNo from completion {\"ambigoutyOfRequest\": false, \"justification\": \"Toyoharu Tsutsui's alma mater is Harvard University, founded in 1636. Newfoundland and Labrador was established as a province on\"}. Got: 1 validation error for FinalAnswerYesNo\nanswer\n  Field required [type=missing, input_value={'ambigoutyOfRequest': Fa...ished as a province on\"}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/missing\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S21",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S22",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S23",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S24",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S25",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S26",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S27",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S28",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S29",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S30",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S31",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S32",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S33",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S35",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S37",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S38",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S39",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S40",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S43",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S44",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S45",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S46",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S47",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S48",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Failed to parse FinalAnswerYesNo from completion {\"ambigoutyOfRequest\": false, \"justification\": \"Nizam-ud-din Auliya was a citizen of India who lived approximately from 1236 to 1325 CE. The Court of Cassation is a French judicial institution established around 1804 during the Napoleonic era. Since Nizam-ud-din Auliya died nearly seven centuries before the court existed, and he was not a citizen of France, it is historically impossible for him to have served.\"}. Got: 1 validation error for FinalAnswerYesNo\nanswer\n  Field required [type=missing, input_value={'ambigoutyOfRequest': Fa...or him to have served.'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/missing\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S49",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S51",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S53",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S54",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S55",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S56",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S58",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S60",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S61",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S62",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S65",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S66",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S67",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S68",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S69",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S70",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S71",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S73",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S74",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S75",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 0.0
+      }
+    },
+    {
+      "sample_id": "S76",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S78",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S79",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S80",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S81",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S82",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S83",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S84",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S85",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S86",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S87",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S88",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S89",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S90",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S91",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S92",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S93",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S94",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S95",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S96",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S98",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S99",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S102",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S103",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S105",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S108",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S109",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S110",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S111",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S112",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S114",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Failed to parse FinalAnswerYesNo from completion {\"ambigoutyOfRequest\": false, \"justification\": \"Based on Reasoning Steps 1-4, Samender Juginisov is identified as a basketball player specializing as a small forward. Basketball is a physically demanding sport requiring explosive movements such as jumping and cutting, which rely heavily on healthy tendons. While the Knowledge Graph does not contain specific medical records regarding his injury history or tendonitis diagnosis, general knowledge indicates that tendonitis would seriously impair the physical capabilities required for a basketball player to perform their job effectively. Therefore, even without explicit KG data on past injuries, the nature of his occupation necessitates tendon health.\"}. Got: 1 validation error for FinalAnswerYesNo\nanswer\n  Field required [type=missing, input_value={'ambigoutyOfRequest': Fa...sitates tendon health.'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/missing\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S116",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S118",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S120",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S121",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "anchor_attempt_limit",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S122",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Connection error.",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S125",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S126",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S127",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S128",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S129",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Failed to parse FinalAnswerYesNo from completion {}. Got: 3 validation errors for FinalAnswerYesNo\nambigoutyOfRequest\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/missing\njustification\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/missing\nanswer\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/missing\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S130",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S132",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S133",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S134",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S136",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S138",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Failed to parse FinalAnswerYesNo from completion {\"ambigoutyOfRequest\": false, \"justification\": \"The retrieved information indicates that the AK-47 participated in conflicts beginning from the 1950s (\"}. Got: 1 validation error for FinalAnswerYesNo\nanswer\n  Field required [type=missing, input_value={'ambigoutyOfRequest': Fa...nning from the 1950s ('}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/missing\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S139",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S140",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S142",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S143",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S144",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S145",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S147",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S148",
+      "execution_status": "completed",
+      "answer_status": "abstained",
+      "termination_reason": "exploration_limit",
+      "error_type": null,
+      "error_message": null,
+      "answer": null,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 0.0
+      }
+    },
+    {
+      "sample_id": "S150",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S151",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S153",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S154",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S155",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S156",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S157",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S159",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S160",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S161",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S162",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S163",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S164",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S166",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Failed to parse FinalAnswerYesNo from completion {\"ambigoutyOfRequest\": true, \"justification\": \"Based on Reasoning Step 1, we identified David Fenimore Anderson's occupations as 'mathematician' and 'professor of mathematics'. However, the knowledge graph does not contain metadata regarding general educational requirements for these occupations. While exploring his personal\"}. Got: 1 validation error for FinalAnswerYesNo\nanswer\n  Field required [type=missing, input_value={'ambigoutyOfRequest': Tr...exploring his personal\"}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/missing\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S167",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S168",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S169",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S170",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S171",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S172",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S174",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S177",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S178",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S179",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S180",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S181",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S182",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S184",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S186",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S189",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S190",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S191",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": true,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S194",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    },
+    {
+      "sample_id": "S196",
+      "execution_status": "failed",
+      "answer_status": null,
+      "termination_reason": null,
+      "error_type": "agent_execution_error",
+      "error_message": "ARK v1 execution failed: OutputParserException: Invalid json output: \nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+      "answer": null,
+      "steps": null,
+      "scores": {}
+    },
+    {
+      "sample_id": "S199",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": false,
+      "steps": null,
+      "scores": {
+        "boolean_exact_match": 1.0
+      }
+    }
+  ]
+}

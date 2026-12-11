@@ -1,0 +1,50 @@
+Experiment: ark_v2-h1d0-qwen3.5:9b-gtsqa_ua-test-manual-refusal-1items
+Selection: gtsqa_ua | split=test | mode=manual | items=1 | Langfuse dataset=gtsqa-ua-test
+Dataset ready: gtsqa-ua-test | Selected: 1 | Created: 0 | Updated: 0
+[1/1] sample=31562-ua-01 Started
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-11 13:58:12,793 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|                                                                                                                                                                  | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 9369.60it/s]
+Loading weights:   0%|                                                                                                                                                                  | 0/103 [00:00<?, ?it/s]Loading weights: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 13637.21it/s]
+2026-12-11 13:58:21,258 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+2026-12-11 14:00:39,699 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-11 14:00:55,881 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-11 14:02:36,770 - WARNING - Final answer parsing failed (attempt 1, output limit reached: True): OutputParserException
+[1/1] sample=31562-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+Individual Results: Hidden (1 items)
+💡 Set include_item_results=True to view them
+
+──────────────────────────────────────────────────
+🧪 Experiment: ark_v2-h1d0-qwen3.5:9b-gtsqa_ua-test-manual-refusal-1items
+📋 Run name: ark_v2-h1d0-qwen3.5:9b-gtsqa_ua-test-manual-refusal-1items - 2026-12-11T12:58:07.939030Z - gtsqa_ua test experiment (manual) with 1 selected items and answer/refusal decision evaluation.
+1 items
+Evaluations:
+  • refusal_decision_correct
+
+Average Scores:
+  • refusal_decision_correct: 1.000
+
+Run Evaluations:
+  • planned_count: 1.000
+  • completed_count: 1.000
+  • execution_failed_count: 0.000
+  • scored_count: 1.000
+  • answerable_planned_count: 0.000
+  • unanswerable_planned_count: 1.000
+  • abstained_count: 1.000
+    💭 {"termination_reason_counts": {"exploration_limit": 1}}
+  • assessment_complete: 1.000
+    💭 {"issues": [], "note": "Complete means all planned items are accounted for; classified execution failures may exist.", "undefined_metrics_zero_denominator": ["false_refusal_rate"]}
+  • execution_failure_rate: 0.000
+    💭 Classified Agent execution failures / planned items.
+  • answerability_accuracy: 1.000
+    💭 {"numerator": 1, "denominator": 1, "definition": "Correct answer or refusal decisions / all planned items. Execution failures count as unsuccessful attempts.Answer content correctness is not evaluated."}
+  • hallucination_rate: 0.000
+    💭 {"numerator": 0, "denominator": 1, "definition": "Answered unanswerable items / all planned unanswerable items. Any list, including [], counts as an answer.Execution failures are included only in the denominator."}
+
+🔗 Dataset Run:
+   http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7sgusr0005rm7tep9sv6un/runs/1eb2bb455971d99a
+Dataset run ID: 1eb2bb455971d99a
+Dataset run URL: http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7sgusr0005rm7tep9sv6un/runs/1eb2bb455971d99a
+Run record: /Users/chriswkh/KG_Agent/results/experiments/test/20261211-135807_ark_v2-h1d0-qwen3.5_9b-gtsqa_ua-test-manual-refusal-1items.json

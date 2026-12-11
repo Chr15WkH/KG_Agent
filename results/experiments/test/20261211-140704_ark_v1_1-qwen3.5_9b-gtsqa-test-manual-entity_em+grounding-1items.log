@@ -1,0 +1,56 @@
+Experiment: ark_v1_1-qwen3.5:9b-gtsqa-test-manual-entity_em+grounding-1items
+Selection: gtsqa | split=test | mode=manual | items=1 | Langfuse dataset=gtsqa-test
+Dataset ready: gtsqa-test | Selected: 1 | Created: 0 | Updated: 0
+[1/1] sample=40461 Started
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-11 14:07:11,074 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|                                                                                                                                                                 | 0/103 [00:00<?, ?it/s]Loading weights: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 15185.00it/s]
+2026-12-11 14:07:14,385 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-11 14:07:57,271 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-11 14:09:49,607 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[1/1] sample=40461 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+Individual Results: Hidden (1 items)
+💡 Set include_item_results=True to view them
+
+──────────────────────────────────────────────────
+🧪 Experiment: ark_v1_1-qwen3.5:9b-gtsqa-test-manual-entity_em+grounding-1items
+📋 Run name: ark_v1_1-qwen3.5:9b-gtsqa-test-manual-entity_em+grounding-1items - 2026-12-11T13:07:05.943970Z - gtsqa test experiment (manual) with 1 selected items and entity exact-match and graph evidence coverage evaluation.
+1 items
+Evaluations:
+  • graph_evidence_coverage
+  • entity_exact_match
+
+Average Scores:
+  • graph_evidence_coverage: 0.250
+  • entity_exact_match: 0.000
+
+Run Evaluations:
+  • EM_planned_count: 1.000
+  • EM_completed_count: 1.000
+  • EM_execution_failed_count: 0.000
+  • EM_scored_count: 1.000
+  • EM_correct_count: 0.000
+  • EM_abstained_count: 1.000
+    💭 {"termination_reason_counts": {"exploration_limit": 1}}
+  • EM_assessment_complete: 1.000
+    💭 {"issues": []}
+  • end_to_end_accuracy: 0.000
+    💭 Correct answers / all planned items. Classified execution failures count as unsuccessful attempts. 
+  • EM_execution_failure_rate: 0.000
+  • GG_planned_count: 1.000
+  • GG_completed_count: 1.000
+  • GG_execution_failed_count: 0.000
+  • GG_scored_count: 1.000
+  • GG_assessment_complete: 1.000
+    💭 {"issues": []}
+  • mean_graph_evidence_coverage: 0.250
+    💭 {"coverage_sum": 0.25, "planned_count": 1, "definition": "Sum of completed-item evidence coverage / all planned items. Classified execution failures contribute zero."}
+  • GG_execution_failure_rate: 0.000
+
+🔗 Dataset Run:
+   http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7m4sh50003rm7t9asba81h/runs/8dbfe6eecd17550e
+Dataset run ID: 8dbfe6eecd17550e
+Dataset run URL: http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7m4sh50003rm7t9asba81h/runs/8dbfe6eecd17550e
+Run record: /Users/chriswkh/KG_Agent/results/experiments/test/20261211-140704_ark_v1_1-qwen3.5_9b-gtsqa-test-manual-entity_em+grounding-1items.json

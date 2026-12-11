@@ -1,0 +1,725 @@
+Experiment: ark_v1_1-qwen3.5:9b-crlt-test-bool_em-150items
+Selection: crlt | split=test | mode=full_split | items=150 | Langfuse dataset=CR-LT-KGQA
+[1/150] sample=S1 Started
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-09 21:43:23,998 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|                                                                                                  | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 9246.07it/s]
+2026-12-09 21:43:27,606 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[1/150] sample=S1 Execution failed | agent_execution_error
+[2/150] sample=S4 Started
+2026-12-09 21:44:59,506 - WARNING - Setting LLM: ChatLiteLLM
+[2/150] sample=S4 Execution failed | agent_execution_error
+[3/150] sample=S5 Started
+2026-12-09 21:45:24,408 - WARNING - Setting LLM: ChatLiteLLM
+[3/150] sample=S5 Execution completed | answered | Evaluation pending
+[4/150] sample=S6 Started
+2026-12-09 21:45:42,486 - WARNING - Setting LLM: ChatLiteLLM
+[4/150] sample=S6 Execution completed | answered | Evaluation pending
+[5/150] sample=S7 Started
+2026-12-09 21:46:30,566 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[5/150] sample=S7 Execution completed | answered | Evaluation pending
+[6/150] sample=S8 Started
+2026-12-09 21:47:46,989 - WARNING - Setting LLM: ChatLiteLLM
+[6/150] sample=S8 Execution completed | answered | Evaluation pending
+[7/150] sample=S10 Started
+2026-12-09 21:48:24,790 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 21:50:27,130 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[7/150] sample=S10 Execution completed | answered | Evaluation pending
+[8/150] sample=S11 Started
+2026-12-09 21:50:48,351 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 21:51:08,295 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[8/150] sample=S11 Execution failed | agent_execution_error
+[9/150] sample=S12 Started
+2026-12-09 21:51:51,259 - WARNING - Setting LLM: ChatLiteLLM
+[9/150] sample=S12 Execution completed | answered | Evaluation pending
+[10/150] sample=S13 Started
+2026-12-09 21:52:43,579 - WARNING - Setting LLM: ChatLiteLLM
+[10/150] sample=S13 Execution completed | answered | Evaluation pending
+[11/150] sample=S14 Started
+2026-12-09 21:53:20,741 - WARNING - Setting LLM: ChatLiteLLM
+[11/150] sample=S14 Execution failed | agent_execution_error
+[12/150] sample=S15 Started
+2026-12-09 21:54:21,081 - WARNING - Setting LLM: ChatLiteLLM
+[12/150] sample=S15 Execution failed | agent_execution_error
+[13/150] sample=S16 Started
+2026-12-09 21:55:07,113 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[13/150] sample=S16 Execution completed | answered | Evaluation pending
+[14/150] sample=S17 Started
+2026-12-09 21:57:41,646 - WARNING - Setting LLM: ChatLiteLLM
+[14/150] sample=S17 Execution completed | abstained | reason=model_stop | Evaluation pending
+[15/150] sample=S18 Started
+2026-12-09 21:58:25,879 - WARNING - Setting LLM: ChatLiteLLM
+[15/150] sample=S18 Execution failed | agent_execution_error
+[16/150] sample=S20 Started
+2026-12-09 21:59:09,606 - WARNING - Setting LLM: ChatLiteLLM
+[16/150] sample=S20 Execution failed | agent_execution_error
+[17/150] sample=S21 Started
+2026-12-09 22:00:02,118 - WARNING - Setting LLM: ChatLiteLLM
+[17/150] sample=S21 Execution failed | agent_execution_error
+[18/150] sample=S22 Started
+2026-12-09 22:00:37,678 - WARNING - Setting LLM: ChatLiteLLM
+[18/150] sample=S22 Execution failed | agent_execution_error
+[19/150] sample=S23 Started
+2026-12-09 22:01:18,617 - WARNING - Setting LLM: ChatLiteLLM
+[19/150] sample=S23 Execution failed | agent_execution_error
+[20/150] sample=S24 Started
+2026-12-09 22:02:20,695 - WARNING - Setting LLM: ChatLiteLLM
+[20/150] sample=S24 Execution failed | agent_execution_error
+[21/150] sample=S25 Started
+2026-12-09 22:02:46,185 - WARNING - Setting LLM: ChatLiteLLM
+[21/150] sample=S25 Execution failed | agent_execution_error
+[22/150] sample=S26 Started
+2026-12-09 22:03:16,051 - WARNING - Setting LLM: ChatLiteLLM
+[22/150] sample=S26 Execution completed | answered | Evaluation pending
+[23/150] sample=S27 Started
+2026-12-09 22:03:59,659 - WARNING - Setting LLM: ChatLiteLLM
+[23/150] sample=S27 Execution completed | answered | Evaluation pending
+[24/150] sample=S28 Started
+2026-12-09 22:04:15,752 - WARNING - Setting LLM: ChatLiteLLM
+[24/150] sample=S28 Execution completed | answered | Evaluation pending
+[25/150] sample=S29 Started
+2026-12-09 22:05:16,405 - WARNING - Setting LLM: ChatLiteLLM
+[25/150] sample=S29 Execution completed | answered | Evaluation pending
+[26/150] sample=S30 Started
+2026-12-09 22:05:53,141 - WARNING - Setting LLM: ChatLiteLLM
+[26/150] sample=S30 Execution completed | answered | Evaluation pending
+[27/150] sample=S31 Started
+2026-12-09 22:06:31,343 - WARNING - Setting LLM: ChatLiteLLM
+[27/150] sample=S31 Execution failed | agent_execution_error
+[28/150] sample=S32 Started
+2026-12-09 22:06:57,568 - WARNING - Setting LLM: ChatLiteLLM
+[28/150] sample=S32 Execution failed | agent_execution_error
+[29/150] sample=S33 Started
+2026-12-09 22:07:29,702 - WARNING - Setting LLM: ChatLiteLLM
+[29/150] sample=S33 Execution failed | agent_execution_error
+[30/150] sample=S35 Started
+2026-12-09 22:08:30,315 - WARNING - Setting LLM: ChatLiteLLM
+[30/150] sample=S35 Execution failed | agent_execution_error
+[31/150] sample=S37 Started
+2026-12-09 22:09:48,935 - WARNING - Setting LLM: ChatLiteLLM
+[31/150] sample=S37 Execution failed | agent_execution_error
+[32/150] sample=S38 Started
+2026-12-09 22:10:26,999 - WARNING - Setting LLM: ChatLiteLLM
+[32/150] sample=S38 Execution completed | answered | Evaluation pending
+[33/150] sample=S39 Started
+2026-12-09 22:10:41,047 - WARNING - Setting LLM: ChatLiteLLM
+[33/150] sample=S39 Execution completed | answered | Evaluation pending
+[34/150] sample=S40 Started
+2026-12-09 22:10:51,325 - WARNING - Setting LLM: ChatLiteLLM
+[34/150] sample=S40 Execution failed | agent_execution_error
+[35/150] sample=S43 Started
+2026-12-09 22:11:41,871 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 22:12:17,307 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[35/150] sample=S43 Execution completed | answered | Evaluation pending
+[36/150] sample=S44 Started
+2026-12-09 22:13:16,564 - WARNING - Setting LLM: ChatLiteLLM
+[36/150] sample=S44 Execution failed | agent_execution_error
+[37/150] sample=S45 Started
+2026-12-09 22:14:18,942 - WARNING - Setting LLM: ChatLiteLLM
+[37/150] sample=S45 Execution failed | agent_execution_error
+[38/150] sample=S46 Started
+2026-12-09 22:16:31,606 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Failed to parse ReasoningStepResult from completion {"keys": ["HMS Abercrombie"], "implications": "The retrieved triple reveals HMS Abercrombie belongs to the 'Abercrombie-class monitor' ship class. To determine if Quidam de Revel (1.67m tall) could fit, I need dimensional information about HMS Abercrombie (length, beam/width). Monitor ships were typically substantial vessels with wide beams. A 1.67m tall horse would likely fit vertically in any ship's hold or on deck, but I should explore the 'Abercrombie-class monitor' entity for more specific dimensional data if available.", "continue_exploration": true}. Got: 1 validation error for ReasoningStepResult
+keys
+  Value error, Each key must have exactly 4 characters. [type=value_error, input_value=['HMS Abercrombie'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 22:17:28,801 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[38/150] sample=S46 Execution failed | agent_execution_error
+[39/150] sample=S47 Started
+2026-12-09 22:18:02,607 - WARNING - Setting LLM: ChatLiteLLM
+[39/150] sample=S47 Execution failed | agent_execution_error
+[40/150] sample=S48 Started
+2026-12-09 22:18:27,506 - WARNING - Setting LLM: ChatLiteLLM
+[40/150] sample=S48 Execution failed | agent_execution_error
+[41/150] sample=S49 Started
+2026-12-09 22:19:39,806 - WARNING - Setting LLM: ChatLiteLLM
+[41/150] sample=S49 Execution failed | agent_execution_error
+[42/150] sample=S51 Started
+2026-12-09 22:20:02,573 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 22:21:32,753 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[42/150] sample=S51 Execution failed | agent_execution_error
+[43/150] sample=S53 Started
+2026-12-09 22:21:58,778 - WARNING - Setting LLM: ChatLiteLLM
+[43/150] sample=S53 Execution failed | agent_execution_error
+[44/150] sample=S54 Started
+2026-12-09 22:22:39,640 - WARNING - Setting LLM: ChatLiteLLM
+[44/150] sample=S54 Execution failed | agent_execution_error
+[45/150] sample=S55 Started
+2026-12-09 22:23:04,005 - WARNING - Setting LLM: ChatLiteLLM
+[45/150] sample=S55 Execution completed | answered | Evaluation pending
+[46/150] sample=S56 Started
+2026-12-09 22:23:12,276 - WARNING - Setting LLM: ChatLiteLLM
+[46/150] sample=S56 Execution completed | answered | Evaluation pending
+[47/150] sample=S58 Started
+2026-12-09 22:23:23,751 - WARNING - Setting LLM: ChatLiteLLM
+[47/150] sample=S58 Execution failed | agent_execution_error
+[48/150] sample=S60 Started
+2026-12-09 22:24:16,302 - WARNING - Setting LLM: ChatLiteLLM
+[48/150] sample=S60 Execution failed | agent_execution_error
+[49/150] sample=S61 Started
+2026-12-09 22:24:41,798 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 22:25:15,383 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[49/150] sample=S61 Execution failed | agent_execution_error
+[50/150] sample=S62 Started
+2026-12-09 22:25:49,792 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 22:26:47,619 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+2026-12-09 22:27:03,176 - WARNING - Relation output parsing failed (attempt 2): OutputParserException
+2026-12-09 22:27:18,799 - WARNING - Relation output parsing failed (attempt 3): OutputParserException
+2026-12-09 22:27:34,375 - WARNING - Relation output parsing failed (attempt 4): OutputParserException
+[50/150] sample=S62 Execution failed | agent_execution_error
+[51/150] sample=S65 Started
+2026-12-09 22:28:39,907 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 22:29:34,373 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[51/150] sample=S65 Execution failed | agent_execution_error
+[52/150] sample=S66 Started
+2026-12-09 22:30:02,171 - WARNING - Setting LLM: ChatLiteLLM
+[52/150] sample=S66 Execution completed | answered | Evaluation pending
+[53/150] sample=S67 Started
+2026-12-09 22:30:31,195 - WARNING - Setting LLM: ChatLiteLLM
+[53/150] sample=S67 Execution failed | agent_execution_error
+[54/150] sample=S68 Started
+2026-12-09 22:31:07,940 - WARNING - Setting LLM: ChatLiteLLM
+[54/150] sample=S68 Execution completed | answered | Evaluation pending
+[55/150] sample=S69 Started
+2026-12-09 22:32:04,874 - WARNING - Setting LLM: ChatLiteLLM
+[55/150] sample=S69 Execution failed | agent_execution_error
+[56/150] sample=S70 Started
+2026-12-09 22:33:24,922 - WARNING - Setting LLM: ChatLiteLLM
+[56/150] sample=S70 Execution failed | agent_execution_error
+[57/150] sample=S71 Started
+2026-12-09 22:33:53,949 - WARNING - Setting LLM: ChatLiteLLM
+[57/150] sample=S71 Execution failed | agent_execution_error
+[58/150] sample=S73 Started
+2026-12-09 22:34:20,099 - WARNING - Setting LLM: ChatLiteLLM
+[58/150] sample=S73 Execution completed | answered | Evaluation pending
+[59/150] sample=S74 Started
+2026-12-09 22:35:04,671 - WARNING - Setting LLM: ChatLiteLLM
+[59/150] sample=S74 Execution completed | answered | Evaluation pending
+[60/150] sample=S75 Started
+2026-12-09 22:35:16,728 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 22:36:02,061 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+2026-12-09 22:36:17,617 - WARNING - Relation output parsing failed (attempt 2): OutputParserException
+2026-12-09 22:36:33,239 - WARNING - Relation output parsing failed (attempt 3): OutputParserException
+2026-12-09 22:36:48,814 - WARNING - Relation output parsing failed (attempt 4): OutputParserException
+[60/150] sample=S75 Execution completed | answered | Evaluation pending
+[61/150] sample=S76 Started
+2026-12-09 22:37:12,721 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[61/150] sample=S76 Execution completed | answered | Evaluation pending
+[62/150] sample=S78 Started
+2026-12-09 22:38:20,280 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 22:39:49,442 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[62/150] sample=S78 Execution failed | agent_execution_error
+[63/150] sample=S79 Started
+2026-12-09 22:41:16,214 - WARNING - Setting LLM: ChatLiteLLM
+[63/150] sample=S79 Execution failed | agent_execution_error
+[64/150] sample=S80 Started
+2026-12-09 22:41:41,121 - WARNING - Setting LLM: ChatLiteLLM
+[64/150] sample=S80 Execution completed | answered | Evaluation pending
+[65/150] sample=S81 Started
+2026-12-09 22:42:14,854 - WARNING - Setting LLM: ChatLiteLLM
+[65/150] sample=S81 Execution completed | answered | Evaluation pending
+[66/150] sample=S82 Started
+2026-12-09 22:43:04,690 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 22:44:24,418 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[66/150] sample=S82 Execution failed | agent_execution_error
+[67/150] sample=S83 Started
+2026-12-09 22:44:47,417 - WARNING - Setting LLM: ChatLiteLLM
+[67/150] sample=S83 Execution failed | agent_execution_error
+[68/150] sample=S84 Started
+2026-12-09 22:45:18,677 - WARNING - Setting LLM: ChatLiteLLM
+[68/150] sample=S84 Execution completed | answered | Evaluation pending
+[69/150] sample=S85 Started
+2026-12-09 22:46:22,728 - WARNING - Setting LLM: ChatLiteLLM
+[69/150] sample=S85 Execution completed | answered | Evaluation pending
+[70/150] sample=S86 Started
+2026-12-09 22:47:00,538 - WARNING - Setting LLM: ChatLiteLLM
+[70/150] sample=S86 Execution completed | answered | Evaluation pending
+[71/150] sample=S87 Started
+2026-12-09 22:47:50,992 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 22:48:18,066 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[71/150] sample=S87 Execution failed | agent_execution_error
+[72/150] sample=S88 Started
+2026-12-09 22:48:50,447 - WARNING - Setting LLM: ChatLiteLLM
+[72/150] sample=S88 Execution failed | agent_execution_error
+[73/150] sample=S89 Started
+2026-12-09 22:49:21,717 - WARNING - Setting LLM: ChatLiteLLM
+[73/150] sample=S89 Execution failed | agent_execution_error
+[74/150] sample=S90 Started
+2026-12-09 22:49:37,628 - WARNING - Setting LLM: ChatLiteLLM
+[74/150] sample=S90 Execution completed | answered | Evaluation pending
+[75/150] sample=S91 Started
+2026-12-09 22:49:50,210 - WARNING - Setting LLM: ChatLiteLLM
+[75/150] sample=S91 Execution failed | agent_execution_error
+[76/150] sample=S92 Started
+2026-12-09 22:50:21,478 - WARNING - Setting LLM: ChatLiteLLM
+[76/150] sample=S92 Execution failed | agent_execution_error
+[77/150] sample=S93 Started
+2026-12-09 22:50:49,479 - WARNING - Setting LLM: ChatLiteLLM
+[77/150] sample=S93 Execution failed | agent_execution_error
+[78/150] sample=S94 Started
+2026-12-09 22:51:19,533 - WARNING - Setting LLM: ChatLiteLLM
+[78/150] sample=S94 Execution failed | agent_execution_error
+[79/150] sample=S95 Started
+2026-12-09 22:52:19,268 - WARNING - Setting LLM: ChatLiteLLM
+[79/150] sample=S95 Execution failed | agent_execution_error
+[80/150] sample=S96 Started
+2026-12-09 22:54:41,906 - WARNING - Setting LLM: ChatLiteLLM
+[80/150] sample=S96 Execution failed | agent_execution_error
+[81/150] sample=S98 Started
+2026-12-09 22:55:14,495 - WARNING - Setting LLM: ChatLiteLLM
+[81/150] sample=S98 Execution failed | agent_execution_error
+[82/150] sample=S99 Started
+2026-12-09 22:55:56,872 - WARNING - Setting LLM: ChatLiteLLM
+[82/150] sample=S99 Execution failed | agent_execution_error
+[83/150] sample=S102 Started
+2026-12-09 22:56:43,574 - WARNING - Setting LLM: ChatLiteLLM
+[83/150] sample=S102 Execution completed | answered | Evaluation pending
+[84/150] sample=S103 Started
+2026-12-09 22:56:56,489 - WARNING - Setting LLM: ChatLiteLLM
+[84/150] sample=S103 Execution completed | answered | Evaluation pending
+[85/150] sample=S105 Started
+2026-12-09 22:57:32,858 - WARNING - Setting LLM: ChatLiteLLM
+[85/150] sample=S105 Execution completed | answered | Evaluation pending
+[86/150] sample=S108 Started
+2026-12-09 22:58:01,632 - WARNING - Setting LLM: ChatLiteLLM
+[86/150] sample=S108 Execution completed | answered | Evaluation pending
+[87/150] sample=S109 Started
+2026-12-09 22:58:48,369 - WARNING - Setting LLM: ChatLiteLLM
+[87/150] sample=S109 Execution failed | agent_execution_error
+[88/150] sample=S110 Started
+2026-12-09 22:59:25,545 - WARNING - Setting LLM: ChatLiteLLM
+[88/150] sample=S110 Execution completed | answered | Evaluation pending
+[89/150] sample=S111 Started
+2026-12-09 23:00:20,228 - WARNING - Setting LLM: ChatLiteLLM
+[89/150] sample=S111 Execution completed | answered | Evaluation pending
+[90/150] sample=S112 Started
+2026-12-09 23:01:05,508 - WARNING - Setting LLM: ChatLiteLLM
+[90/150] sample=S112 Execution failed | agent_execution_error
+[91/150] sample=S114 Started
+2026-12-09 23:03:30,828 - WARNING - Setting LLM: ChatLiteLLM
+[91/150] sample=S114 Execution failed | agent_execution_error
+[92/150] sample=S116 Started
+2026-12-09 23:04:57,242 - WARNING - Setting LLM: ChatLiteLLM
+[92/150] sample=S116 Execution failed | agent_execution_error
+[93/150] sample=S118 Started
+2026-12-09 23:05:52,129 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 23:07:06,495 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[93/150] sample=S118 Execution failed | agent_execution_error
+[94/150] sample=S120 Started
+2026-12-09 23:07:33,110 - WARNING - Setting LLM: ChatLiteLLM
+[94/150] sample=S120 Execution completed | answered | Evaluation pending
+[95/150] sample=S121 Started
+2026-12-09 23:08:21,150 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 23:09:22,921 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+2026-12-09 23:09:38,627 - WARNING - Relation output parsing failed (attempt 2): OutputParserException
+2026-12-09 23:09:54,293 - WARNING - Relation output parsing failed (attempt 3): OutputParserException
+2026-12-09 23:10:34,641 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+2026-12-09 23:10:55,699 - WARNING - Relation output parsing failed (attempt 3): OutputParserException
+[95/150] sample=S121 Execution completed | answered | Evaluation pending
+[96/150] sample=S122 Started
+2026-12-09 23:11:20,370 - WARNING - Setting LLM: ChatLiteLLM
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+[96/150] sample=S122 Execution failed | agent_execution_error
+[97/150] sample=S125 Started
+2026-12-09 23:11:22,567 - WARNING - Setting LLM: ChatLiteLLM
+[97/150] sample=S125 Execution failed | agent_execution_error
+[98/150] sample=S126 Started
+2026-12-09 23:12:21,578 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[98/150] sample=S126 Execution failed | agent_execution_error
+[99/150] sample=S127 Started
+2026-12-09 23:13:36,291 - WARNING - Setting LLM: ChatLiteLLM
+[99/150] sample=S127 Execution completed | answered | Evaluation pending
+[100/150] sample=S128 Started
+2026-12-09 23:13:46,799 - WARNING - Setting LLM: ChatLiteLLM
+[100/150] sample=S128 Execution failed | agent_execution_error
+[101/150] sample=S129 Started
+2026-12-09 23:14:49,330 - WARNING - Setting LLM: ChatLiteLLM
+[101/150] sample=S129 Execution failed | agent_execution_error
+[102/150] sample=S130 Started
+2026-12-09 23:15:35,131 - WARNING - Setting LLM: ChatLiteLLM
+[102/150] sample=S130 Execution failed | agent_execution_error
+[103/150] sample=S132 Started
+2026-12-09 23:16:24,541 - WARNING - Setting LLM: ChatLiteLLM
+[103/150] sample=S132 Execution completed | answered | Evaluation pending
+[104/150] sample=S133 Started
+2026-12-09 23:16:53,121 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 23:17:52,505 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[104/150] sample=S133 Execution failed | agent_execution_error
+[105/150] sample=S134 Started
+2026-12-09 23:18:17,351 - WARNING - Setting LLM: ChatLiteLLM
+[105/150] sample=S134 Execution completed | answered | Evaluation pending
+[106/150] sample=S136 Started
+2026-12-09 23:18:49,045 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 23:20:16,153 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+2026-12-09 23:20:48,080 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[106/150] sample=S136 Execution failed | agent_execution_error
+[107/150] sample=S138 Started
+2026-12-09 23:21:13,551 - WARNING - Setting LLM: ChatLiteLLM
+[107/150] sample=S138 Execution failed | agent_execution_error
+[108/150] sample=S139 Started
+2026-12-09 23:22:17,537 - WARNING - Setting LLM: ChatLiteLLM
+[108/150] sample=S139 Execution failed | agent_execution_error
+[109/150] sample=S140 Started
+2026-12-09 23:23:32,908 - WARNING - Setting LLM: ChatLiteLLM
+[109/150] sample=S140 Execution completed | answered | Evaluation pending
+[110/150] sample=S142 Started
+2026-12-09 23:24:00,507 - WARNING - Setting LLM: ChatLiteLLM
+[110/150] sample=S142 Execution failed | agent_execution_error
+[111/150] sample=S143 Started
+2026-12-09 23:24:32,157 - WARNING - Setting LLM: ChatLiteLLM
+[111/150] sample=S143 Execution failed | agent_execution_error
+[112/150] sample=S144 Started
+2026-12-09 23:25:35,175 - WARNING - Setting LLM: ChatLiteLLM
+[112/150] sample=S144 Execution completed | answered | Evaluation pending
+[113/150] sample=S145 Started
+2026-12-09 23:26:42,510 - WARNING - Setting LLM: ChatLiteLLM
+[113/150] sample=S145 Execution completed | answered | Evaluation pending
+[114/150] sample=S147 Started
+2026-12-09 23:26:57,207 - WARNING - Setting LLM: ChatLiteLLM
+[114/150] sample=S147 Execution completed | answered | Evaluation pending
+[115/150] sample=S148 Started
+2026-12-09 23:27:13,681 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-09 23:29:58,313 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[115/150] sample=S148 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[116/150] sample=S150 Started
+2026-12-09 23:30:11,975 - WARNING - Setting LLM: ChatLiteLLM
+[116/150] sample=S150 Execution completed | answered | Evaluation pending
+[117/150] sample=S151 Started
+2026-12-09 23:31:22,367 - WARNING - Setting LLM: ChatLiteLLM
+[117/150] sample=S151 Execution completed | answered | Evaluation pending
+[118/150] sample=S153 Started
+2026-12-09 23:31:33,274 - WARNING - Setting LLM: ChatLiteLLM
+[118/150] sample=S153 Execution failed | agent_execution_error
+[119/150] sample=S154 Started
+2026-12-09 23:31:57,334 - WARNING - Setting LLM: ChatLiteLLM
+[119/150] sample=S154 Execution completed | answered | Evaluation pending
+[120/150] sample=S155 Started
+2026-12-09 23:32:24,910 - WARNING - Setting LLM: ChatLiteLLM
+[120/150] sample=S155 Execution failed | agent_execution_error
+[121/150] sample=S156 Started
+2026-12-09 23:32:49,571 - WARNING - Setting LLM: ChatLiteLLM
+[121/150] sample=S156 Execution failed | agent_execution_error
+[122/150] sample=S157 Started
+2026-12-09 23:33:29,083 - WARNING - Setting LLM: ChatLiteLLM
+[122/150] sample=S157 Execution completed | answered | Evaluation pending
+[123/150] sample=S159 Started
+2026-12-09 23:34:11,782 - WARNING - Setting LLM: ChatLiteLLM
+[123/150] sample=S159 Execution failed | agent_execution_error
+[124/150] sample=S160 Started
+2026-12-09 23:34:47,944 - WARNING - Setting LLM: ChatLiteLLM
+[124/150] sample=S160 Execution completed | answered | Evaluation pending
+[125/150] sample=S161 Started
+2026-12-09 23:35:17,154 - WARNING - Setting LLM: ChatLiteLLM
+[125/150] sample=S161 Execution completed | answered | Evaluation pending
+[126/150] sample=S162 Started
+2026-12-09 23:35:27,877 - WARNING - Setting LLM: ChatLiteLLM
+[126/150] sample=S162 Execution completed | answered | Evaluation pending
+[127/150] sample=S163 Started
+2026-12-09 23:35:40,176 - WARNING - Setting LLM: ChatLiteLLM
+[127/150] sample=S163 Execution completed | answered | Evaluation pending
+[128/150] sample=S164 Started
+2026-12-09 23:36:11,698 - WARNING - Setting LLM: ChatLiteLLM
+[128/150] sample=S164 Execution failed | agent_execution_error
+[129/150] sample=S166 Started
+2026-12-09 23:36:38,320 - WARNING - Setting LLM: ChatLiteLLM
+[129/150] sample=S166 Execution failed | agent_execution_error
+[130/150] sample=S167 Started
+2026-12-09 23:37:15,903 - WARNING - Setting LLM: ChatLiteLLM
+[130/150] sample=S167 Execution failed | agent_execution_error
+[131/150] sample=S168 Started
+2026-12-09 23:37:58,038 - WARNING - Setting LLM: ChatLiteLLM
+[131/150] sample=S168 Execution completed | answered | Evaluation pending
+[132/150] sample=S169 Started
+2026-12-09 23:38:30,528 - WARNING - Setting LLM: ChatLiteLLM
+[132/150] sample=S169 Execution failed | agent_execution_error
+[133/150] sample=S170 Started
+2026-12-09 23:39:16,475 - WARNING - Setting LLM: ChatLiteLLM
+[133/150] sample=S170 Execution failed | agent_execution_error
+[134/150] sample=S171 Started
+2026-12-09 23:39:48,917 - WARNING - Setting LLM: ChatLiteLLM
+[134/150] sample=S171 Execution completed | answered | Evaluation pending
+[135/150] sample=S172 Started
+2026-12-09 23:40:26,031 - WARNING - Setting LLM: ChatLiteLLM
+[135/150] sample=S172 Execution completed | answered | Evaluation pending
+[136/150] sample=S174 Started
+2026-12-09 23:40:43,490 - WARNING - Setting LLM: ChatLiteLLM
+[136/150] sample=S174 Execution completed | answered | Evaluation pending
+[137/150] sample=S177 Started
+2026-12-09 23:41:26,982 - WARNING - Setting LLM: ChatLiteLLM
+[137/150] sample=S177 Execution failed | agent_execution_error
+[138/150] sample=S178 Started
+2026-12-09 23:41:55,357 - WARNING - Setting LLM: ChatLiteLLM
+[138/150] sample=S178 Execution completed | answered | Evaluation pending
+[139/150] sample=S179 Started
+2026-12-09 23:42:06,305 - WARNING - Setting LLM: ChatLiteLLM
+[139/150] sample=S179 Execution failed | agent_execution_error
+[140/150] sample=S180 Started
+2026-12-09 23:42:40,348 - WARNING - Setting LLM: ChatLiteLLM
+[140/150] sample=S180 Execution completed | answered | Evaluation pending
+[141/150] sample=S181 Started
+2026-12-09 23:42:54,202 - WARNING - Setting LLM: ChatLiteLLM
+[141/150] sample=S181 Execution completed | answered | Evaluation pending
+[142/150] sample=S182 Started
+2026-12-09 23:43:17,008 - WARNING - Setting LLM: ChatLiteLLM
+[142/150] sample=S182 Execution failed | agent_execution_error
+[143/150] sample=S184 Started
+2026-12-09 23:44:01,943 - WARNING - Setting LLM: ChatLiteLLM
+[143/150] sample=S184 Execution completed | answered | Evaluation pending
+[144/150] sample=S186 Started
+2026-12-09 23:44:11,854 - WARNING - Setting LLM: ChatLiteLLM
+[144/150] sample=S186 Execution completed | answered | Evaluation pending
+[145/150] sample=S189 Started
+2026-12-09 23:45:01,144 - WARNING - Setting LLM: ChatLiteLLM
+[145/150] sample=S189 Execution failed | agent_execution_error
+[146/150] sample=S190 Started
+2026-12-09 23:45:46,200 - WARNING - Setting LLM: ChatLiteLLM
+[146/150] sample=S190 Execution completed | answered | Evaluation pending
+[147/150] sample=S191 Started
+2026-12-09 23:46:11,480 - WARNING - Setting LLM: ChatLiteLLM
+[147/150] sample=S191 Execution completed | answered | Evaluation pending
+[148/150] sample=S194 Started
+2026-12-09 23:46:39,733 - WARNING - Setting LLM: ChatLiteLLM
+[148/150] sample=S194 Execution completed | answered | Evaluation pending
+[149/150] sample=S196 Started
+2026-12-09 23:48:53,863 - WARNING - Setting LLM: ChatLiteLLM
+[149/150] sample=S196 Execution failed | agent_execution_error
+[150/150] sample=S199 Started
+2026-12-09 23:49:24,320 - WARNING - Setting LLM: ChatLiteLLM
+[150/150] sample=S199 Execution completed | answered | Evaluation pending
+2026-12-09 23:49:34,074 - ERROR - Item 0 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 1 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 7 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 10 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 11 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 14 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 15 failed: ARK v1 execution failed: OutputParserException: Failed to parse FinalAnswerYesNo from completion {"ambigoutyOfRequest": false, "justification": "Toyoharu Tsutsui's alma mater is Harvard University, founded in 1636. Newfoundland and Labrador was established as a province on"}. Got: 1 validation error for FinalAnswerYesNo
+answer
+  Field required [type=missing, input_value={'ambigoutyOfRequest': Fa...ished as a province on"}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 16 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 17 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 18 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 19 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 20 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 26 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 27 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 28 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 29 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 30 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 33 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 35 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 36 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 37 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 38 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 39 failed: ARK v1 execution failed: OutputParserException: Failed to parse FinalAnswerYesNo from completion {"ambigoutyOfRequest": false, "justification": "Nizam-ud-din Auliya was a citizen of India who lived approximately from 1236 to 1325 CE. The Court of Cassation is a French judicial institution established around 1804 during the Napoleonic era. Since Nizam-ud-din Auliya died nearly seven centuries before the court existed, and he was not a citizen of France, it is historically impossible for him to have served."}. Got: 1 validation error for FinalAnswerYesNo
+answer
+  Field required [type=missing, input_value={'ambigoutyOfRequest': Fa...or him to have served.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 40 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 41 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 42 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 43 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 46 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,074 - ERROR - Item 47 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 48 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 49 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 50 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 52 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 54 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 55 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 56 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 61 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 62 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 65 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 66 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 70 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 71 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 72 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 74 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 75 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 76 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 77 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 78 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 79 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 80 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 81 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 86 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 89 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 90 failed: ARK v1 execution failed: OutputParserException: Failed to parse FinalAnswerYesNo from completion {"ambigoutyOfRequest": false, "justification": "Based on Reasoning Steps 1-4, Samender Juginisov is identified as a basketball player specializing as a small forward. Basketball is a physically demanding sport requiring explosive movements such as jumping and cutting, which rely heavily on healthy tendons. While the Knowledge Graph does not contain specific medical records regarding his injury history or tendonitis diagnosis, general knowledge indicates that tendonitis would seriously impair the physical capabilities required for a basketball player to perform their job effectively. Therefore, even without explicit KG data on past injuries, the nature of his occupation necessitates tendon health."}. Got: 1 validation error for FinalAnswerYesNo
+answer
+  Field required [type=missing, input_value={'ambigoutyOfRequest': Fa...sitates tendon health.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 91 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 92 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 95 failed: ARK v1 execution failed: InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Connection error.
+2026-12-09 23:49:34,075 - ERROR - Item 96 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 97 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 99 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 100 failed: ARK v1 execution failed: OutputParserException: Failed to parse FinalAnswerYesNo from completion {}. Got: 3 validation errors for FinalAnswerYesNo
+ambigoutyOfRequest
+  Field required [type=missing, input_value={}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+justification
+  Field required [type=missing, input_value={}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+answer
+  Field required [type=missing, input_value={}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 101 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 103 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 105 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 106 failed: ARK v1 execution failed: OutputParserException: Failed to parse FinalAnswerYesNo from completion {"ambigoutyOfRequest": false, "justification": "The retrieved information indicates that the AK-47 participated in conflicts beginning from the 1950s ("}. Got: 1 validation error for FinalAnswerYesNo
+answer
+  Field required [type=missing, input_value={'ambigoutyOfRequest': Fa...nning from the 1950s ('}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 107 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 109 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 110 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 117 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 119 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 120 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 122 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 127 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 128 failed: ARK v1 execution failed: OutputParserException: Failed to parse FinalAnswerYesNo from completion {"ambigoutyOfRequest": true, "justification": "Based on Reasoning Step 1, we identified David Fenimore Anderson's occupations as 'mathematician' and 'professor of mathematics'. However, the knowledge graph does not contain metadata regarding general educational requirements for these occupations. While exploring his personal"}. Got: 1 validation error for FinalAnswerYesNo
+answer
+  Field required [type=missing, input_value={'ambigoutyOfRequest': Tr...exploring his personal"}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 129 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 131 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 132 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 136 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 138 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 141 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 144 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-09 23:49:34,075 - ERROR - Item 148 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Individual Results: Hidden (68 items)
+💡 Set include_item_results=True to view them
+
+──────────────────────────────────────────────────
+🧪 Experiment: ark_v1_1-qwen3.5:9b-crlt-test-bool_em-150items
+📋 Run name: ark_v1_1-qwen3.5:9b-crlt-test-bool_em-150items - 2026-12-09T20:43:19.198344Z - crlt test experiment (full_split) with 150 selected items and Boolean exact-match and end-to-end accuracy evaluation.
+68 items
+Evaluations:
+  • boolean_exact_match
+
+Average Scores:
+  • boolean_exact_match: 0.956
+
+Run Evaluations:
+  • EM_planned_count: 150.000
+  • EM_completed_count: 68.000
+  • EM_execution_failed_count: 82.000
+  • EM_scored_count: 68.000
+  • EM_correct_count: 65.000
+  • EM_abstained_count: 2.000
+    💭 {"termination_reason_counts": {"model_stop": 1, "exploration_limit": 1}}
+  • EM_assessment_complete: 1.000
+    💭 {"issues": []}
+  • end_to_end_accuracy: 0.433
+    💭 Correct answers / all planned items. Classified execution failures count as unsuccessful attempts. 
+  • EM_execution_failure_rate: 0.547
+
+🔗 Dataset Run:
+   http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmwdabkr6007krm7tdcd7ih5u/runs/9a1ea5f450adbd00
+Dataset run ID: 9a1ea5f450adbd00
+Dataset run URL: http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmwdabkr6007krm7tdcd7ih5u/runs/9a1ea5f450adbd00
+Run record: /Users/chriswkh/KG_Agent/results/experiments/test/20261209-214318_ark_v1_1-qwen3.5_9b-crlt-test-bool_em-150items.json
