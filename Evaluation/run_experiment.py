@@ -35,20 +35,20 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 # ======================================================================
 
 # Choose the Agent
-AGENT_VERSION = "ark_v1_1" # "ark_v1" (CRLT only), "ark_v1_1", "ark_v2"
+AGENT_VERSION = "ark_v2" # "ark_v1" (CRLT only), "ark_v1_1", "ark_v2"
 
 # Choose the dataset
 DATASET_TYPE = "gtsqa" # "gtsqa", "gtsqa_ua" or "crlt"
 
 # Choose the split. Sample IDs and the Langfuse dataset name come from
 # Dataset/splits/<dataset>_splits.json, so development and test never mix.
-SPLIT = "development" # "development" or "test"
+SPLIT = "test" # "development" or "test"
 
 # None runs the whole split in manifest order.
 # A tuple runs only these samples, in this order; every ID must belong to SPLIT.
 # GTSQA IDs are integers (e.g. 13311), GTSQA_UA IDs are strings
 # (e.g. "13311-original", "13311-ua-01"), CRLT IDs are strings (e.g. "S2").
-SAMPLE_IDS = (14105, 35550)
+SAMPLE_IDS = None
 
 # Allow creation of missing datasets and items.
 SYNC_MISSING_ITEMS = True

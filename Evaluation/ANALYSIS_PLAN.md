@@ -1,6 +1,7 @@
 # Analysis Plan: Held-out Test Set
 
-Code version: tag `test-freeze` (commit 0b07b4c)
+Code version: tag `test-freeze` (commit 0b07b4c) for the Qwen runs; tag `test-cloud` for the DeepSeek runs.
+`test-cloud` only adds a separate client branch for the cloud model; the code path of the local models is unchanged.
 
 ## 1. Role of the Datasets
 
@@ -46,7 +47,7 @@ Answer Correctness, Graph Grounding and Refusal.
 |---|---|---|
 | S1 | Ablation: ARK-V2 h1d0 vs h0d0, qwen3.8:27b, all three datasets | primary metrics of each dataset |
 | S2 | CR-LT-KGQA: ARK-V2 h1d0 vs ARK-V1.1, qwen3.8:27b | Boolean EM |
-| S3 | Cross-model: ARK-V2 h1d0 vs ARK-V1.1 on qwen3.5:9b and on a cloud model, all three datasets | primary metrics of each dataset |
+| S3 | Cross-model: ARK-V2 h1d0 vs ARK-V1.1 on qwen3.5:9b and on DeepSeek-V4.1-Flash-1214, all three datasets | primary metrics of each dataset |
 
 The primary metrics of each dataset are Entity EM and Graph Evidence Coverage for GTSQA,
 Decision Accuracy for GTSQA-UA and Boolean EM for CR-LT-KGQA.
@@ -54,7 +55,9 @@ Decision Accuracy for GTSQA-UA and Boolean EM for CR-LT-KGQA.
 S3 examines whether the direction and size of the difference between ARK-V2 and ARK-V1.1 are consistent
 across backbone models; it does not compare the absolute performance of the models. In the cross-model
 summary table, the qwen3.8:27b row uses the seed 42 results, so that every row is a single run with the
-same seed; the seed 43 results are given in parentheses.
+same seed; the seed 43 results are given in parentheses. The difference between ARK-V2 and ARK-V1.1 is
+considered consistent across models if it has the same direction on each backbone; significance on each
+backbone is not required (see 5.2).
 
 ### 2.3 Consistency Check
 
@@ -89,14 +92,17 @@ Settings (identical for all runs, agents and models):
   recommendation for thinking mode (1.0 / 0.95), slightly lower to reduce randomness in the multi-step
   loop; low temperature / greedy decoding is discouraged for thinking models.
 - Seed: reproducibility only (best-effort), not a controlled factor across models.
-- Thinking: enabled (server default; qwen3.8:27b level "medium", qwen3.5:9b on/off only).
+- Thinking: enabled, at each provider's default level: qwen3.8:27b "medium" (server default), qwen3.5:9b
+  on/off only, DeepSeek-V4.1-Flash reasoning effort "high" (default of DeepSeek's API). The developer's
+  benchmark results use the maximum effort; it is not adopted, so that all backbones are treated alike and
+  stay within the shared per-call output limits.
 - Serving defaults: top_k and presence_penalty are not set; the server defaults equal the model-card
   recommendations: top_k 20 (both models), presence_penalty 0 (qwen3.8:27b) / 1.5 (qwen3.5:9b).
   Reason: model-specific tuning options; tuning them is out of scope. Source: server parameter report,
   2026-11-30 (LiteLLM 1.99.1, Ollama 0.40.8).
-- Cloud model: the parameters the API actually accepts are recorded (see 3.2).
+- Cloud model: provider, parameters sent and the parameters the provider supports are recorded (see 3.2).
 - Limitation: identical nominal parameters do not imply identical effective sampling across models;
-  the thinking level differs between the two Qwen models.
+  the thinking level differs between the models.
 
 ### 3.1 qwen3.8:27b
 
@@ -113,10 +119,29 @@ run once.
 
 ### 3.2 Other Models
 
-qwen3.5:9b and one cloud model (to be added once selected): ARK-V1.1 and ARK-V2 h1d0, one run on each of
-the three datasets, seed 42 (for S3). Reason: run time and the cost of calling the cloud model.
-For the cloud model, the parameters actually accepted (e.g. whether seed and top_k take effect) are
-recorded; if the API does not support a seed, this is reported.
+qwen3.5:9b and DeepSeek-V4.1-Flash-1214: ARK-V1.1 and ARK-V2 h1d0, one run on each of the three datasets,
+seed 42 (for S3). Reason: run time and the cost of calling the cloud model.
+
+Cloud model: DeepSeek-V4.1-Flash-1214 (pinned snapshot, open weights under the MIT licence), called through
+OpenRouter with the LiteLLM client, i.e. the same structured-output path (`response_format` with a strict
+JSON schema) as the local models.
+
+- Provider: DeepInfra (fp8) only, without fallback to other providers, and only if the endpoint supports
+  every request parameter. Reason: DeepSeek's own API accepts a JSON schema but does not enforce it (it only
+  guarantees valid JSON); in a test on two development questions, the model sometimes wrapped its answer in
+  the structure of the schema, the parsed value was empty and the agent abstained. DeepInfra applies
+  schema-constrained decoding, as the local serving does (LiteLLM forwards the schema to Ollama, which uses
+  grammar-constrained decoding; confirmed by the supervisor), so all backbones receive the same
+  structured-output guarantee. That the requests were served by DeepInfra was confirmed in the OpenRouter
+  log (supervisor, 2026-12-17).
+- Parameters sent: temperature 0.9, top_p 0.9, seed 42 (all listed as supported by the endpoint, OpenRouter
+  endpoints API, 2026-12-16), reasoning effort "high", the same per-call output limits as for the local
+  models. Whether the provider applies temperature, top_p and seed exactly as specified cannot be verified
+  from the responses.
+- The numeric effort to which "high" corresponds on this provider is not documented; the number of
+  reasoning tokens per call is reported instead.
+- Before the test runs, the setup was checked on the GTSQA development set (ARK-V2 h1d0, 38 items) for
+  format errors and cost; the configuration was not tuned on these results.
 
 ### 3.3 Seeds
 
@@ -132,7 +157,8 @@ Following the rules of Chapter 3 (Evaluation Pipeline):
   scored according to the rules of each metric (Entity EM, Boolean EM, Decision Accuracy and Graph Evidence
   Coverage are 0).
 - **Errors unrelated to the agent** (LLM service errors such as a failed connection or an unavailable
-  service; pipeline errors): the affected item is rerun once with the frozen code version and scored on the
+  service, including errors returned by OpenRouter or the cloud provider, e.g. HTTP 402 insufficient
+  credits, 429 rate limit, 5xx or no available endpoint; pipeline errors): the affected item is rerun once with the frozen code version and scored on the
   result of the rerun; if the rerun fails again, the item counts as an execution failure.
 - In the local run records, every failure has `error_type` = `agent_execution_error`, including connection
   errors. Following Chapter 3, the class of a failure is therefore determined from `error_message`.
@@ -151,6 +177,7 @@ Items requiring a rerun, identified from `error_message`
   - ARK-V1.1, GTSQA (20261210-214509): 40461
   - ARK-V1.1, GTSQA-UA (20261211-120237): 40459-ua-01
     (the rerun failed with an OutputParserException and counts as an execution failure)
+- DeepSeek-V4.1-Flash-1214, seed 42: to be added after the runs.
 
 Each rerun sets `SAMPLE_IDS` in `run_experiment.py` to the affected items, uses the configuration of the
 original run and is stored as a separate run record; the analysis replaces the affected items by sample ID.
@@ -256,6 +283,11 @@ All tests compare two systems A and B run with the same seed on the same set of 
   failures are excluded from the statistics of calls and tokens.
 - Reported: the coverage of each run (items with a complete trace / planned items), the mean and median
   of the number of calls and of the tokens, and the mean run time per item.
+- Output limit: the number of LLM calls that reached the per-call output limit (reasoning and answer
+  nodes: 3000 tokens; other nodes: 2000 tokens) is reported for each run, because reasoning tokens count
+  towards the limit and its effect differs between backbones.
+- Cloud model: input tokens include cached input tokens (reported separately), output tokens include
+  reasoning tokens; the cost in USD is computed from the provider's price list at the time of the runs.
 - Cost is only described, not tested. Run time depends on server load, and the configurations were run at
   different times, so it serves only as a reference.
 
