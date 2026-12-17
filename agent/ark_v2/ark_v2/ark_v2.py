@@ -950,6 +950,9 @@ class ARK_V2(Agent):
             elif random_seed is not None:
                 llm_kwargs["seed"] = random_seed
 
+            if "reasoning_effort" in llm_config:
+                llm_kwargs["reasoning_effort"] = llm_config["reasoning_effort"]
+
             llm_object = get_llm(**llm_kwargs)
             self.llm = llm_object
 

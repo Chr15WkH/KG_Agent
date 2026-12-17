@@ -37,6 +37,28 @@ ENV_FILE = PROJECT_ROOT / ".env"
 OUTPUT_DIR = PROJECT_ROOT / "results" / "costs"
 LOG_TIME = re.compile(r"^(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}),(\d{3}) - ")
 STARTED = re.compile(r"\] sample=(\S+) Started")
+
+
+def input_tokens(usage):
+    """
+    Input tokens of one call. Langfuse may split them by caching (input, input_cache_read,
+    input_cache_creation; e.g. OpenAI models through OpenRouter); all parts are added up.
+    """
+    return sum(v for k, v in (usage or {}).items() if k == "input" or k.startswith("input_"))
+
+
+def output_tokens(usage):
+    """
+    Output tokens of one call, reasoning included. Langfuse may report reasoning tokens separately
+    (output, output_reasoning; e.g. OpenAI models through OpenRouter); all parts are added up.
+    """
+    return sum(v for k, v in (usage or {}).items() if k == "output" or k.startswith("output_"))
+
+
+def usage_matches_total(usage):
+    """True if input and output parts add up to the reported total (or no total is reported)."""
+    usage = usage or {}
+    return "total" not in usage or input_tokens(usage) + output_tokens(usage) == usage["total"]
 # An export failure within this many seconds after an item started may also have lost spans of the
 # previous item, because spans are exported in batches.
 PREVIOUS_ITEM_WINDOW_S = 15
@@ -231,17 +253,19 @@ def extract_run(api, mapper, entry, split, manifest_ids, diagnostics):
             for o in generations:
                 in_reasoning = in_reasoning_node(o, by_id)
                 limit = reasoning_limit if in_reasoning else DEFAULT_OUTPUT_LIMIT
-                if (o.usage_details or {}).get("output", 0) >= limit:
+                if output_tokens(o.usage_details) >= limit:
                     at_limit += 1
                     at_limit_reasoning += in_reasoning
             usage_keys = Counter(k for o in generations for k in (o.usage_details or {}))
+            diagnostics["usage_total_mismatch"] += sum(not usage_matches_total(o.usage_details)
+                                                       for o in generations)
             row.update({
                 "trace_id": item.trace_id,
                 "observations": len(obs),
                 "llm_calls": len(generations),
-                "input_tokens": sum((o.usage_details or {}).get("input", 0) for o in generations),
-                "output_tokens": sum((o.usage_details or {}).get("output", 0) for o in generations),
-                "max_call_output_tokens": max(((o.usage_details or {}).get("output", 0) for o in generations),
+                "input_tokens": sum(input_tokens(o.usage_details) for o in generations),
+                "output_tokens": sum(output_tokens(o.usage_details) for o in generations),
+                "max_call_output_tokens": max((output_tokens(o.usage_details) for o in generations),
                                               default=0),
                 "calls_at_limit": at_limit,
                 "calls_at_limit_reasoning": at_limit_reasoning,
@@ -283,7 +307,10 @@ def write_diagnostics(path, split, reports, rows, diagnostics):
                        f"{s['duplicates'] or ''} | {s['unmapped'] or ''} | {' '.join(s['export_flags'])} |")
         for note in report["notes"]:
             out.append(f"\nNote: {note}")
-    out += ["", "## Usage keys of GENERATION observations", "", json.dumps(dict(diagnostics["usage_keys"])), ""]
+    out += ["", "## Usage keys of GENERATION observations", "", json.dumps(dict(diagnostics["usage_keys"])), "",
+            "Input tokens = sum of input and input_* keys; output tokens = sum of output and output_* keys "
+            "(reasoning included). Calls whose parts do not add up to the reported total: "
+            f"{diagnostics['usage_total_mismatch']}.", ""]
     for kind in ("generation_names", "span_names"):
         out += [f"## Names of {kind.replace('_names', '')} observations by system", ""]
         for system, names in diagnostics[kind].items():
@@ -345,7 +372,7 @@ def main():
     mapper = SampleMapper(api)
 
     manifests = {dataset: load_manifest_ids(dataset, args.split) for dataset in DATASETS}
-    diagnostics = {"usage_keys": Counter(), "generation_names": defaultdict(Counter),
+    diagnostics = {"usage_keys": Counter(), "usage_total_mismatch": 0, "generation_names": defaultdict(Counter),
                    "span_names": defaultdict(Counter)}
     all_rows, reports = [], []
     try:

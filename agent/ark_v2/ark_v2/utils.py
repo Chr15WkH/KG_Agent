@@ -41,6 +41,20 @@ OPEN_ROUTER_EXTRA_BODY = {
     },
 }
 
+# Reasoning models called through OpenRouter with the LiteLLM client, so requests and
+# structured output take the same path as the LiteLLM models above. Per model, the
+# OpenRouter provider routing: served only by the given provider, without fallback to
+# other providers, and only if it supports every request parameter (e.g. json_schema).
+# DeepSeek's own API does not enforce JSON schemas, so the requests go to a provider that
+# applies schema-constrained decoding, as the local serving of the LiteLLM models does.
+OPENROUTER_LITELLM_MODELS = {
+    "deepseek/deepseek-v4.1-flash-1214": {
+        "order": ["deepinfra/fp8"],
+        "allow_fallbacks": False,
+        "require_parameters": True,
+    },
+}
+
 def get_llm(
     name: str = "qwq:latest",
     temperature: float = 0.1,
@@ -48,6 +62,7 @@ def get_llm(
     min_p: float = 0.0,
     top_k: int = 40,
     seed: int = 42,
+    reasoning_effort: str | None = None,
 ):
     if name in OPENAI_MODELS:
         if not os.environ.get("OPENAI_API_KEY"):
@@ -98,6 +113,40 @@ def get_llm(
             request_timeout=90,
             max_retries=1,
         )
+    elif name in OPENROUTER_LITELLM_MODELS:
+        api_key = os.getenv("OPENROUTER_API_KEY")
+        if not api_key:
+            raise ValueError(
+                "Missing OPENROUTER_API_KEY. "
+                "Set it in KG_Agent/.env or your environment."
+            )
+        if reasoning_effort is None:
+            raise ValueError(
+                f"Model '{name}' needs an explicit reasoning_effort "
+                "(e.g. none, low, high or max)."
+            )
+        return ChatLiteLLM(
+            model=f"openrouter/{name}",
+            api_base=os.getenv("OPENROUTER_API_BASE", "https://openrouter.ai/api/v1"),
+            api_key=api_key,
+            temperature=temperature,  # Set temperature
+            model_kwargs={
+                "top_p": top_p,  # Set TopP
+                "seed": seed,  # Set seed
+                # Disable the OpenAI client's internal retries inside litellm (default 2).
+                "max_retries": 0,
+                # Reasoning effort and provider routing go into the request body directly,
+                # because LiteLLM may drop reasoning_effort for models missing from its model list.
+                "extra_body": {
+                    "reasoning": {"effort": reasoning_effort},
+                    "provider": OPENROUTER_LITELLM_MODELS[name],
+                },
+            },
+            max_tokens=2000,
+            # Fail a hanging request instead of waiting for the LiteLLM default.
+            request_timeout=90,
+            max_retries=1,
+        )
     elif name in OPEN_ROUTER_MODELS:
         if not os.environ.get("OPENROUTER_API_KEY"):
             os.environ["OPENROUTER_API_KEY"] = getpass.getpass(
@@ -126,7 +175,7 @@ def get_llm(
     else:
         raise ValueError(
             f"Model '{name}' is not supported. "
-            f"Supported models are: {LITELLM_MODELS + OPEN_ROUTER_MODELS}"
+            f"Supported models are: {LITELLM_MODELS + list(OPENROUTER_LITELLM_MODELS) + OPEN_ROUTER_MODELS}"
         )
 
 

@@ -35,10 +35,10 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 # ======================================================================
 
 # Choose the Agent
-AGENT_VERSION = "ark_v1" # "ark_v1" (CRLT only), "ark_v1_1", "ark_v2"
+AGENT_VERSION = "ark_v1_1" # "ark_v1" (CRLT only), "ark_v1_1", "ark_v2"
 
 # Choose the dataset
-DATASET_TYPE = "crlt" # "gtsqa", "gtsqa_ua" or "crlt"
+DATASET_TYPE = "gtsqa" # "gtsqa", "gtsqa_ua" or "crlt"
 
 # Choose the split. Sample IDs and the Langfuse dataset name come from
 # Dataset/splits/<dataset>_splits.json, so development and test never mix.
@@ -48,7 +48,7 @@ SPLIT = "development" # "development" or "test"
 # A tuple runs only these samples, in this order; every ID must belong to SPLIT.
 # GTSQA IDs are integers (e.g. 13311), GTSQA_UA IDs are strings
 # (e.g. "13311-original", "13311-ua-01"), CRLT IDs are strings (e.g. "S2").
-SAMPLE_IDS = None
+SAMPLE_IDS = (14105, 35550)
 
 # Allow creation of missing datasets and items.
 SYNC_MISSING_ITEMS = True
@@ -63,6 +63,26 @@ RESULTS_DIR = PROJECT_ROOT / "results" / "experiments" / SPLIT
 # Print detailed Agent messages when debugging.
 AGENT_VERBOSE = False
 
+# LLM settings: choose one of them in AGENT_CONFIG["llm"] below.
+
+# Local models on the IFL LiteLLM server.
+LLM_LOCAL = {
+    "model": "qwen3.5:9b",  # "qwen3.8:27b" or "qwen3.5:9b"
+    "temperature": 0.9,
+    "top_p": 0.9,
+    "seed": 42,
+}
+
+# Cloud model on OpenRouter, called through the LiteLLM client and served only by the provider
+# set in the agent's utils.py (one with schema-constrained decoding); same sampling settings as the local models.
+LLM_CLOUD = {
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "reasoning_effort": "high",  # "none" (thinking off), "low", "high" or "max"
+    "temperature": 0.9,
+    "top_p": 0.9,
+    "seed": 42,
+}
+
 AGENT_CONFIG = {
     "complete_answer_qids": DATASET_TYPE == "gtsqa",
     # ARK v2 only: show known entities and their common neighbours in Step 2.1.
@@ -72,13 +92,7 @@ AGENT_CONFIG = {
     "request_decomposition": False,
     # ARK v2 only: output token limit of the reasoning and answer generation nodes (other nodes keep the LLM default).
     "reasoning_max_tokens": 3000,
-    "llm": {
-        # "model": "deepseek/deepseek-chat", # "deepseek/deepseek-chat" for openrouter, "qwen3.5:9b" and "qwen3.8:2.7b" for litellm
-        "model": "qwen3.8:27b", # "deepseek/deepseek-chat" and "qwen/qwen3.8-27b" for openrouter, "qwen3.5:9b" and "qwen3.8:27b" for litellm
-        "temperature": 0.9,
-        "top_p": 0.9,
-        "seed": 42,
-    },
+    "llm": LLM_CLOUD,  # LLM_LOCAL or LLM_CLOUD
 }
 
 
@@ -199,7 +213,7 @@ def main() -> None:
     # The log is line buffered, so it is complete up to the last line even if the run stops early;
     # the streams are not restored because the process ends with main().
     started_at = datetime.now()
-    file_stem = f"{started_at:%Y%m%d-%H%M%S}_{experiment_name.replace(':', '_')}"
+    file_stem = f"{started_at:%Y%m%d-%H%M%S}_{experiment_name.replace(':', '_').replace('/', '_')}"
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
     log_file = open(RESULTS_DIR / f"{file_stem}.log", "w", encoding="utf-8", buffering=1)
     sys.stdout = _Tee(sys.stdout, log_file)
