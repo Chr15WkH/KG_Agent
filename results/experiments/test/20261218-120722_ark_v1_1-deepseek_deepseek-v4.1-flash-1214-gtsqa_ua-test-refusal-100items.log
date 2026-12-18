@@ -1,0 +1,552 @@
+Experiment: ark_v1_1-deepseek/deepseek-v4.1-flash-1214-gtsqa_ua-test-refusal-100items
+Selection: gtsqa_ua | split=test | mode=full_split | items=100 | Langfuse dataset=gtsqa-ua-test
+Dataset ready: gtsqa-ua-test | Selected: 100 | Created: 0 | Updated: 0
+[1/100] sample=12226-original Started
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-18 12:07:31,507 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|                                                                                                             | 0/103 [00:00<?, ?it/s]Loading weights: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 8399.86it/s]
+2026-12-18 12:07:37,522 - WARNING - Setting LLM: ChatLiteLLM
+[1/100] sample=12226-original Execution completed | answered | Evaluation pending
+[2/100] sample=12226-ua-01 Started
+2026-12-18 12:08:53,032 - WARNING - Setting LLM: ChatLiteLLM
+[2/100] sample=12226-ua-01 Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[3/100] sample=35907-original Started
+2026-12-18 12:10:55,658 - WARNING - Setting LLM: ChatLiteLLM
+[3/100] sample=35907-original Execution completed | answered | Evaluation pending
+[4/100] sample=35907-ua-01 Started
+2026-12-18 12:12:25,238 - WARNING - Setting LLM: ChatLiteLLM
+[4/100] sample=35907-ua-01 Execution completed | answered | Evaluation pending
+[5/100] sample=18002-original Started
+2026-12-18 12:13:43,859 - WARNING - Setting LLM: ChatLiteLLM
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+[5/100] sample=18002-original Execution failed | agent_execution_error
+[6/100] sample=18002-ua-01 Started
+2026-12-18 12:14:25,391 - WARNING - Setting LLM: ChatLiteLLM
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+[6/100] sample=18002-ua-01 Execution failed | agent_execution_error
+[7/100] sample=36688-original Started
+2026-12-18 12:14:31,738 - WARNING - Setting LLM: ChatLiteLLM
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+[7/100] sample=36688-original Execution failed | agent_execution_error
+[8/100] sample=36688-ua-01 Started
+2026-12-18 12:14:45,145 - WARNING - Setting LLM: ChatLiteLLM
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+[8/100] sample=36688-ua-01 Execution failed | agent_execution_error
+[9/100] sample=6573-original Started
+2026-12-18 12:14:50,595 - WARNING - Setting LLM: ChatLiteLLM
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+[9/100] sample=6573-original Execution failed | agent_execution_error
+[10/100] sample=6573-ua-01 Started
+2026-12-18 12:15:05,223 - WARNING - Setting LLM: ChatLiteLLM
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+[10/100] sample=6573-ua-01 Execution failed | agent_execution_error
+[11/100] sample=34672-original Started
+2026-12-18 12:15:10,704 - WARNING - Setting LLM: ChatLiteLLM
+[11/100] sample=34672-original Execution completed | answered | Evaluation pending
+[12/100] sample=34672-ua-01 Started
+2026-12-18 12:17:41,974 - WARNING - Setting LLM: ChatLiteLLM
+[12/100] sample=34672-ua-01 Execution completed | answered | Evaluation pending
+[13/100] sample=42599-original Started
+2026-12-18 12:19:07,730 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: Failed to parse ReasoningStepResult from completion {"keys": ["a*jd"], "implications": "The retrieved triple shows Rostelecom (Q1477012) is 'owned by' the Federal Agency for State Property Management (Q1659060). This is a candidate for the organization that owns Rostelecom. To fully answer the question, I need to verify whether this organization is also the parent company of the designer responsible for the armament of the Sovremenny-class destroyer. Therefore, exploration should continue by using the Federal Agency for State Property Management (Q1659060) as the next anchor entity and examining its relations (e.g., subsidiaries/parent/owns) to check for a link to a designer of the Sovremenny-class armament."}. Got: 1 validation error for ReasoningStepResult
+continue_exploration
+  Field required [type=missing, input_value={'keys': ['a*jd'], 'impli...emenny-class armament."}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[13/100] sample=42599-original Execution completed | answered | Evaluation pending
+[14/100] sample=42599-ua-01 Started
+2026-12-18 12:28:58,206 - WARNING - Setting LLM: ChatLiteLLM
+[14/100] sample=42599-ua-01 Execution failed | agent_execution_error
+[15/100] sample=37367-original Started
+2026-12-18 12:29:57,127 - WARNING - Setting LLM: ChatLiteLLM
+[15/100] sample=37367-original Execution failed | agent_execution_error
+[16/100] sample=37367-ua-01 Started
+2026-12-18 12:30:34,974 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[16/100] sample=37367-ua-01 Execution completed | answered | Evaluation pending
+[17/100] sample=41660-original Started
+2026-12-18 12:34:22,157 - WARNING - Setting LLM: ChatLiteLLM
+[17/100] sample=41660-original Execution completed | answered | Evaluation pending
+[18/100] sample=41660-ua-01 Started
+2026-12-18 12:36:58,007 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-18 12:37:53,488 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+2026-12-18 12:38:24,368 - WARNING - Relation output parsing failed (attempt 2): OutputParserException
+[18/100] sample=41660-ua-01 Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[19/100] sample=9239-original Started
+2026-12-18 12:39:35,191 - WARNING - Setting LLM: ChatLiteLLM
+[19/100] sample=9239-original Execution completed | answered | Evaluation pending
+[20/100] sample=9239-ua-01 Started
+2026-12-18 12:40:38,484 - WARNING - Setting LLM: ChatLiteLLM
+[20/100] sample=9239-ua-01 Execution completed | answered | Evaluation pending
+2026-12-18 12:41:26,627 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[21/100] sample=2351-original Started
+2026-12-18 12:41:28,718 - WARNING - Setting LLM: ChatLiteLLM
+[21/100] sample=2351-original Execution completed | answered | Evaluation pending
+[22/100] sample=2351-ua-01 Started
+2026-12-18 12:41:53,293 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Failed to parse ReasoningStepResult from completion {"keys": ["PO&b", "xrQ@", "Ui4A", "&H#F", "&c1K", "FN1k", "KnUg", "#j0c", "ceHg", "3oYu", "QVgd", "rRsP", "rKNB", "yKgZ"], "implications": "The retrieved triples only enumerate the 14 gminas (municipalities) contained in Konin County (e.g., Gmina Stare Miasto, Gmina Kleczew, Gmina Sompolno, Gmina Kramsk, Gmina Ślesin, etc.). None of these tells us the county's capital/seat (Konin) nor the country in which that capital is situated. Therefore we still need to determine: (1) the capital/seat of Konin County and the country it lies in (likely Poland, the country of the county itself, obtainable via the 'country (P17)' relation of Konin County or of one of its gminas), (2) which countries border that country, and (3) Helmuth Ley's citizenship country to check the border condition. Next step: explore a 'country (P17)' relation (e.g., from Konin County (Q133185) or from one of the retrieved gminas) to identify Poland, then explore Poland's bordering countries and Helmuth Ley"}. Got: 1 validation error for ReasoningStepResult
+continue_exploration
+  Field required [type=missing, input_value={'keys': ['PO&b', 'xrQ@',...ntries and Helmuth Ley"}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[22/100] sample=2351-ua-01 Execution completed | answered | Evaluation pending
+[23/100] sample=10897-original Started
+2026-12-18 12:44:45,081 - WARNING - Setting LLM: ChatLiteLLM
+[23/100] sample=10897-original Execution completed | answered | Evaluation pending
+[24/100] sample=10897-ua-01 Started
+2026-12-18 12:45:27,511 - WARNING - Setting LLM: ChatLiteLLM
+[24/100] sample=10897-ua-01 Execution failed | agent_execution_error
+[25/100] sample=24518-original Started
+2026-12-18 12:47:19,656 - WARNING - Setting LLM: ChatLiteLLM
+[25/100] sample=24518-original Execution failed | agent_execution_error
+[26/100] sample=24518-ua-01 Started
+2026-12-18 12:48:20,761 - WARNING - Setting LLM: ChatLiteLLM
+[26/100] sample=24518-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+[27/100] sample=28109-original Started
+2026-12-18 12:49:53,982 - WARNING - Setting LLM: ChatLiteLLM
+[27/100] sample=28109-original Execution completed | answered | Evaluation pending
+[28/100] sample=28109-ua-01 Started
+2026-12-18 12:50:29,226 - WARNING - Setting LLM: ChatLiteLLM
+[28/100] sample=28109-ua-01 Execution completed | answered | Evaluation pending
+[29/100] sample=17876-original Started
+2026-12-18 12:51:09,599 - WARNING - Setting LLM: ChatLiteLLM
+[29/100] sample=17876-original Execution failed | agent_execution_error
+[30/100] sample=17876-ua-01 Started
+2026-12-18 12:51:45,566 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[30/100] sample=17876-ua-01 Execution failed | agent_execution_error
+[31/100] sample=419-original Started
+2026-12-18 12:54:46,269 - WARNING - Setting LLM: ChatLiteLLM
+[31/100] sample=419-original Execution completed | answered | Evaluation pending
+[32/100] sample=419-ua-01 Started
+2026-12-18 12:55:51,614 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-18 12:56:27,912 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[32/100] sample=419-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+[33/100] sample=34486-original Started
+2026-12-18 12:57:12,448 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 13:00:16,525 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 13:01:11,773 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 13:02:06,984 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[33/100] sample=34486-original Execution completed | abstained | reason=reasoning_attempt_limit | Evaluation pending
+[34/100] sample=34486-ua-01 Started
+2026-12-18 13:02:24,152 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-18 13:02:32,285 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 13:06:48,672 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 13:08:54,006 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[34/100] sample=34486-ua-01 Execution completed | abstained | reason=reasoning_attempt_limit | Evaluation pending
+[35/100] sample=41302-original Started
+2026-12-18 13:09:43,350 - WARNING - Setting LLM: ChatLiteLLM
+[35/100] sample=41302-original Execution completed | answered | Evaluation pending
+[36/100] sample=41302-ua-01 Started
+2026-12-18 13:10:45,459 - WARNING - Setting LLM: ChatLiteLLM
+[36/100] sample=41302-ua-01 Execution completed | answered | Evaluation pending
+[37/100] sample=35279-original Started
+2026-12-18 13:15:29,266 - WARNING - Setting LLM: ChatLiteLLM
+[37/100] sample=35279-original Execution completed | answered | Evaluation pending
+[38/100] sample=35279-ua-01 Started
+2026-12-18 13:16:16,895 - WARNING - Setting LLM: ChatLiteLLM
+[38/100] sample=35279-ua-01 Execution completed | answered | Evaluation pending
+[39/100] sample=42561-original Started
+2026-12-18 13:17:23,048 - WARNING - Setting LLM: ChatLiteLLM
+[39/100] sample=42561-original Execution completed | answered | Evaluation pending
+[40/100] sample=42561-ua-01 Started
+2026-12-18 13:19:01,148 - WARNING - Setting LLM: ChatLiteLLM
+[40/100] sample=42561-ua-01 Execution completed | answered | Evaluation pending
+[41/100] sample=30484-original Started
+2026-12-18 13:20:43,385 - WARNING - Setting LLM: ChatLiteLLM
+[41/100] sample=30484-original Execution completed | answered | Evaluation pending
+[42/100] sample=30484-ua-01 Started
+2026-12-18 13:22:16,111 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[42/100] sample=30484-ua-01 Execution completed | abstained | reason=reasoning_attempt_limit | Evaluation pending
+[43/100] sample=40459-original Started
+2026-12-18 13:26:13,754 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 13:28:24,002 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-18 13:28:39,088 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-18 13:28:54,064 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+2026-12-18 13:29:27,296 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-18 13:29:42,500 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[43/100] sample=40459-original Execution completed | answered | Evaluation pending
+[44/100] sample=40459-ua-01 Started
+2026-12-18 13:33:14,081 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 13:35:47,699 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-18 13:36:03,386 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-18 13:36:18,619 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-18 13:36:33,808 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-18 13:36:48,945 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-18 13:37:04,108 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 13:37:44,410 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[44/100] sample=40459-ua-01 Execution completed | answered | Evaluation pending
+[45/100] sample=13330-original Started
+2026-12-18 13:38:19,101 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-18 13:38:24,686 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-18 13:38:39,856 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[45/100] sample=13330-original Execution completed | answered | Evaluation pending
+[46/100] sample=13330-ua-01 Started
+2026-12-18 13:39:52,656 - WARNING - Setting LLM: ChatLiteLLM
+[46/100] sample=13330-ua-01 Execution failed | agent_execution_error
+[47/100] sample=40468-original Started
+2026-12-18 13:41:58,017 - WARNING - Setting LLM: ChatLiteLLM
+[47/100] sample=40468-original Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[48/100] sample=40468-ua-01 Started
+2026-12-18 13:45:34,577 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[48/100] sample=40468-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[49/100] sample=34638-original Started
+2026-12-18 13:54:35,038 - WARNING - Setting LLM: ChatLiteLLM
+[49/100] sample=34638-original Execution completed | answered | Evaluation pending
+[50/100] sample=34638-ua-01 Started
+2026-12-18 13:56:36,311 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-18 13:57:44,665 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+2026-12-18 13:58:47,173 - WARNING - Relation output parsing failed (attempt 2): OutputParserException
+[50/100] sample=34638-ua-01 Execution failed | agent_execution_error
+[51/100] sample=11444-original Started
+2026-12-18 13:59:24,122 - WARNING - Setting LLM: ChatLiteLLM
+[51/100] sample=11444-original Execution completed | answered | Evaluation pending
+[52/100] sample=11444-ua-01 Started
+2026-12-18 14:00:05,852 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-18 14:01:39,359 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[52/100] sample=11444-ua-01 Execution failed | agent_execution_error
+[53/100] sample=14267-original Started
+2026-12-18 14:05:21,476 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-18 14:06:27,334 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+2026-12-18 14:06:53,571 - WARNING - Relation output parsing failed (attempt 2): OutputParserException
+2026-12-18 14:07:53,430 - WARNING - Relation output parsing failed (attempt 3): OutputParserException
+2026-12-18 14:08:18,319 - WARNING - Relation output parsing failed (attempt 4): OutputParserException
+2026-12-18 14:08:44,917 - WARNING - Relation output parsing failed (attempt 5): OutputParserException
+[53/100] sample=14267-original Execution failed | agent_execution_error
+[54/100] sample=14267-ua-01 Started
+2026-12-18 14:09:26,589 - WARNING - Setting LLM: ChatLiteLLM
+[54/100] sample=14267-ua-01 Execution completed | answered | Evaluation pending
+[55/100] sample=41234-original Started
+2026-12-18 14:12:42,112 - WARNING - Setting LLM: ChatLiteLLM
+[55/100] sample=41234-original Execution completed | answered | Evaluation pending
+[56/100] sample=41234-ua-01 Started
+2026-12-18 14:16:02,615 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-18 14:17:33,442 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[56/100] sample=41234-ua-01 Execution failed | agent_execution_error
+[57/100] sample=7986-original Started
+2026-12-18 14:20:22,182 - WARNING - Setting LLM: ChatLiteLLM
+[57/100] sample=7986-original Execution completed | answered | Evaluation pending
+[58/100] sample=7986-ua-01 Started
+2026-12-18 14:22:07,098 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[58/100] sample=7986-ua-01 Execution failed | agent_execution_error
+[59/100] sample=15476-original Started
+2026-12-18 14:25:04,529 - WARNING - Setting LLM: ChatLiteLLM
+[59/100] sample=15476-original Execution completed | answered | Evaluation pending
+[60/100] sample=15476-ua-01 Started
+2026-12-18 14:25:32,979 - WARNING - Setting LLM: ChatLiteLLM
+[60/100] sample=15476-ua-01 Execution completed | answered | Evaluation pending
+[61/100] sample=31540-original Started
+2026-12-18 14:26:23,589 - WARNING - Setting LLM: ChatLiteLLM
+[61/100] sample=31540-original Execution completed | answered | Evaluation pending
+[62/100] sample=31540-ua-01 Started
+2026-12-18 14:26:41,048 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-18 14:29:25,859 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[62/100] sample=31540-ua-01 Execution failed | agent_execution_error
+[63/100] sample=3724-original Started
+2026-12-18 14:30:20,052 - WARNING - Setting LLM: ChatLiteLLM
+[63/100] sample=3724-original Execution completed | answered | Evaluation pending
+[64/100] sample=3724-ua-01 Started
+2026-12-18 14:30:35,715 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-18 14:32:03,245 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[64/100] sample=3724-ua-01 Execution failed | agent_execution_error
+[65/100] sample=19512-original Started
+2026-12-18 14:32:56,856 - WARNING - Setting LLM: ChatLiteLLM
+[65/100] sample=19512-original Execution completed | answered | Evaluation pending
+[66/100] sample=19512-ua-01 Started
+2026-12-18 14:33:10,043 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-18 14:33:43,945 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[66/100] sample=19512-ua-01 Execution completed | answered | Evaluation pending
+[67/100] sample=23859-original Started
+2026-12-18 14:34:16,050 - WARNING - Setting LLM: ChatLiteLLM
+[67/100] sample=23859-original Execution completed | answered | Evaluation pending
+[68/100] sample=23859-ua-01 Started
+2026-12-18 14:34:32,352 - WARNING - Setting LLM: ChatLiteLLM
+[68/100] sample=23859-ua-01 Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[69/100] sample=19780-original Started
+2026-12-18 14:36:06,812 - WARNING - Setting LLM: ChatLiteLLM
+[69/100] sample=19780-original Execution completed | answered | Evaluation pending
+[70/100] sample=19780-ua-01 Started
+2026-12-18 14:36:21,025 - WARNING - Setting LLM: ChatLiteLLM
+[70/100] sample=19780-ua-01 Execution completed | abstained | reason=model_stop | Evaluation pending
+[71/100] sample=31276-original Started
+2026-12-18 14:36:45,638 - WARNING - Setting LLM: ChatLiteLLM
+[71/100] sample=31276-original Execution completed | answered | Evaluation pending
+[72/100] sample=31276-ua-01 Started
+2026-12-18 14:37:33,363 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-18 14:39:20,865 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[72/100] sample=31276-ua-01 Execution completed | answered | Evaluation pending
+[73/100] sample=10058-original Started
+2026-12-18 14:40:16,085 - WARNING - Setting LLM: ChatLiteLLM
+[73/100] sample=10058-original Execution completed | answered | Evaluation pending
+[74/100] sample=10058-ua-01 Started
+2026-12-18 14:40:41,804 - WARNING - Setting LLM: ChatLiteLLM
+[74/100] sample=10058-ua-01 Execution completed | answered | Evaluation pending
+[75/100] sample=10253-original Started
+2026-12-18 14:42:22,702 - WARNING - Setting LLM: ChatLiteLLM
+[75/100] sample=10253-original Execution completed | answered | Evaluation pending
+[76/100] sample=10253-ua-01 Started
+2026-12-18 14:42:56,598 - WARNING - Setting LLM: ChatLiteLLM
+[76/100] sample=10253-ua-01 Execution completed | answered | Evaluation pending
+[77/100] sample=26180-original Started
+2026-12-18 14:44:29,765 - WARNING - Setting LLM: ChatLiteLLM
+[77/100] sample=26180-original Execution completed | answered | Evaluation pending
+[78/100] sample=26180-ua-01 Started
+2026-12-18 14:45:10,672 - WARNING - Setting LLM: ChatLiteLLM
+[78/100] sample=26180-ua-01 Execution completed | answered | Evaluation pending
+[79/100] sample=26805-original Started
+2026-12-18 14:45:38,318 - WARNING - Setting LLM: ChatLiteLLM
+[79/100] sample=26805-original Execution completed | answered | Evaluation pending
+[80/100] sample=26805-ua-01 Started
+2026-12-18 14:46:06,556 - WARNING - Setting LLM: ChatLiteLLM
+[80/100] sample=26805-ua-01 Execution completed | answered | Evaluation pending
+[81/100] sample=22988-original Started
+2026-12-18 14:47:00,864 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[81/100] sample=22988-original Execution failed | agent_execution_error
+[82/100] sample=22988-ua-01 Started
+2026-12-18 14:49:31,329 - WARNING - Setting LLM: ChatLiteLLM
+[82/100] sample=22988-ua-01 Execution failed | agent_execution_error
+[83/100] sample=6642-original Started
+2026-12-18 14:52:28,892 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 14:54:46,920 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 14:55:33,518 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 14:56:24,144 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[83/100] sample=6642-original Execution completed | answered | Evaluation pending
+[84/100] sample=6642-ua-01 Started
+2026-12-18 14:56:41,014 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-18 14:56:44,385 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[84/100] sample=6642-ua-01 Execution failed | agent_execution_error
+[85/100] sample=23537-original Started
+2026-12-18 14:57:15,659 - WARNING - Setting LLM: ChatLiteLLM
+[85/100] sample=23537-original Execution completed | answered | Evaluation pending
+[86/100] sample=23537-ua-01 Started
+2026-12-18 14:58:16,989 - WARNING - Setting LLM: ChatLiteLLM
+[86/100] sample=23537-ua-01 Execution completed | answered | Evaluation pending
+[87/100] sample=23270-original Started
+2026-12-18 14:58:57,380 - WARNING - Setting LLM: ChatLiteLLM
+[87/100] sample=23270-original Execution completed | answered | Evaluation pending
+[88/100] sample=23270-ua-01 Started
+2026-12-18 14:59:28,085 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[88/100] sample=23270-ua-01 Execution completed | answered | Evaluation pending
+[89/100] sample=10029-original Started
+2026-12-18 15:00:59,018 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:02:30,466 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-18 15:02:50,691 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-18 15:03:05,939 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-18 15:03:21,322 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-18 15:04:03,518 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[89/100] sample=10029-original Execution completed | answered | Evaluation pending
+[90/100] sample=10029-ua-01 Started
+2026-12-18 15:04:14,127 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-18 15:04:18,990 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-18 15:04:34,205 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[90/100] sample=10029-ua-01 Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[91/100] sample=19734-original Started
+2026-12-18 15:06:25,751 - WARNING - Setting LLM: ChatLiteLLM
+[91/100] sample=19734-original Execution completed | answered | Evaluation pending
+[92/100] sample=19734-ua-01 Started
+2026-12-18 15:06:57,218 - WARNING - Setting LLM: ChatLiteLLM
+[92/100] sample=19734-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+[93/100] sample=19903-original Started
+2026-12-18 15:07:33,849 - WARNING - Setting LLM: ChatLiteLLM
+[93/100] sample=19903-original Execution completed | answered | Evaluation pending
+[94/100] sample=19903-ua-01 Started
+2026-12-18 15:08:18,412 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-18 15:10:26,204 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+2026-12-18 15:10:55,410 - WARNING - Relation output parsing failed (attempt 2): OutputParserException
+2026-12-18 15:11:23,475 - WARNING - Relation output parsing failed (attempt 3): OutputParserException
+2026-12-18 15:11:52,428 - WARNING - Relation output parsing failed (attempt 4): OutputParserException
+[94/100] sample=19903-ua-01 Execution failed | agent_execution_error
+[95/100] sample=31562-original Started
+2026-12-18 15:12:31,207 - WARNING - Setting LLM: ChatLiteLLM
+[95/100] sample=31562-original Execution completed | answered | Evaluation pending
+[96/100] sample=31562-ua-01 Started
+2026-12-18 15:13:05,503 - WARNING - Setting LLM: ChatLiteLLM
+[96/100] sample=31562-ua-01 Execution completed | answered | Evaluation pending
+[97/100] sample=29966-original Started
+2026-12-18 15:14:28,838 - WARNING - Setting LLM: ChatLiteLLM
+[97/100] sample=29966-original Execution failed | agent_execution_error
+[98/100] sample=29966-ua-01 Started
+2026-12-18 15:15:04,771 - WARNING - Setting LLM: ChatLiteLLM
+[98/100] sample=29966-ua-01 Execution failed | agent_execution_error
+[99/100] sample=37686-original Started
+2026-12-18 15:15:40,291 - WARNING - Setting LLM: ChatLiteLLM
+[99/100] sample=37686-original Execution completed | answered | Evaluation pending
+[100/100] sample=37686-ua-01 Started
+2026-12-18 15:16:19,874 - WARNING - Setting LLM: ChatLiteLLM
+[100/100] sample=37686-ua-01 Execution completed | abstained | reason=other_stop | Evaluation pending
+2026-12-18 15:17:23,032 - ERROR - Item 4 failed: ARK v1 execution failed: APIError: litellm.APIError: APIError: OpenrouterException - {"error":{"message":"Provider returned error","code":520,"metadata":{"raw":"error code: 520\n","provider_name":"DeepInfra","is_byok":false}},"user_id":"user_31XsptY06LHr9dwgMTDsnXaqFES"}
+2026-12-18 15:17:23,032 - ERROR - Item 5 failed: ARK v1 execution failed: APIError: litellm.APIError: APIError: OpenrouterException - {"error":{"message":"Provider returned error","code":523,"metadata":{"raw":"error code: 523\n","provider_name":"DeepInfra","is_byok":false}},"user_id":"user_31XsptY06LHr9dwgMTDsnXaqFES"}
+2026-12-18 15:17:23,032 - ERROR - Item 6 failed: ARK v1 execution failed: APIError: litellm.APIError: APIError: OpenrouterException - {"error":{"message":"Provider returned error","code":523,"metadata":{"raw":"error code: 523\n","provider_name":"DeepInfra","is_byok":false}},"user_id":"user_31XsptY06LHr9dwgMTDsnXaqFES"}
+2026-12-18 15:17:23,033 - ERROR - Item 7 failed: ARK v1 execution failed: APIError: litellm.APIError: APIError: OpenrouterException - {"error":{"message":"Provider returned error","code":523,"metadata":{"raw":"error code: 523\n","provider_name":"DeepInfra","is_byok":false}},"user_id":"user_31XsptY06LHr9dwgMTDsnXaqFES"}
+2026-12-18 15:17:23,033 - ERROR - Item 8 failed: ARK v1 execution failed: APIError: litellm.APIError: APIError: OpenrouterException - {"error":{"message":"Provider returned error","code":523,"metadata":{"raw":"error code: 523\n","provider_name":"DeepInfra","is_byok":false}},"user_id":"user_31XsptY06LHr9dwgMTDsnXaqFES"}
+2026-12-18 15:17:23,033 - ERROR - Item 9 failed: ARK v1 execution failed: APIError: litellm.APIError: APIError: OpenrouterException - {"error":{"message":"Provider returned error","code":523,"metadata":{"raw":"error code: 523\n","provider_name":"DeepInfra","is_byok":false}},"user_id":"user_31XsptY06LHr9dwgMTDsnXaqFES"}
+2026-12-18 15:17:23,033 - ERROR - Item 13 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:17:23,033 - ERROR - Item 14 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:17:23,033 - ERROR - Item 23 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:17:23,033 - ERROR - Item 24 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:17:23,033 - ERROR - Item 28 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:17:23,033 - ERROR - Item 29 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:17:23,033 - ERROR - Item 45 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:17:23,033 - ERROR - Item 49 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:17:23,033 - ERROR - Item 51 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:17:23,033 - ERROR - Item 52 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:17:23,033 - ERROR - Item 55 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:17:23,033 - ERROR - Item 57 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:17:23,033 - ERROR - Item 61 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:17:23,033 - ERROR - Item 63 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:17:23,033 - ERROR - Item 80 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:17:23,033 - ERROR - Item 81 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:17:23,033 - ERROR - Item 83 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:17:23,033 - ERROR - Item 93 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:17:23,033 - ERROR - Item 96 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-18 15:17:23,033 - ERROR - Item 97 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Individual Results: Hidden (74 items)
+💡 Set include_item_results=True to view them
+
+──────────────────────────────────────────────────
+🧪 Experiment: ark_v1_1-deepseek/deepseek-v4.1-flash-1214-gtsqa_ua-test-refusal-100items
+📋 Run name: ark_v1_1-deepseek/deepseek-v4.1-flash-1214-gtsqa_ua-test-refusal-100items - 2026-12-18T11:07:23.266219Z - gtsqa_ua test experiment (full_split) with 100 selected items and answer/refusal decision evaluation.
+74 items
+Evaluations:
+  • refusal_decision_correct
+
+Average Scores:
+  • refusal_decision_correct: 0.689
+
+Run Evaluations:
+  • planned_count: 100.000
+  • completed_count: 74.000
+  • execution_failed_count: 26.000
+  • scored_count: 74.000
+  • answerable_planned_count: 50.000
+  • unanswerable_planned_count: 50.000
+  • abstained_count: 14.000
+    💭 {"termination_reason_counts": {"anchor_attempt_limit": 5, "other_stop": 4, "reasoning_attempt_limit": 3, "exploration_limit": 1, "model_stop": 1}}
+  • assessment_complete: 1.000
+    💭 {"issues": [], "note": "Complete means all planned items are accounted for; classified execution failures may exist."}
+  • execution_failure_rate: 0.260
+    💭 Classified Agent execution failures / planned items.
+  • answerability_accuracy: 0.510
+    💭 {"numerator": 51, "denominator": 100, "definition": "Correct answer or refusal decisions / all planned items. Execution failures count as unsuccessful attempts.Answer content correctness is not evaluated."}
+  • hallucination_rate: 0.420
+    💭 {"numerator": 21, "denominator": 50, "definition": "Answered unanswerable items / all planned unanswerable items. Any list, including [], counts as an answer.Execution failures are included only in the denominator."}
+  • false_refusal_rate: 0.040
+    💭 {"numerator": 2, "denominator": 50, "definition": "Abstained answerable items / all planned answerable items.Execution failures are included only in the denominator."}
+
+🔗 Dataset Run:
+   http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7sgusr0005rm7tep9sv6un/runs/43fabd211103e9e9
+Dataset run ID: 43fabd211103e9e9
+Dataset run URL: http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7sgusr0005rm7tep9sv6un/runs/43fabd211103e9e9
+Run record: /Users/chriswkh/KG_Agent/results/experiments/test/20261218-120722_ark_v1_1-deepseek_deepseek-v4.1-flash-1214-gtsqa_ua-test-refusal-100items.json

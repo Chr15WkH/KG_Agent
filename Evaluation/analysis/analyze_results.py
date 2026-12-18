@@ -46,7 +46,7 @@ SYSTEMS = {
 
 M27 = "qwen3.8:27b"
 M9 = "qwen3.5:9b"
-M_CLOUD = "cloud model (to be selected)"
+M_CLOUD = "deepseek/deepseek-v4.1-flash-1214"
 
 DATASETS = {
     "gtsqa": {"manifest": "gtsqa_splits.json", "label": "GTSQA"},
@@ -134,13 +134,13 @@ REGISTRY = {
         run("v2-h1d0", M9, "crlt", "seed42", "20261209-125521"),
         run("v2-h1d0", M9, "gtsqa", "seed42", "20261208-193918"),
         run("v2-h1d0", M9, "gtsqa_ua", "seed42", "20261209-165457", reruns=["20261211-135807"]),
-        # cloud model, seed 42 (S3); also set M_CLOUD to the model name in the run records
-        run("v1.1", M_CLOUD, "crlt", "seed42", None),
-        run("v1.1", M_CLOUD, "gtsqa", "seed42", None),
-        run("v1.1", M_CLOUD, "gtsqa_ua", "seed42", None),
-        run("v2-h1d0", M_CLOUD, "crlt", "seed42", None),
-        run("v2-h1d0", M_CLOUD, "gtsqa", "seed42", None),
-        run("v2-h1d0", M_CLOUD, "gtsqa_ua", "seed42", None),
+        # DeepSeek-V4.1-Flash-1214 via OpenRouter (DeepInfra fp8), seed 42 (S3)
+        run("v1.1", M_CLOUD, "crlt", "seed42", "20261218-183542"),
+        run("v1.1", M_CLOUD, "gtsqa", "seed42", "20261217-200534", reruns=["20261218-202947"]),
+        run("v1.1", M_CLOUD, "gtsqa_ua", "seed42", "20261218-120722", reruns=["20261218-203734"]),
+        run("v2-h1d0", M_CLOUD, "crlt", "seed42", "20261218-152347"),
+        run("v2-h1d0", M_CLOUD, "gtsqa", "seed42", "20261217-152125", reruns=["20261218-202633"]),
+        run("v2-h1d0", M_CLOUD, "gtsqa_ua", "seed42", "20261217-230728"),
     ],
 }
 

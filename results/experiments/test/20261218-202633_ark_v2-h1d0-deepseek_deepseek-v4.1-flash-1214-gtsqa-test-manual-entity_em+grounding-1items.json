@@ -1,0 +1,63 @@
+{
+  "run": {
+    "experiment_name": "ark_v2-h1d0-deepseek/deepseek-v4.1-flash-1214-gtsqa-test-manual-entity_em+grounding-1items",
+    "run_name": "ark_v2-h1d0-deepseek/deepseek-v4.1-flash-1214-gtsqa-test-manual-entity_em+grounding-1items - 2026-12-18T19:26:34.871548Z",
+    "dataset_run_id": "3fcea90dc14007cf",
+    "dataset_run_url": "http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7m4sh50003rm7t9asba81h/runs/3fcea90dc14007cf",
+    "started_at": "2026-12-18 20:26:33",
+    "agent_version": "ark_v2",
+    "dataset_type": "gtsqa",
+    "split": "test",
+    "agent_config": {
+      "complete_answer_qids": true,
+      "known_entities_hint": true,
+      "request_decomposition": false,
+      "reasoning_max_tokens": 3000,
+      "llm": {
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "reasoning_effort": "high",
+        "temperature": 0.9,
+        "top_p": 0.9,
+        "seed": 42
+      }
+    }
+  },
+  "summary": {
+    "EM_planned_count": 1,
+    "EM_completed_count": 1,
+    "EM_execution_failed_count": 0,
+    "EM_scored_count": 1,
+    "EM_correct_count": 0,
+    "EM_abstained_count": 0,
+    "EM_assessment_complete": 1.0,
+    "end_to_end_accuracy": 0.0,
+    "EM_execution_failure_rate": 0.0,
+    "GG_planned_count": 1,
+    "GG_completed_count": 1,
+    "GG_execution_failed_count": 0,
+    "GG_scored_count": 1,
+    "GG_assessment_complete": 1.0,
+    "mean_graph_evidence_coverage": 1.0,
+    "GG_execution_failure_rate": 0.0
+  },
+  "items": [
+    {
+      "sample_id": "35907",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Danderyds churchyard (Q19652332)",
+        "Danderyd Municipality (Q113679)",
+        "Sweden (Q34)"
+      ],
+      "steps": 6,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 1.0
+      }
+    }
+  ]
+}

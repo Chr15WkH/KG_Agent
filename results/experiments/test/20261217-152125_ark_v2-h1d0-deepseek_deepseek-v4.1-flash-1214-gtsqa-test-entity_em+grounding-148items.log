@@ -1,0 +1,703 @@
+Experiment: ark_v2-h1d0-deepseek/deepseek-v4.1-flash-1214-gtsqa-test-entity_em+grounding-148items
+Selection: gtsqa | split=test | mode=full_split | items=148 | Langfuse dataset=gtsqa-test
+Dataset ready: gtsqa-test | Selected: 148 | Created: 0 | Updated: 0
+[1/148] sample=41 Started
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-17 15:22:43,466 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|                                                                                                                                                                                                                                                                        | 0/103 [00:00<?, ?it/s]Loading weights: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 9192.36it/s]
+2026-12-17 15:22:46,808 - WARNING - Setting LLM: ChatLiteLLM
+[1/148] sample=41 Execution completed | answered | Evaluation pending
+[2/148] sample=278 Started
+2026-12-17 15:23:29,702 - WARNING - Setting LLM: ChatLiteLLM
+[2/148] sample=278 Execution completed | answered | Evaluation pending
+[3/148] sample=6573 Started
+2026-12-17 15:24:07,729 - WARNING - Setting LLM: ChatLiteLLM
+[3/148] sample=6573 Execution completed | answered | Evaluation pending
+[4/148] sample=11586 Started
+2026-12-17 15:24:45,472 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 15:26:52,011 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[4/148] sample=11586 Execution completed | answered | Evaluation pending
+[5/148] sample=12226 Started
+2026-12-17 15:29:14,139 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+[5/148] sample=12226 Execution completed | answered | Evaluation pending
+[6/148] sample=15737 Started
+2026-12-17 15:31:15,831 - WARNING - Setting LLM: ChatLiteLLM
+[6/148] sample=15737 Execution completed | answered | Evaluation pending
+[7/148] sample=18002 Started
+2026-12-17 15:31:59,841 - WARNING - Setting LLM: ChatLiteLLM
+[7/148] sample=18002 Execution completed | answered | Evaluation pending
+[8/148] sample=23140 Started
+2026-12-17 15:32:41,041 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 15:34:05,889 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+Failed to reason: output token limit reached
+2026-12-17 15:35:32,417 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-17 15:35:59,863 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-17 15:37:09,898 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-17 15:37:41,342 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-17 15:38:45,344 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-17 15:39:14,836 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-17 15:41:06,650 - WARNING - Final answer parsing failed (attempt 1, output limit reached: True): OutputParserException
+[8/148] sample=23140 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[9/148] sample=26485 Started
+2026-12-17 15:41:10,303 - WARNING - Setting LLM: ChatLiteLLM
+[9/148] sample=26485 Execution completed | answered | Evaluation pending
+[10/148] sample=27316 Started
+2026-12-17 15:42:00,484 - WARNING - Setting LLM: ChatLiteLLM
+[10/148] sample=27316 Execution completed | answered | Evaluation pending
+[11/148] sample=28628 Started
+2026-12-17 15:42:43,384 - WARNING - Setting LLM: ChatLiteLLM
+[11/148] sample=28628 Execution completed | answered | Evaluation pending
+[12/148] sample=32408 Started
+2026-12-17 15:43:54,107 - WARNING - Setting LLM: ChatLiteLLM
+[12/148] sample=32408 Execution completed | answered | Evaluation pending
+[13/148] sample=33961 Started
+2026-12-17 15:44:37,039 - WARNING - Setting LLM: ChatLiteLLM
+[13/148] sample=33961 Execution completed | answered | Evaluation pending
+[14/148] sample=35907 Started
+2026-12-17 15:45:32,263 - WARNING - Setting LLM: ChatLiteLLM
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+[14/148] sample=35907 Execution failed | agent_execution_error
+[15/148] sample=36079 Started
+2026-12-17 15:46:25,317 - WARNING - Setting LLM: ChatLiteLLM
+[15/148] sample=36079 Execution completed | answered | Evaluation pending
+[16/148] sample=36132 Started
+2026-12-17 15:47:28,103 - WARNING - Setting LLM: ChatLiteLLM
+[16/148] sample=36132 Execution completed | answered | Evaluation pending
+[17/148] sample=36688 Started
+2026-12-17 15:48:20,753 - WARNING - Setting LLM: ChatLiteLLM
+[17/148] sample=36688 Execution completed | answered | Evaluation pending
+[18/148] sample=38126 Started
+2026-12-17 15:49:02,904 - WARNING - Setting LLM: ChatLiteLLM
+[18/148] sample=38126 Execution completed | answered | Evaluation pending
+[19/148] sample=2560 Started
+2026-12-17 15:50:09,247 - WARNING - Setting LLM: ChatLiteLLM
+[19/148] sample=2560 Execution completed | answered | Evaluation pending
+[20/148] sample=6092 Started
+2026-12-17 15:51:24,344 - WARNING - Setting LLM: ChatLiteLLM
+[20/148] sample=6092 Execution completed | answered | Evaluation pending
+[21/148] sample=9029 Started
+2026-12-17 15:52:20,382 - WARNING - Setting LLM: ChatLiteLLM
+[21/148] sample=9029 Execution completed | answered | Evaluation pending
+[22/148] sample=9066 Started
+2026-12-17 15:53:06,068 - WARNING - Setting LLM: ChatLiteLLM
+[22/148] sample=9066 Execution completed | answered | Evaluation pending
+[23/148] sample=9239 Started
+2026-12-17 15:54:24,166 - WARNING - Setting LLM: ChatLiteLLM
+[23/148] sample=9239 Execution completed | answered | Evaluation pending
+[24/148] sample=9474 Started
+2026-12-17 15:56:42,730 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 15:58:29,009 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-17 15:58:57,264 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+2026-12-17 16:01:35,476 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-17 16:02:05,171 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+[24/148] sample=9474 Execution completed | answered | Evaluation pending
+[25/148] sample=11236 Started
+2026-12-17 16:03:36,075 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 16:04:12,955 - WARNING - Known entity choice for 'grandfather' failed: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+[25/148] sample=11236 Execution completed | answered | Evaluation pending
+[26/148] sample=11262 Started
+2026-12-17 16:05:13,306 - WARNING - Setting LLM: ChatLiteLLM
+[26/148] sample=11262 Execution completed | answered | Evaluation pending
+[27/148] sample=16160 Started
+2026-12-17 16:06:03,334 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: Failed to parse ReasoningStepResult from completion {"keys": ["PkBH"], "implications": "San Martino Buon Albergo (Q47998) is located in UTC+01:00 (Q6655), which is a different time-zone entity from Central European Time (Q25989) that both Macomer railway station (Rfi) (Q3970003) and Kadarkút (Q263757) are located in. This resolves the ambiguity in the question: the intended entity must be the one twinned with Voitsberg while Voitsberg is also paired with San Martino Buon Albergo, i.e. Kadarkút (Q263757), not San Martino Buon Albergo itself. Verified facts already give: Macomer railway station (Rfi) -> Central European Time (Q25989) and Kadarkút -> Central European Time (Q25989). Hence the shared time zone is Central European Time (Q25989), and no further exploration is needed.", "conclusions": [{"candidate": "San Martino Buon Albergo (Q47998)", "condition": "is located in time zone UTC+01:00 (Q6655)", "status": "satisfied", "evidence_type": "kg_triple", "keys": ["PkBH"], "absent_entity": null}, {"candidate": "San Martino Buon Albergo (Q47998)", "condition": "is located in time zone Central European Time (Q25989)", "status": "not_satisfied", "evidence_type": "kg_absence"}]}. Got: 3 validation errors for ReasoningStepResult
+conclusions.1.keys
+  Field required [type=missing, input_value={'candidate': 'San Martin...nce_type': 'kg_absence'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+conclusions.1.absent_entity
+  Field required [type=missing, input_value={'candidate': 'San Martin...nce_type': 'kg_absence'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+action
+  Field required [type=missing, input_value={'keys': ['PkBH'], 'impli...e_type': 'kg_absence'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+2026-12-17 16:09:03,262 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[27/148] sample=16160 Execution completed | answered | Evaluation pending
+[28/148] sample=31140 Started
+2026-12-17 16:09:07,273 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 16:09:18,402 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-17 16:11:21,933 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+Failed to reason: output token limit reached
+2026-12-17 16:13:35,362 - WARNING - Anchor output parsing failed (attempt 3, output limit reached: True): OutputParserException
+[28/148] sample=31140 Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[29/148] sample=34672 Started
+2026-12-17 16:13:57,290 - WARNING - Setting LLM: ChatLiteLLM
+[29/148] sample=34672 Execution completed | answered | Evaluation pending
+[30/148] sample=36740 Started
+2026-12-17 16:15:53,049 - WARNING - Setting LLM: ChatLiteLLM
+[30/148] sample=36740 Execution completed | answered | Evaluation pending
+[31/148] sample=37367 Started
+2026-12-17 16:17:04,011 - WARNING - Setting LLM: ChatLiteLLM
+[31/148] sample=37367 Execution completed | answered | Evaluation pending
+[32/148] sample=37645 Started
+2026-12-17 16:17:52,552 - WARNING - Setting LLM: ChatLiteLLM
+[32/148] sample=37645 Execution completed | answered | Evaluation pending
+[33/148] sample=37697 Started
+2026-12-17 16:18:27,680 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 16:19:52,966 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-17 16:21:55,416 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-17 16:23:17,848 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 16:23:53,045 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[33/148] sample=37697 Execution completed | answered | Evaluation pending
+[34/148] sample=41148 Started
+2026-12-17 16:24:25,078 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 16:24:27,599 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[34/148] sample=41148 Execution completed | answered | Evaluation pending
+[35/148] sample=41660 Started
+2026-12-17 16:26:03,541 - WARNING - Setting LLM: ChatLiteLLM
+[35/148] sample=41660 Execution completed | answered | Evaluation pending
+[36/148] sample=42599 Started
+2026-12-17 16:28:33,252 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 16:28:44,606 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[36/148] sample=42599 Execution completed | answered | Evaluation pending
+[37/148] sample=2351 Started
+2026-12-17 16:30:36,186 - WARNING - Setting LLM: ChatLiteLLM
+[37/148] sample=2351 Execution completed | answered | Evaluation pending
+[38/148] sample=2509 Started
+2026-12-17 16:31:24,436 - WARNING - Setting LLM: ChatLiteLLM
+[38/148] sample=2509 Execution completed | answered | Evaluation pending
+[39/148] sample=5740 Started
+2026-12-17 16:32:07,090 - WARNING - Setting LLM: ChatLiteLLM
+[39/148] sample=5740 Execution completed | answered | Evaluation pending
+[40/148] sample=9064 Started
+2026-12-17 16:33:12,956 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+[40/148] sample=9064 Execution completed | answered | Evaluation pending
+[41/148] sample=9518 Started
+2026-12-17 16:34:46,312 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+2026-12-17 16:37:58,245 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[41/148] sample=9518 Execution completed | answered | Evaluation pending
+[42/148] sample=10897 Started
+2026-12-17 16:38:57,592 - WARNING - Setting LLM: ChatLiteLLM
+[42/148] sample=10897 Execution completed | answered | Evaluation pending
+[43/148] sample=11077 Started
+2026-12-17 16:39:54,661 - WARNING - Setting LLM: ChatLiteLLM
+[43/148] sample=11077 Execution completed | answered | Evaluation pending
+[44/148] sample=11641 Started
+2026-12-17 16:40:56,168 - WARNING - Setting LLM: ChatLiteLLM
+[44/148] sample=11641 Execution completed | answered | Evaluation pending
+[45/148] sample=12935 Started
+2026-12-17 16:43:19,947 - WARNING - Setting LLM: ChatLiteLLM
+[45/148] sample=12935 Execution completed | answered | Evaluation pending
+[46/148] sample=14611 Started
+2026-12-17 16:44:15,978 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+[46/148] sample=14611 Execution completed | answered | Evaluation pending
+[47/148] sample=15351 Started
+2026-12-17 16:46:57,125 - WARNING - Setting LLM: ChatLiteLLM
+[47/148] sample=15351 Execution completed | answered | Evaluation pending
+[48/148] sample=17876 Started
+2026-12-17 16:47:38,615 - WARNING - Setting LLM: ChatLiteLLM
+[48/148] sample=17876 Execution completed | answered | Evaluation pending
+[49/148] sample=18454 Started
+2026-12-17 16:48:48,616 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+[49/148] sample=18454 Execution completed | answered | Evaluation pending
+[50/148] sample=24518 Started
+2026-12-17 16:52:19,422 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 16:54:51,120 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 16:55:06,728 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[50/148] sample=24518 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[51/148] sample=25184 Started
+2026-12-17 16:56:17,950 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+[51/148] sample=25184 Execution completed | answered | Evaluation pending
+[52/148] sample=28109 Started
+2026-12-17 16:59:05,719 - WARNING - Setting LLM: ChatLiteLLM
+[52/148] sample=28109 Execution completed | answered | Evaluation pending
+[53/148] sample=39676 Started
+2026-12-17 16:59:31,952 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+[53/148] sample=39676 Execution completed | answered | Evaluation pending
+[54/148] sample=40963 Started
+2026-12-17 17:02:48,875 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+[54/148] sample=40963 Execution completed | answered | Evaluation pending
+[55/148] sample=419 Started
+2026-12-17 17:06:40,429 - WARNING - Setting LLM: ChatLiteLLM
+[55/148] sample=419 Execution completed | answered | Evaluation pending
+[56/148] sample=3697 Started
+2026-12-17 17:07:19,953 - WARNING - Setting LLM: ChatLiteLLM
+[56/148] sample=3697 Execution completed | answered | Evaluation pending
+[57/148] sample=6586 Started
+2026-12-17 17:07:58,860 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+2026-12-17 17:13:05,043 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 17:13:20,183 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 17:13:55,870 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-17 17:14:34,290 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 17:14:53,790 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-17 17:15:29,941 - WARNING - Anchor output parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-17 17:16:09,143 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 17:16:37,117 - WARNING - Anchor output parsing failed (attempt 5, output limit reached: True): OutputParserException
+[57/148] sample=6586 Execution completed | abstained | reason=anchor_attempt_limit | Evaluation pending
+[58/148] sample=15504 Started
+2026-12-17 17:16:44,841 - WARNING - Setting LLM: ChatLiteLLM
+[58/148] sample=15504 Execution completed | answered | Evaluation pending
+[59/148] sample=32049 Started
+2026-12-17 17:17:52,117 - WARNING - Setting LLM: ChatLiteLLM
+[59/148] sample=32049 Execution completed | answered | Evaluation pending
+[60/148] sample=33769 Started
+2026-12-17 17:18:38,604 - WARNING - Setting LLM: ChatLiteLLM
+[60/148] sample=33769 Execution completed | answered | Evaluation pending
+[61/148] sample=34486 Started
+2026-12-17 17:19:40,353 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+2026-12-17 17:21:01,672 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+2026-12-17 17:23:52,373 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 17:24:07,708 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 17:24:22,954 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[61/148] sample=34486 Execution completed | answered | Evaluation pending
+[62/148] sample=34992 Started
+2026-12-17 17:24:25,921 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 17:24:38,097 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[62/148] sample=34992 Execution completed | answered | Evaluation pending
+[63/148] sample=35279 Started
+2026-12-17 17:25:32,668 - WARNING - Setting LLM: ChatLiteLLM
+[63/148] sample=35279 Execution completed | answered | Evaluation pending
+[64/148] sample=35321 Started
+2026-12-17 17:26:27,467 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 17:27:03,469 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+2026-12-17 17:34:08,061 - WARNING - Final answer parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-17 17:34:49,123 - WARNING - Final answer parsing failed (attempt 2, output limit reached: True): OutputParserException
+[64/148] sample=35321 Execution completed | abstained | reason=reasoning_attempt_limit | Evaluation pending
+[65/148] sample=36308 Started
+2026-12-17 17:35:02,027 - WARNING - Setting LLM: ChatLiteLLM
+[65/148] sample=36308 Execution completed | answered | Evaluation pending
+[66/148] sample=36552 Started
+2026-12-17 17:37:32,039 - WARNING - Setting LLM: ChatLiteLLM
+[66/148] sample=36552 Execution completed | answered | Evaluation pending
+[67/148] sample=39984 Started
+2026-12-17 17:38:44,432 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 17:39:35,074 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 17:39:50,212 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 17:40:05,439 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[67/148] sample=39984 Execution completed | answered | Evaluation pending
+[68/148] sample=41302 Started
+2026-12-17 17:40:08,848 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 17:40:20,571 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[68/148] sample=41302 Execution completed | answered | Evaluation pending
+[69/148] sample=42544 Started
+2026-12-17 17:40:55,998 - WARNING - Setting LLM: ChatLiteLLM
+[69/148] sample=42544 Execution completed | answered | Evaluation pending
+[70/148] sample=42560 Started
+2026-12-17 17:41:54,029 - WARNING - Setting LLM: ChatLiteLLM
+[70/148] sample=42560 Execution completed | answered | Evaluation pending
+[71/148] sample=42561 Started
+2026-12-17 17:43:39,132 - WARNING - Setting LLM: ChatLiteLLM
+[71/148] sample=42561 Execution completed | answered | Evaluation pending
+[72/148] sample=42570 Started
+2026-12-17 17:45:12,098 - WARNING - Setting LLM: ChatLiteLLM
+[72/148] sample=42570 Execution completed | answered | Evaluation pending
+[73/148] sample=4210 Started
+2026-12-17 17:46:09,013 - WARNING - Setting LLM: ChatLiteLLM
+[73/148] sample=4210 Execution completed | answered | Evaluation pending
+[74/148] sample=8513 Started
+2026-12-17 17:46:40,266 - WARNING - Setting LLM: ChatLiteLLM
+[74/148] sample=8513 Execution completed | answered | Evaluation pending
+[75/148] sample=12486 Started
+2026-12-17 17:48:20,873 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+2026-12-17 17:56:01,245 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-17 17:56:46,448 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-17 17:57:36,650 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 17:57:52,047 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-17 17:58:57,233 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 17:59:14,289 - WARNING - Anchor output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-17 17:59:27,349 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 17:59:42,544 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-17 18:00:22,706 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-17 18:01:07,874 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:01:53,245 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-17 18:02:33,420 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:02:53,590 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:03:31,016 - WARNING - Final answer parsing failed (attempt 1, output limit reached: True): OutputParserException
+[75/148] sample=12486 Execution completed | answered | Evaluation pending
+[76/148] sample=13330 Started
+2026-12-17 18:03:48,038 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+2026-12-17 18:06:58,162 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-17 18:07:58,273 - WARNING - Final answer parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-17 18:08:40,462 - WARNING - Final answer parsing failed (attempt 2, output limit reached: True): OutputParserException
+2026-12-17 18:09:23,268 - WARNING - Final answer parsing failed (attempt 3, output limit reached: True): OutputParserException
+2026-12-17 18:10:03,403 - WARNING - Final answer parsing failed (attempt 4, output limit reached: True): OutputParserException
+[76/148] sample=13330 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[77/148] sample=17560 Started
+2026-12-17 18:10:30,706 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+2026-12-17 18:17:29,236 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[77/148] sample=17560 Execution completed | answered | Evaluation pending
+[78/148] sample=27039 Started
+2026-12-17 18:17:40,845 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 18:17:44,418 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[78/148] sample=27039 Execution completed | answered | Evaluation pending
+[79/148] sample=30484 Started
+2026-12-17 18:18:41,008 - WARNING - Setting LLM: ChatLiteLLM
+[79/148] sample=30484 Execution completed | answered | Evaluation pending
+[80/148] sample=33223 Started
+2026-12-17 18:20:08,742 - WARNING - Setting LLM: ChatLiteLLM
+[80/148] sample=33223 Execution completed | answered | Evaluation pending
+[81/148] sample=33782 Started
+2026-12-17 18:21:03,117 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+[81/148] sample=33782 Execution completed | answered | Evaluation pending
+[82/148] sample=34638 Started
+2026-12-17 18:22:52,164 - WARNING - Setting LLM: ChatLiteLLM
+[82/148] sample=34638 Execution completed | answered | Evaluation pending
+[83/148] sample=35031 Started
+2026-12-17 18:24:34,720 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+2026-12-17 18:26:45,981 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:27:01,252 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:27:17,122 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:27:32,564 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:28:02,758 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:28:18,139 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-17 18:29:08,340 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-17 18:29:58,541 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-17 18:30:53,753 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-17 18:31:49,005 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:32:04,313 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:32:19,591 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:32:34,778 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-17 18:33:15,014 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:34:00,529 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:34:15,902 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:34:39,059 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-17 18:35:19,354 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:35:34,740 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[83/148] sample=35031 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[84/148] sample=35462 Started
+2026-12-17 18:36:16,402 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 18:36:25,034 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:38:29,442 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:38:44,658 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:38:59,804 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:39:17,861 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-17 18:39:52,003 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+2026-12-17 18:41:44,690 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:41:59,842 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+2026-12-17 18:42:45,038 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:43:20,237 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:43:35,421 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:43:50,677 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:44:05,934 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[84/148] sample=35462 Execution completed | answered | Evaluation pending
+[85/148] sample=40459 Started
+2026-12-17 18:44:13,445 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 18:44:21,135 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+[85/148] sample=40459 Execution completed | answered | Evaluation pending
+[86/148] sample=40461 Started
+2026-12-17 18:48:50,678 - WARNING - Setting LLM: ChatLiteLLM
+[86/148] sample=40461 Execution completed | answered | Evaluation pending
+[87/148] sample=40468 Started
+2026-12-17 18:49:50,653 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+2026-12-17 18:51:54,040 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:52:24,210 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 18:52:39,433 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[87/148] sample=40468 Execution completed | answered | Evaluation pending
+[88/148] sample=40491 Started
+2026-12-17 18:52:42,860 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 18:52:54,557 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+2026-12-17 18:56:37,039 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-17 18:57:05,877 - WARNING - Relation output parsing failed (attempt 2, output limit reached: True): OutputParserException
+Failed to reason: output token limit reached
+[88/148] sample=40491 Execution completed | answered | Evaluation pending
+[89/148] sample=40522 Started
+2026-12-17 18:59:46,315 - WARNING - Setting LLM: ChatLiteLLM
+[89/148] sample=40522 Execution completed | answered | Evaluation pending
+[90/148] sample=40531 Started
+2026-12-17 19:01:14,444 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 19:02:15,796 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[90/148] sample=40531 Execution completed | answered | Evaluation pending
+[91/148] sample=6942 Started
+2026-12-17 19:02:30,659 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 19:02:31,129 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+2026-12-17 19:02:46,273 - ERROR - Failed to export span batch due to timeout, max retries or shutdown.
+[91/148] sample=6942 Execution completed | answered | Evaluation pending
+[92/148] sample=7488 Started
+2026-12-17 19:03:00,519 - WARNING - Setting LLM: ChatLiteLLM
+[92/148] sample=7488 Execution completed | answered | Evaluation pending
+[93/148] sample=7986 Started
+2026-12-17 19:04:23,913 - WARNING - Setting LLM: ChatLiteLLM
+[93/148] sample=7986 Execution completed | answered | Evaluation pending
+[94/148] sample=11444 Started
+2026-12-17 19:06:00,480 - WARNING - Setting LLM: ChatLiteLLM
+[94/148] sample=11444 Execution completed | answered | Evaluation pending
+[95/148] sample=14267 Started
+2026-12-17 19:06:35,051 - WARNING - Setting LLM: ChatLiteLLM
+[95/148] sample=14267 Execution completed | answered | Evaluation pending
+[96/148] sample=14998 Started
+2026-12-17 19:08:27,683 - WARNING - Setting LLM: ChatLiteLLM
+[96/148] sample=14998 Execution completed | answered | Evaluation pending
+[97/148] sample=15476 Started
+2026-12-17 19:09:21,445 - WARNING - Setting LLM: ChatLiteLLM
+[97/148] sample=15476 Execution completed | answered | Evaluation pending
+[98/148] sample=18444 Started
+2026-12-17 19:09:56,939 - WARNING - Setting LLM: ChatLiteLLM
+[98/148] sample=18444 Execution completed | answered | Evaluation pending
+[99/148] sample=21240 Started
+2026-12-17 19:10:30,354 - WARNING - Setting LLM: ChatLiteLLM
+[99/148] sample=21240 Execution completed | answered | Evaluation pending
+[100/148] sample=26894 Started
+2026-12-17 19:11:31,973 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 19:12:45,059 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+Failed to reason: output token limit reached
+[100/148] sample=26894 Execution completed | answered | Evaluation pending
+[101/148] sample=29075 Started
+2026-12-17 19:16:10,388 - WARNING - Setting LLM: ChatLiteLLM
+[101/148] sample=29075 Execution completed | answered | Evaluation pending
+[102/148] sample=32317 Started
+2026-12-17 19:18:06,515 - WARNING - Setting LLM: ChatLiteLLM
+[102/148] sample=32317 Execution completed | answered | Evaluation pending
+[103/148] sample=34402 Started
+2026-12-17 19:18:59,572 - WARNING - Setting LLM: ChatLiteLLM
+[103/148] sample=34402 Execution completed | answered | Evaluation pending
+[104/148] sample=36710 Started
+2026-12-17 19:19:40,280 - WARNING - Setting LLM: ChatLiteLLM
+[104/148] sample=36710 Execution completed | answered | Evaluation pending
+[105/148] sample=38595 Started
+2026-12-17 19:20:14,058 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: output token limit reached
+Failed to reason: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Failed to reason: output token limit reached
+[105/148] sample=38595 Execution completed | abstained | reason=reasoning_attempt_limit | Evaluation pending
+[106/148] sample=41234 Started
+2026-12-17 19:24:11,026 - WARNING - Setting LLM: ChatLiteLLM
+[106/148] sample=41234 Execution completed | answered | Evaluation pending
+[107/148] sample=41583 Started
+2026-12-17 19:24:55,731 - WARNING - Setting LLM: ChatLiteLLM
+[107/148] sample=41583 Execution completed | answered | Evaluation pending
+[108/148] sample=41663 Started
+2026-12-17 19:26:05,822 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+[108/148] sample=41663 Execution completed | answered | Evaluation pending
+[109/148] sample=321 Started
+2026-12-17 19:28:40,637 - WARNING - Setting LLM: ChatLiteLLM
+[109/148] sample=321 Execution completed | answered | Evaluation pending
+[110/148] sample=2643 Started
+2026-12-17 19:28:54,871 - WARNING - Setting LLM: ChatLiteLLM
+[110/148] sample=2643 Execution completed | answered | Evaluation pending
+[111/148] sample=3724 Started
+2026-12-17 19:29:09,256 - WARNING - Setting LLM: ChatLiteLLM
+[111/148] sample=3724 Execution completed | answered | Evaluation pending
+[112/148] sample=19512 Started
+2026-12-17 19:29:23,032 - WARNING - Setting LLM: ChatLiteLLM
+[112/148] sample=19512 Execution completed | answered | Evaluation pending
+[113/148] sample=19558 Started
+2026-12-17 19:29:34,717 - WARNING - Setting LLM: ChatLiteLLM
+[113/148] sample=19558 Execution completed | answered | Evaluation pending
+[114/148] sample=19780 Started
+2026-12-17 19:29:50,097 - WARNING - Setting LLM: ChatLiteLLM
+[114/148] sample=19780 Execution completed | answered | Evaluation pending
+[115/148] sample=20068 Started
+2026-12-17 19:30:02,485 - WARNING - Setting LLM: ChatLiteLLM
+[115/148] sample=20068 Execution completed | answered | Evaluation pending
+[116/148] sample=20086 Started
+2026-12-17 19:30:15,612 - WARNING - Setting LLM: ChatLiteLLM
+[116/148] sample=20086 Execution completed | answered | Evaluation pending
+[117/148] sample=23859 Started
+2026-12-17 19:30:31,825 - WARNING - Setting LLM: ChatLiteLLM
+[117/148] sample=23859 Execution completed | answered | Evaluation pending
+[118/148] sample=31540 Started
+2026-12-17 19:30:44,196 - WARNING - Setting LLM: ChatLiteLLM
+[118/148] sample=31540 Execution completed | answered | Evaluation pending
+[119/148] sample=10058 Started
+2026-12-17 19:31:02,355 - WARNING - Setting LLM: ChatLiteLLM
+[119/148] sample=10058 Execution completed | answered | Evaluation pending
+[120/148] sample=10253 Started
+2026-12-17 19:31:26,773 - WARNING - Setting LLM: ChatLiteLLM
+[120/148] sample=10253 Execution completed | answered | Evaluation pending
+[121/148] sample=26180 Started
+2026-12-17 19:31:51,334 - WARNING - Setting LLM: ChatLiteLLM
+[121/148] sample=26180 Execution completed | answered | Evaluation pending
+[122/148] sample=26621 Started
+2026-12-17 19:32:22,375 - WARNING - Setting LLM: ChatLiteLLM
+[122/148] sample=26621 Execution completed | answered | Evaluation pending
+[123/148] sample=26805 Started
+2026-12-17 19:33:02,299 - WARNING - Setting LLM: ChatLiteLLM
+[123/148] sample=26805 Execution completed | answered | Evaluation pending
+[124/148] sample=27520 Started
+2026-12-17 19:33:41,476 - WARNING - Setting LLM: ChatLiteLLM
+[124/148] sample=27520 Execution completed | answered | Evaluation pending
+[125/148] sample=28233 Started
+2026-12-17 19:34:05,307 - WARNING - Setting LLM: ChatLiteLLM
+[125/148] sample=28233 Execution completed | answered | Evaluation pending
+[126/148] sample=31276 Started
+2026-12-17 19:34:31,881 - WARNING - Setting LLM: ChatLiteLLM
+[126/148] sample=31276 Execution completed | answered | Evaluation pending
+[127/148] sample=31316 Started
+2026-12-17 19:34:54,211 - WARNING - Setting LLM: ChatLiteLLM
+[127/148] sample=31316 Execution completed | answered | Evaluation pending
+[128/148] sample=31359 Started
+2026-12-17 19:35:23,767 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-17 19:36:02,070 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+2026-12-17 19:38:30,660 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+Failed to reason: output token limit reached
+2026-12-17 19:44:09,107 - WARNING - Final answer parsing failed (attempt 1, output limit reached: True): OutputParserException
+[128/148] sample=31359 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[129/148] sample=6642 Started
+2026-12-17 19:44:15,580 - WARNING - Setting LLM: ChatLiteLLM
+[129/148] sample=6642 Execution completed | answered | Evaluation pending
+[130/148] sample=8509 Started
+2026-12-17 19:45:02,926 - WARNING - Setting LLM: ChatLiteLLM
+[130/148] sample=8509 Execution completed | answered | Evaluation pending
+[131/148] sample=10014 Started
+2026-12-17 19:45:41,152 - WARNING - Setting LLM: ChatLiteLLM
+[131/148] sample=10014 Execution completed | answered | Evaluation pending
+[132/148] sample=10029 Started
+2026-12-17 19:46:08,711 - WARNING - Setting LLM: ChatLiteLLM
+[132/148] sample=10029 Execution completed | answered | Evaluation pending
+[133/148] sample=13045 Started
+2026-12-17 19:46:31,436 - WARNING - Setting LLM: ChatLiteLLM
+[133/148] sample=13045 Execution completed | answered | Evaluation pending
+[134/148] sample=14243 Started
+2026-12-17 19:47:01,495 - WARNING - Setting LLM: ChatLiteLLM
+[134/148] sample=14243 Execution completed | answered | Evaluation pending
+[135/148] sample=22988 Started
+2026-12-17 19:47:25,434 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+2026-12-17 19:48:55,013 - WARNING - Relation output parsing failed (attempt 1, output limit reached: True): OutputParserException
+[135/148] sample=22988 Execution completed | answered | Evaluation pending
+[136/148] sample=23270 Started
+2026-12-17 19:50:46,784 - WARNING - Setting LLM: ChatLiteLLM
+[136/148] sample=23270 Execution completed | answered | Evaluation pending
+[137/148] sample=23293 Started
+2026-12-17 19:51:06,417 - WARNING - Setting LLM: ChatLiteLLM
+[137/148] sample=23293 Execution completed | answered | Evaluation pending
+[138/148] sample=23537 Started
+2026-12-17 19:51:32,509 - WARNING - Setting LLM: ChatLiteLLM
+[138/148] sample=23537 Execution completed | answered | Evaluation pending
+[139/148] sample=16480 Started
+2026-12-17 19:52:34,479 - WARNING - Setting LLM: ChatLiteLLM
+Failed to reason: output token limit reached
+[139/148] sample=16480 Execution completed | answered | Evaluation pending
+[140/148] sample=18560 Started
+2026-12-17 19:53:53,815 - WARNING - Setting LLM: ChatLiteLLM
+[140/148] sample=18560 Execution completed | answered | Evaluation pending
+[141/148] sample=19497 Started
+2026-12-17 19:55:00,591 - WARNING - Setting LLM: ChatLiteLLM
+[141/148] sample=19497 Execution completed | answered | Evaluation pending
+[142/148] sample=19734 Started
+2026-12-17 19:55:42,370 - WARNING - Setting LLM: ChatLiteLLM
+[142/148] sample=19734 Execution completed | answered | Evaluation pending
+[143/148] sample=19903 Started
+2026-12-17 19:56:09,705 - WARNING - Setting LLM: ChatLiteLLM
+[143/148] sample=19903 Execution completed | answered | Evaluation pending
+[144/148] sample=26672 Started
+2026-12-17 19:57:25,011 - WARNING - Setting LLM: ChatLiteLLM
+[144/148] sample=26672 Execution completed | answered | Evaluation pending
+[145/148] sample=29966 Started
+2026-12-17 19:57:59,595 - WARNING - Setting LLM: ChatLiteLLM
+[145/148] sample=29966 Execution completed | answered | Evaluation pending
+[146/148] sample=31562 Started
+2026-12-17 19:59:03,910 - WARNING - Setting LLM: ChatLiteLLM
+[146/148] sample=31562 Execution completed | answered | Evaluation pending
+[147/148] sample=32285 Started
+2026-12-17 19:59:43,366 - WARNING - Setting LLM: ChatLiteLLM
+[147/148] sample=32285 Execution completed | answered | Evaluation pending
+[148/148] sample=37686 Started
+2026-12-17 20:01:04,890 - WARNING - Setting LLM: ChatLiteLLM
+[148/148] sample=37686 Execution completed | answered | Evaluation pending
+2026-12-17 20:01:41,755 - ERROR - Item 13 failed: ARK v2 execution failed: RateLimitError: litellm.RateLimitError: RateLimitError: OpenrouterException - {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"deepseek/deepseek-v4.1-flash-1214 is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"DeepInfra","is_byok":false,"provider_error_code":"engine_overloaded","limit_source":"upstream_provider_shared_pool","remedy_hint":"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."}},"user_id":"user_31XsptY06LHr9dwgMTDsnXaqFES"}
+Individual Results: Hidden (147 items)
+💡 Set include_item_results=True to view them
+
+──────────────────────────────────────────────────
+🧪 Experiment: ark_v2-h1d0-deepseek/deepseek-v4.1-flash-1214-gtsqa-test-entity_em+grounding-148items
+📋 Run name: ark_v2-h1d0-deepseek/deepseek-v4.1-flash-1214-gtsqa-test-entity_em+grounding-148items - 2026-12-17T14:22:38.702605Z - gtsqa test experiment (full_split) with 148 selected items and entity exact-match and graph evidence coverage evaluation.
+147 items
+Evaluations:
+  • graph_evidence_coverage
+  • entity_exact_match
+
+Average Scores:
+  • graph_evidence_coverage: 0.786
+  • entity_exact_match: 0.803
+
+Run Evaluations:
+  • EM_planned_count: 148.000
+  • EM_completed_count: 147.000
+  • EM_execution_failed_count: 1.000
+  • EM_scored_count: 147.000
+  • EM_correct_count: 118.000
+  • EM_abstained_count: 9.000
+    💭 {"termination_reason_counts": {"exploration_limit": 5, "anchor_attempt_limit": 2, "reasoning_attempt_limit": 2}}
+  • EM_assessment_complete: 1.000
+    💭 {"issues": []}
+  • end_to_end_accuracy: 0.797
+    💭 Correct answers / all planned items. Classified execution failures count as unsuccessful attempts. 
+  • EM_execution_failure_rate: 0.007
+  • GG_planned_count: 148.000
+  • GG_completed_count: 147.000
+  • GG_execution_failed_count: 1.000
+  • GG_scored_count: 147.000
+  • GG_assessment_complete: 1.000
+    💭 {"issues": []}
+  • mean_graph_evidence_coverage: 0.780
+    💭 {"coverage_sum": 115.5, "planned_count": 148, "definition": "Sum of completed-item evidence coverage / all planned items. Classified execution failures contribute zero."}
+  • GG_execution_failure_rate: 0.007
+
+🔗 Dataset Run:
+   http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7m4sh50003rm7t9asba81h/runs/253393704976483c
+Dataset run ID: 253393704976483c
+Dataset run URL: http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7m4sh50003rm7t9asba81h/runs/253393704976483c
+Run record: /Users/chriswkh/KG_Agent/results/experiments/test/20261217-152125_ark_v2-h1d0-deepseek_deepseek-v4.1-flash-1214-gtsqa-test-entity_em+grounding-148items.json

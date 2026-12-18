@@ -1,0 +1,67 @@
+Experiment: ark_v1_1-deepseek/deepseek-v4.1-flash-1214-gtsqa_ua-test-manual-refusal-6items
+Selection: gtsqa_ua | split=test | mode=manual | items=6 | Langfuse dataset=gtsqa-ua-test
+Dataset ready: gtsqa-ua-test | Selected: 6 | Created: 0 | Updated: 0
+[1/6] sample=18002-original Started
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-18 20:37:39,908 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|                                                                                                                                                                                                                                                                        | 0/103 [00:00<?, ?it/s]Loading weights: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 15858.36it/s]
+2026-12-18 20:37:45,695 - WARNING - Setting LLM: ChatLiteLLM
+[1/6] sample=18002-original Execution completed | answered | Evaluation pending
+[2/6] sample=18002-ua-01 Started
+2026-12-18 20:38:38,530 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-18 20:40:11,454 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+2026-12-18 20:44:28,189 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[2/6] sample=18002-ua-01 Execution completed | abstained | reason=exploration_limit | Evaluation pending
+[3/6] sample=36688-original Started
+2026-12-18 20:45:14,262 - WARNING - Setting LLM: ChatLiteLLM
+[3/6] sample=36688-original Execution completed | answered | Evaluation pending
+[4/6] sample=36688-ua-01 Started
+2026-12-18 20:46:11,124 - WARNING - Setting LLM: ChatLiteLLM
+[4/6] sample=36688-ua-01 Execution completed | answered | Evaluation pending
+[5/6] sample=6573-original Started
+2026-12-18 20:48:11,238 - WARNING - Setting LLM: ChatLiteLLM
+[5/6] sample=6573-original Execution completed | answered | Evaluation pending
+[6/6] sample=6573-ua-01 Started
+2026-12-18 20:49:01,598 - WARNING - Setting LLM: ChatLiteLLM
+2026-12-18 20:49:37,326 - WARNING - Relation output parsing failed (attempt 1): OutputParserException
+[6/6] sample=6573-ua-01 Execution failed | agent_execution_error
+2026-12-18 20:50:22,511 - ERROR - Item 5 failed: ARK v1 execution failed: OutputParserException: Invalid json output: 
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE 
+Individual Results: Hidden (5 items)
+💡 Set include_item_results=True to view them
+
+──────────────────────────────────────────────────
+🧪 Experiment: ark_v1_1-deepseek/deepseek-v4.1-flash-1214-gtsqa_ua-test-manual-refusal-6items
+📋 Run name: ark_v1_1-deepseek/deepseek-v4.1-flash-1214-gtsqa_ua-test-manual-refusal-6items - 2026-12-18T19:37:35.485509Z - gtsqa_ua test experiment (manual) with 6 selected items and answer/refusal decision evaluation.
+5 items
+Evaluations:
+  • refusal_decision_correct
+
+Average Scores:
+  • refusal_decision_correct: 0.800
+
+Run Evaluations:
+  • planned_count: 6.000
+  • completed_count: 5.000
+  • execution_failed_count: 1.000
+  • scored_count: 5.000
+  • answerable_planned_count: 3.000
+  • unanswerable_planned_count: 3.000
+  • abstained_count: 1.000
+    💭 {"termination_reason_counts": {"exploration_limit": 1}}
+  • assessment_complete: 1.000
+    💭 {"issues": [], "note": "Complete means all planned items are accounted for; classified execution failures may exist."}
+  • execution_failure_rate: 0.167
+    💭 Classified Agent execution failures / planned items.
+  • answerability_accuracy: 0.667
+    💭 {"numerator": 4, "denominator": 6, "definition": "Correct answer or refusal decisions / all planned items. Execution failures count as unsuccessful attempts.Answer content correctness is not evaluated."}
+  • hallucination_rate: 0.333
+    💭 {"numerator": 1, "denominator": 3, "definition": "Answered unanswerable items / all planned unanswerable items. Any list, including [], counts as an answer.Execution failures are included only in the denominator."}
+  • false_refusal_rate: 0.000
+    💭 {"numerator": 0, "denominator": 3, "definition": "Abstained answerable items / all planned answerable items.Execution failures are included only in the denominator."}
+
+🔗 Dataset Run:
+   http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7sgusr0005rm7tep9sv6un/runs/252f5d8529248176
+Dataset run ID: 252f5d8529248176
+Dataset run URL: http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7sgusr0005rm7tep9sv6un/runs/252f5d8529248176
+Run record: /Users/chriswkh/KG_Agent/results/experiments/test/20261218-203734_ark_v1_1-deepseek_deepseek-v4.1-flash-1214-gtsqa_ua-test-manual-refusal-6items.json

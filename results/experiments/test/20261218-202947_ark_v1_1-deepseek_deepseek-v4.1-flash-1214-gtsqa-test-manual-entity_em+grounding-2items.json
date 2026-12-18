@@ -1,0 +1,77 @@
+{
+  "run": {
+    "experiment_name": "ark_v1_1-deepseek/deepseek-v4.1-flash-1214-gtsqa-test-manual-entity_em+grounding-2items",
+    "run_name": "ark_v1_1-deepseek/deepseek-v4.1-flash-1214-gtsqa-test-manual-entity_em+grounding-2items - 2026-12-18T19:29:48.900321Z",
+    "dataset_run_id": "e6bde2ad3776f101",
+    "dataset_run_url": "http://agiprobot.ifl.kit.edu:3001/project/cmw9a0x6l000drm7tah66rhei/datasets/cmx7m4sh50003rm7t9asba81h/runs/e6bde2ad3776f101",
+    "started_at": "2026-12-18 20:29:47",
+    "agent_version": "ark_v1_1",
+    "dataset_type": "gtsqa",
+    "split": "test",
+    "agent_config": {
+      "complete_answer_qids": true,
+      "known_entities_hint": true,
+      "request_decomposition": false,
+      "reasoning_max_tokens": 3000,
+      "llm": {
+        "model": "deepseek/deepseek-v4.1-flash-1214",
+        "reasoning_effort": "high",
+        "temperature": 0.9,
+        "top_p": 0.9,
+        "seed": 42
+      }
+    }
+  },
+  "summary": {
+    "EM_planned_count": 2,
+    "EM_completed_count": 2,
+    "EM_execution_failed_count": 0,
+    "EM_scored_count": 2,
+    "EM_correct_count": 1,
+    "EM_abstained_count": 0,
+    "EM_assessment_complete": 1.0,
+    "end_to_end_accuracy": 0.5,
+    "EM_execution_failure_rate": 0.0,
+    "GG_planned_count": 2,
+    "GG_completed_count": 2,
+    "GG_execution_failed_count": 0,
+    "GG_scored_count": 2,
+    "GG_assessment_complete": 1.0,
+    "mean_graph_evidence_coverage": 0.375,
+    "GG_execution_failure_rate": 0.0
+  },
+  "items": [
+    {
+      "sample_id": "11641",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "other_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Protestantism (Q23540)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 0.0,
+        "graph_evidence_coverage": 0.0
+      }
+    },
+    {
+      "sample_id": "12935",
+      "execution_status": "completed",
+      "answer_status": "answered",
+      "termination_reason": "model_stop",
+      "error_type": null,
+      "error_message": null,
+      "answer": [
+        "Appletons' Cyclopædia of American Biography (Q12912667)"
+      ],
+      "steps": null,
+      "scores": {
+        "entity_exact_match": 1.0,
+        "graph_evidence_coverage": 0.75
+      }
+    }
+  ]
+}
